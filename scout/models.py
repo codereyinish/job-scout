@@ -6,7 +6,7 @@ from datetime import datetime
 
 @dataclass
 class Job:
-    source: str          # "greenhouse", "ashby", "lever", "simplify"
+    source: str          # "greenhouse", "ashby", "lever", ...
     company: str
     title: str
     location: str
@@ -27,8 +27,16 @@ class Job:
     extra: dict = field(default_factory=dict)
 
     @property
+    def uid(self) -> str:
+        """The job's real identity: its system plus the system's own job ID.
+        IDs are unique inside each system, so this never mixes up two jobs,
+        even when the same company is listed under two board names."""
+        return f"{self.board.split(':', 1)[0]}#{self.job_id}"
+
+    @property
     def key(self) -> str:
-        """Dedupe key: same company + same title counts as the same job."""
+        """Same company + same title. Used only to group look-alike postings
+        (one role posted in five cities) into one row; never to drop a job."""
         return f"{norm(self.company)}|{norm(self.title)}"
 
 

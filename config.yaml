@@ -1,14 +1,19 @@
-# job-scout settings. Edit this file to change what the agent looks for.
+# Part B settings: YOUR search. Fork the repo and edit this file.
+#
+# Every morning this downloads the shared jobs feed (all jobs posted on
+# ~13,000 company boards in the last 7 days), keeps only what matches
+# the rules below, reads the full job description for those, and has
+# Claude Haiku score them against profile.md.
 
+feed: https://github.com/codereyinish/job-scout/releases/download/daily/jobs.csv.gz
 profile_file: profile.md
 seen_file: data/seen.csv
-boards_file: data/boards.txt   # every company board; rebuild with scripts/discover_boards.py
 
 target_matches: 100   # stop scoring once this many good jobs are found
 max_to_score: 300     # hard cap on AI calls per run (about 5 cents at this size)
 
 filters:
-  max_age_hours: 168  # only postings from the last 7 days
+  max_age_hours: 168  # 24 = only yesterday's jobs; the feed holds up to 168 (7 days)
   max_years: 2        # drop jobs that ask for more experience than this
   min_score: 6        # drop jobs the scorer rates below this
   blocked_companies: [assemblyai, deepgram, notion, sentry]
@@ -43,6 +48,15 @@ filters:
     - iii
     - iv
     - specialist
+    - mid level
+    - midlevel
+    - clearance
+    - cleared
+    - federal
+    - public sector
+    - ts sci
+    - "4"
+    - "5"
     - gtm
     - firmware
     - hardware
@@ -50,7 +64,8 @@ filters:
     - test engineer
     - research scientist
 
-# Each round is a wider net than the one before.
+# Each round is a wider net than the one before. A round with a boards
+# list only looks at those companies; all_boards looks at everyone.
 # Board format is ats:slug, from the company's careers URL:
 #   jobs.ashbyhq.com/<slug>          -> ashby:<slug>
 #   boards.greenhouse.io/<slug>      -> greenhouse:<slug>
@@ -86,68 +101,7 @@ rounds:
       - programmer
 
   - name: AI engineering (FDE, applied AI, LLM, ML)
-    all_boards: true
-    boards:
-      - ashby:modal
-      - ashby:baseten
-      - ashby:cohere
-      - ashby:langchain
-      - ashby:pinecone
-      - ashby:hightouch
-      - ashby:ramp
-      - ashby:handshake
-      - ashby:openai
-      - ashby:perplexity
-      - ashby:harvey
-      - ashby:writer
-      - ashby:replit
-      - ashby:llamaindex
-      - ashby:hex
-      - ashby:vanta
-      - ashby:mercor
-      - ashby:e2b
-      - ashby:temporal
-      - greenhouse:anthropic
-      - greenhouse:scaleai
-      - greenhouse:databricks
-      - greenhouse:turing
-      - greenhouse:gleanwork
-      - greenhouse:airtable
-      - greenhouse:figma
-      - greenhouse:stripe
-      - greenhouse:vercel
-      - greenhouse:datadog
-      - greenhouse:mongodb
-      - lever:palantir
-      - lever:spotify
-      # from earlier hand-picked rounds
-      - ashby:gigaml
-      - ashby:ande
-      - ashby:axleinsure
-      - ashby:brainco
-      - ashby:chalk
-      - ashby:chartahealth
-      - ashby:check-technologies
-      - ashby:clickhouse
-      - ashby:cocodelivery
-      - ashby:eloquentai
-      - ashby:fullstory
-      - ashby:horizon3ai
-      - ashby:mintive
-      - ashby:mistral.ai
-      - ashby:nox-metals
-      - ashby:plaid
-      - ashby:rescale
-      - ashby:skydio
-      - ashby:slash-financial
-      - ashby:tenexlabs
-      - ashby:trailhq
-      - greenhouse:affirm
-      - greenhouse:air
-      - greenhouse:newsbreak
-      - greenhouse:predictiveindex
-      - lever:mendix
-      - lever:slate
+    all_boards: true   # every company in the feed
     title_include:
       - forward deployed
       - deployed engineer
@@ -162,5 +116,4 @@ rounds:
 
   - name: General new grad SWE
     all_boards: true
-    include_simplify: false   # off for now: company boards only
     title_include: *eng_titles

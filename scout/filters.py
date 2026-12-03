@@ -32,6 +32,21 @@ NON_US_WORDS = [
     "emea", "apac", "latam", "europe", "lisbon", "portugal", "seoul", "korea", "manila",
 ]
 
+# Country names, so "Thailand" or "Austria" isn't mistaken for "unclear, maybe US".
+# (Georgia and Jordan are left out on purpose: they're also US place names.)
+NON_US_WORDS += (
+    "afghanistan, albania, algeria, argentina, armenia, austria, azerbaijan, bahrain, bangladesh, "
+    "belarus, belgium, bolivia, bosnia, botswana, bulgaria, cambodia, cameroon, chile, china, "
+    "colombia, costa rica, croatia, cyprus, czech republic, czechia, denmark, dominican republic, "
+    "ecuador, egypt, estonia, ethiopia, finland, greece, guatemala, honduras, hong kong, hungary, "
+    "iceland, indonesia, iran, iraq, italy, jamaica, kazakhstan, kenya, kosovo, kuwait, latvia, "
+    "lebanon, lithuania, luxembourg, malaysia, malta, mauritius, moldova, mongolia, montenegro, "
+    "morocco, nepal, new zealand, nicaragua, nigeria, norway, oman, pakistan, philippines, qatar, "
+    "romania, russia, rwanda, saudi arabia, serbia, slovakia, slovenia, south africa, sri lanka, "
+    "sweden, taiwan, tanzania, thailand, tunisia, turkey, turkiye, uganda, ukraine, "
+    "united arab emirates, uae, uruguay, uzbekistan, venezuela, vietnam, zambia, zimbabwe"
+).split(", ")
+
 
 def is_us(location: str) -> bool:
     """True if the location is in the US, US-remote, or unclear (let the scorer decide)."""
@@ -54,30 +69,41 @@ def is_fresh(job: Job, hours: int) -> bool:
 
 
 def title_matches(title: str, include: list[str], exclude: list[str]) -> bool:
+    return title_problem(title, include, exclude) is None
+
+
+def title_problem(title: str, include: list[str], exclude: list[str]) -> str | None:
+    """Say why a title fails, e.g. "has 'senior'", or None if it passes."""
     t = f" {norm(title)} "
-    if any(f" {norm(x)} " in t for x in exclude):
-        return False
-    return any(f" {norm(x)} " in t for x in include)
+    for x in exclude:
+        if f" {norm(x)} " in t:
+            return f"has '{x}'"
+    if not any(f" {norm(x)} " in t for x in include):
+        return "none of the wanted words"
+    return None
 
 
-def company_blocked(company: str, blocked: list[str]) -> bool:
-    c = norm(company).replace(" ", "")
-    return any(norm(b).replace(" ", "") in c for b in blocked)
+def company_blocked(job: Job, blocked: list[str]) -> bool:
+    """Exact match on the company name or its board name, never a partial
+    match, so blocking "notion" can't knock out "Emotion Labs"."""
+    names = {norm(job.company).replace(" ", ""), norm(job.board.split(":", 1)[-1]).replace(" ", "")}
+    return any(norm(b).replace(" ", "") in names for b in blocked)
 
 
 def prefilter(job: Job, rnd: dict, cfg: dict) -> str | None:
     """Return a reason to drop the job, or None to keep it."""
     f = cfg["filters"]
-    if company_blocked(job.company, f["blocked_companies"]):
+    if company_blocked(job, f["blocked_companies"]):
         return "blocked company"
     if job.posted_at is None:
         return "no post date"
     if not is_fresh(job, f["max_age_hours"]):
         return "too old"
-    if not title_matches(job.title, f["title_must_have"], f["title_exclude"]):
-        return "title"
-    if not title_matches(job.title, rnd["title_include"], []):
-        return "title"
+    problem = title_problem(job.title, f["title_must_have"], f["title_exclude"])
+    if problem:
+        return f"title: {problem}"
+    if title_problem(job.title, rnd["title_include"], []):
+        return "title: not what this round looks for"
     if not is_us(job.location):
         return "not US"
     return None

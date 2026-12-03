@@ -1,0 +1,10 @@
+# Part A settings: the shared daily jobs feed. Only the main repo runs this.
+
+boards_file: data/boards.txt   # every company board; rebuild with scripts/discover_boards.py
+output: feed/jobs.csv.gz
+days: 7                        # keep jobs posted in the last 7 days
+
+# Job board systems to fetch. Workable and Workday are built but off for now:
+# both start refusing requests (429) partway through a run from cloud servers.
+systems: [greenhouse, ashby, lever, smartrecruiters]
+parallel: {greenhouse: 24, ashby: 16, lever: 8, smartrecruiters: 6, workable: 2, workday: 2}

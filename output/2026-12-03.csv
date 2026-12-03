@@ -1,301 +1,932 @@
 score,round,company,title,location,pay,reason,link,source
 0,1,bland,Internal Platform Engineer,San Francisco,$90K – $120K • Offers Equity,,https://jobs.ashbyhq.com/bland/649affe5-cec0-40f3-88cd-50d51ba48971,ashby
+0,2,AbbVie,Agentic AI Security Engineer,"North Chicago, IL, US",,,https://jobs.smartrecruiters.com/AbbVie/3743990017184200,smartrecruiters
 0,2,Accenture Federal Services,AI Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4733724006?gh_jid=4733724006,greenhouse
+0,2,Agility Robotics,"Software Engineer, AI Perception","Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)",,,https://www.agilityrobotics.com/about/job-post?gh_jid=6236372004,greenhouse
+0,2,airwallex,"Software Engineer, AI Tooling, Information Security",AU - Melbourne,,,https://jobs.ashbyhq.com/airwallex/d3ae7ed6-2b7a-4fb1-a8aa-4e57505e58a7,ashby
 0,2,ALTEN Technology USA,"Machine Learning Engineer, Perception Computer Vision","Foster City, California, United States",,,https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312353007,greenhouse
-0,2,Anduril Industries,"Forward Deployed Engineer, Production Technology","Raleigh, North Carolina, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5309459007?gh_jid=5309459007,greenhouse
-0,2,Anduril Industries,"Forward Deployed Software Engineer, Connected Warfare (Active Clearance)","Anchorage, Alaska, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007,greenhouse
 0,2,Archer,AI Research Engineer,"San Jose, California, United States",,,https://job-boards.greenhouse.io/archer56/jobs/7798880003,greenhouse
+0,2,Arqit,Junior AI Engineer,Belfast,,,https://job-boards.eu.greenhouse.io/arqitlimited/jobs/5051837101,greenhouse
+0,2,Arqit,AI Engineer,Belfast,,,https://job-boards.eu.greenhouse.io/arqitlimited/jobs/5051836101,greenhouse
 0,2,base-power,Forward Deployed Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/f0f024b0-2c68-44fe-a6dd-3095bfbbccb6,ashby
-0,2,Blue Sky Innovators,Cybersecurity Solutions Engineer,"Chantilly, VA",,,https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497948008,greenhouse
+0,2,BayWa AG,AI Engineer - Generative AI m/w/d,"München, BY, DE",,,https://jobs.smartrecruiters.com/BayWaAG/744000164519779,smartrecruiters
+0,2,BDO,ServiceNow AI Developer,"Eindhoven, NB, NL",,,https://jobs.smartrecruiters.com/BDO4/744000164567636,smartrecruiters
+0,2,BEUMER Group,Robotics Vision & AI Engineer,"Aarhus, DK",,,https://jobs.smartrecruiters.com/BEUMERGroup1/744000165074125,smartrecruiters
+0,2,bjakcareer,Product Engineer - AI Finance,United States,,,https://jobs.ashbyhq.com/bjakcareer/b89cc741-b81b-4bcc-89e3-ba747afa5707,ashby
+0,2,bjakcareer,Product Engineer - AI Investing,United States,,,https://jobs.ashbyhq.com/bjakcareer/31ee3ad8-8846-4a58-821e-60acdfcbd4af,ashby
+0,2,bjakcareer,Product Engineer - AI Neobank,United States,,,https://jobs.ashbyhq.com/bjakcareer/c223b948-9010-41d4-9b72-7eb589e05270,ashby
+0,2,bjakcareer,Product Engineer - AI Stockbroking,United States,,,https://jobs.ashbyhq.com/bjakcareer/cb3fc4c9-0df6-4e09-8d2a-34b3552eb1d9,ashby
+0,2,bjakcareer,Android Developer - AI Finance Agent,United States,,,https://jobs.ashbyhq.com/bjakcareer/48e9eb94-a3c7-454e-8655-7ad23d1331ef,ashby
+0,2,bjakcareer,iOS Developer - AI Finance Agent,United States,,,https://jobs.ashbyhq.com/bjakcareer/91a6c06a-6085-4cd7-aa82-b2298f481452,ashby
+0,2,bjakcareer,Applied AI Engineer,United States,,,https://jobs.ashbyhq.com/bjakcareer/a88550fb-d5ce-4ecf-ba8a-9583629a02d7,ashby
+0,2,bjakcareer,Applied AI Engineer - AI Finance Agent,United States,,,https://jobs.ashbyhq.com/bjakcareer/b4b2a2a0-fe31-4ee8-9a41-dc4f87c62784,ashby
+0,2,bjakcareer,AI Security Engineer,Global,,,https://jobs.ashbyhq.com/bjakcareer/60def69d-14bc-44e9-af57-2f87fb3a827e,ashby
+0,2,Bosch Group,[BD] AI Harness Software Engineer,"Hanoi, VN; Thành phố Hồ Chí Minh, Hồ Chí Minh, VN",,,https://jobs.smartrecruiters.com/BoschGroup/744000165015566,smartrecruiters
+0,2,Bosch Group,"AI Data Engineer - BPM products (Celonis, Signavio, Soroco)","bengaluru, IN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164960269,smartrecruiters
+0,2,Bosch Group,Generative AI & Agent Systems Engineer,"bangalore, IN",,,https://jobs.smartrecruiters.com/BoschGroup/744000163963058,smartrecruiters
+0,2,Brooklyn Sports & Entertainment,AI Engineer,"Brooklyn, NY 11232",,,https://bkse.com/careers/job/8221248003?gh_jid=8221248003&gh_jid=8221248003,greenhouse
+0,2,BTG Pactual,Forward Deployed Engineer,São Paulo,,,https://carreiras.btgpactual.com/vagas?gh_jid=6275073004,greenhouse
 0,2,cerebras,"Security Engineer, AI Native Development","Sunnyvale, CA",,,https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd,ashby
+0,2,CERN,CMMS and Asset Management Engineer (TE-CRG-ML-2026-186-GRAP),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164559344,smartrecruiters
+0,2,choco,Solutions Engineer,Chicago,$100K – $125K • Offers Equity,,https://jobs.ashbyhq.com/choco/ea183e2b-a163-492f-86ae-b5aa0454d442,ashby
+0,2,City and County of San Francisco,FORWARD DEPLOYED ENGINEER - MAYOR'S OFFICE OF INNOVATION 9976,"San Francisco, CA, US",,,https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017174286,smartrecruiters
+0,2,Clara ,Website Engineer (AI-Native) - Hybrid,Bogota D.C. / DC / Colombia; Buenos Aires / C / Argentina; Mexico City / CDMX / Mexico; Sao Paulo / SP / Brazil,,,https://job-boards.greenhouse.io/clara/jobs/5315948007,greenhouse
 0,2,CLEAR - Corporate,"Solutions Engineer II, Healthcare (C1 - B2B)","New York, New York, United States",,,https://job-boards.greenhouse.io/clear/jobs/8421576,greenhouse
-0,2,clera,Forward Deployed Engineer (Robotics),New Jersey,,,https://jobs.ashbyhq.com/Clera/96a480d3-b5e9-4b35-8553-719ee8f05f97,ashby
-0,2,clera,Machine Learning Engineer (Mid-Level),San Francisco,$140K,,https://jobs.ashbyhq.com/Clera/e1643c90-3582-4f2d-b33a-8f62137d659b,ashby
-0,2,clera,Founding Forward Deployed Engineer,New York,$130K – $215K,,https://jobs.ashbyhq.com/Clera/d85752f4-94d1-43af-acfa-562bd201cd77,ashby
-0,2,clera,Forward Deployed Engineer,San Francisco,$150K – $300K,,https://jobs.ashbyhq.com/Clera/9cd9a5bd-32f3-47f3-8b17-fa3ca43040a7,ashby
-0,2,clera,Founding Applied AI Engineer,United States,$180K – $230K,,https://jobs.ashbyhq.com/Clera/9e3c713d-a99b-4134-ae42-4397bfbdaa83,ashby
-0,2,clera,Founding Machine Learning Engineer,San Francisco,$170K – $200K,,https://jobs.ashbyhq.com/Clera/c2af1ee0-4bbd-4dd8-9da6-94e345895f0f,ashby
 0,2,clera,Founding Engineer (AI/Agents),San Francisco,$170K – $200K,,https://jobs.ashbyhq.com/Clera/5c59d634-22d3-4454-8ad9-c8f93e04f5a9,ashby
-0,2,clera,"AI Builder, Forward Deployed Engineering, Research and Product",New York,$140K – $300K,,https://jobs.ashbyhq.com/Clera/54d81b5c-2808-4765-80b9-39f0d95bc0e2,ashby
-0,2,clera,AI Researcher / Engineer,United States,$1M,,https://jobs.ashbyhq.com/Clera/41f7edf9-f09e-49e5-b3df-7a5cc8cd5510,ashby
+0,2,clera,Founding Machine Learning Engineer,San Francisco,$170K – $200K,,https://jobs.ashbyhq.com/Clera/c2af1ee0-4bbd-4dd8-9da6-94e345895f0f,ashby
+0,2,clera,Forward Deployed Engineer (Robotics),New Jersey,,,https://jobs.ashbyhq.com/Clera/96a480d3-b5e9-4b35-8553-719ee8f05f97,ashby
 0,2,clera,"Founding Engineer, AI and Geometry / CAD",remote,,,https://jobs.ashbyhq.com/Clera/280efa84-8869-491a-8cb4-4badccbc3b42,ashby
-0,2,clera,Mid-Level AI Engineer,San Francisco,$150K – $180K,,https://jobs.ashbyhq.com/Clera/96816505-e1c3-4c64-a11c-46604998a0e5,ashby
+0,2,clera,AI Researcher / Engineer,United States,$1M,,https://jobs.ashbyhq.com/Clera/41f7edf9-f09e-49e5-b3df-7a5cc8cd5510,ashby
+0,2,clera,Forward Deployed Engineer,New York,,,https://jobs.ashbyhq.com/Clera/bc8e6c82-050c-45b4-a92e-e25c7773d51d,ashby
 0,2,Cloudflare,"Community Engineer, AI & Developer Experience",Hybrid,,,https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907,greenhouse
-0,2,coderabbit,Forward Deployed Engineer,San Francisco,$215 – $270 • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8,ashby
+0,2,Coface,Data Engineer – Knowledge Graph & AI,"Bois-Colombes, IDF, FR",,,https://jobs.smartrecruiters.com/Coface/744000165121029,smartrecruiters
 0,2,cohere,AI Engineer - Cybersecurity,Prague,,,https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0,ashby
-0,2,Echodyne Corp,Solutions Engineer - UAE,Abu Dhabi,,,https://job-boards.greenhouse.io/echodynecorp/jobs/4731956006,greenhouse
+0,2,"Couchbase, Inc.",Solutions Engineer,Remote - US,,,https://job-boards.greenhouse.io/couchbaseinc/jobs/4732460006,greenhouse
+0,2,Deloitte Netherlands,AI Engineer,"Utrecht, UT, NL",,,https://jobs.smartrecruiters.com/deloittenetherlands/744000165040069,smartrecruiters
+0,2,Devoteam,AI Native Data Engineer (Databricks) – H/F,"Levallois-Perret, IDF, FR",,,https://jobs.smartrecruiters.com/Devoteam/744000165094705,smartrecruiters
+0,2,Devoteam,AI Engineer (GenAI / LLM / Agentic) - H/F ,"Levallois-Perret, IDF, FR",,,https://jobs.smartrecruiters.com/Devoteam/744000165094894,smartrecruiters
+0,2,Devoteam,AI Engineer (m/w/d) - Fokus AWS,"Frankfurt am Main, HE, DE; München, BY, DE",,,https://jobs.smartrecruiters.com/Devoteam/744000164839812,smartrecruiters
+0,2,Devoteam,Forward Deployed Engineer - Industrial AI ,"Levallois Perret, Île-de-France, FR",,,https://jobs.smartrecruiters.com/Devoteam/744000164819610,smartrecruiters
+0,2,Devoteam,Foward Deployed Engineer -  H/F,"Levallois-Perret, IDF, FR",,,https://jobs.smartrecruiters.com/Devoteam/744000164319524,smartrecruiters
+0,2,Devoteam,Google Cloud AI Engineer,"Madrid, MD, ES",,,https://jobs.smartrecruiters.com/Devoteam/744000164026899,smartrecruiters
+0,2,Dropbox,Solutions Engineer,Remote - US: All locations,,,https://jobs.dropbox.com/listing/8411560?gh_jid=8411560,greenhouse
+0,2,EVERIENCE, AI Engineer GenAI Microsoft - F/H - Martigues,"Martigues, Provence-Alpes-Côte d'Azur, FR",,,https://jobs.smartrecruiters.com/EVERIENCE/744000164801325,smartrecruiters
 0,2,fantom-corporation,Machine Learning Engineer - SME,"McLean, VA",,,https://jobs.lever.co/fantom-corporation/c18e4501-b853-4397-a689-e5ff415a82ce,lever
+0,2,FERMÀT,Forward Deployed Engineer,"San Francisco, CA",,,https://job-boards.greenhouse.io/fermat/jobs/4533043009,greenhouse
 0,2,Fervo Energy,Agentic AI Engineer,"Golden, CO, Houston, TX, Oakland, CA",,,https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009,greenhouse
-0,2,first-resonance,Forward Deployed Engineer (D.C. / East Coast),Washington D.C. / East Coast Area,$150K – $180K • Offers Equity,,https://jobs.ashbyhq.com/first-resonance/59fab821-a048-440a-a1ea-33df0a599ae2,ashby
 0,2,fluidstack,PLM Solutions Engineer,"Austin, TX",$183K – $218K,,https://jobs.ashbyhq.com/fluidstack/8fb2a52c-9d51-4291-91ba-45b06919417d,ashby
-0,2,Glean,"Strategic Solutions Engineer, West",Remote - US,,,https://job-boards.greenhouse.io/gleanwork/jobs/4759908005,greenhouse
-0,2,hadrian-automation,Machine Learning Engineer,"Los Angeles, CA",$215K – $359K,,https://jobs.ashbyhq.com/hadrian-automation/a4dd4748-9825-4090-885c-a79e475f8952,ashby
+0,2,formance,"Solutions Engineer, Ledger",New York,$160K – $200K • Offers Equity • Offers Commission,,https://jobs.ashbyhq.com/formance/76495d1a-c109-47a9-9ca1-ff6bf603073f,ashby
+0,2,General Dynamics Missions System International,"Full-Stack Software Developer, AI & Enterprise Applications","Ottawa, ON, CA",,,https://jobs.smartrecruiters.com/GDMSI/744000164405628,smartrecruiters
+0,2,GoGuardian,Solutions Engineer,United States,,,https://job-boards.greenhouse.io/goguardian/jobs/4733071006,greenhouse
 0,2,happyrobot.ai,Forward Deployed Engineer,A Coruña,,,https://jobs.ashbyhq.com/happyrobot.ai/68eacfb3-4b22-4f6b-969c-8dcb97e9238f,ashby
+0,2,harmattan-ai,Machine Learning Engineer (Detect & Track Distillation),Lausanne,,,https://jobs.ashbyhq.com/harmattan-ai/8aeeb96f-70b1-4bb1-a03a-05611683d7a9,ashby
 0,2,Hearst,AI Defense Engineer ,"New York, NY, United States",,,https://job-boards.greenhouse.io/hearst/jobs/4528910009,greenhouse
 0,2,Herald,AI Engineer,"Remote (anywhere in the world) or on site in Brussels, New York or Boston",,,https://job-boards.greenhouse.io/heraldapi/jobs/5497505008,greenhouse
-0,2,Hone Health,Machine Learning Engineer - Health AI,Remote,,,https://job-boards.greenhouse.io/honehealth/jobs/5496117008,greenhouse
+0,2,IFS,Forward Deployed AI Engineer,"Staines-upon-Thames, England, GB",,,https://jobs.smartrecruiters.com/IFS1/744000164764299,smartrecruiters
+0,2,IFS,Forward deployed engineer - M&A group,"Colombo, Western Province, LK",,,https://jobs.smartrecruiters.com/IFS1/744000164721460,smartrecruiters
 0,2,interface-ai,"Applied AI Engineer, Business Automation",San Francisco,,,https://jobs.ashbyhq.com/interface-ai/c4d8b111-8084-4e02-86d5-c28591439612,ashby
+0,2,jellyfishcareers,AI Developer for E-Learning Products,Manchester,,,https://jobs.ashbyhq.com/jellyfishcareers/68ab2bcb-aa3b-4d41-a0ad-25aa7b08836b,ashby
+0,2,jobgether,Forward Deployed Engineer / On-Device ML | Speech AI Startup | Android & Qualcomm,US,,,https://jobs.lever.co/jobgether/f2fadd60-be11-4d3c-99be-0fabf59eba68,lever
+0,2,jobgether,Professional Services Technical Operations Engineer- Agentic AI,US,,,https://jobs.lever.co/jobgether/007ab0ad-7cfb-47b0-abf0-d9527dc3813c,lever
+0,2,Lazarus,Applied AI Engineer,"Boston, Massachusetts, United States; United States",,,https://job-boards.greenhouse.io/lazarusenterprises/jobs/5312032007,greenhouse
 0,2,Lunon,Forward Deployed Engineer,Remote (US),$170K – $200K • Offers Equity,,https://jobs.ashbyhq.com/Lunon/200419ec-eb12-463a-beef-49e0175b3fee,ashby
-0,2,mirage,"Software Engineer, AI Developer Platform ","Union Square, New York City",$175K – $300K • Offers Equity,,https://jobs.ashbyhq.com/mirage/a540a037-4306-45de-b2be-968df8ca6b8d,ashby
 0,2,mistral.ai,Applied AI Engineer,Munich,,,https://jobs.ashbyhq.com/mistral.ai/4afd26e3-0e10-42cf-ade5-b4d04ba30997,ashby
-0,2,openai,Forward Deployed Engineer (FDE) - AI Infra - SF,San Francisco,$185K – $300K • Offers Equity,,https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce,ashby
-0,2,OpenSesame,AI Automation Engineer,Remote,,,https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659,greenhouse
+0,2,Motus,"AI & Automation Engineer, Revenue Operations","United States or Ontario, Canada",,,https://job-boards.greenhouse.io/motus/jobs/8399004,greenhouse
+0,2,noialabs,Founding Machine Learning Engineer ,Los Angeles,,,https://jobs.ashbyhq.com/noialabs/0026e222-4c96-423d-990c-8b4980837203,ashby
 0,2,OpenSesame,"Applied AI Engineer, Internal Automation",Remote,,,https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728,greenhouse
-0,2,pragmatike,Golang Engineer (Cloud/AI Infra),Ukraine,,,https://jobs.ashbyhq.com/pragmatike/0de6029f-c892-40ba-a4a7-20ab9a5867d5,ashby
+0,2,OpenSesame,AI Automation Engineer,Remote,,,https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659,greenhouse
 0,2,provectus,AI Engineer,New York,,,https://jobs.lever.co/provectus/2165f0df-0215-4abf-81f0-72d44e059e34,lever
-0,2,provectus,Forward Deployed Engineer,New York,,,https://jobs.lever.co/provectus/5c0f91d1-9a44-49db-a3a8-248bb0522074,lever
-0,2,RE:BUILD,Forward Deployed Software Engineer - Manufacturing Systems ,"Rock Hill, SC",,,https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4760353005,greenhouse
-0,2,skydio,"Solutions Engineer, Federal – U.S. Army",US Remote,,,https://jobs.ashbyhq.com/skydio/b05bf969-67d8-4cf6-aa55-badd60a378d1,ashby
-0,2,skydio,"Solutions Engineer, Federal – U.S. Special Operations Command",US Remote,,,https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e,ashby
-0,2,snowflake,"Forward Deployed Engineer, Frontier Engineering",IN-Bangalore-MSO,,,https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6,ashby
-0,2,snowflake,Forward Deployed Engineer,AU-Sydney,,,https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e,ashby
-0,2,SpaceX,Forward Deployed Engineer,"San Francisco, CA",,,https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002,greenhouse
-0,2,SpaceX,Forward Deployed Engineer - Public Sector,"San Francisco, CA",,,https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002,greenhouse
-0,2,SpaceX,"Security Engineer, GRC Frameworks & AI Governance","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946181002?gh_jid=8946181002,greenhouse
-0,2,thumbtack,"Full-Stack Engineer, AI Platform","Remote, United States",,,https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae,ashby
+0,2,provectus,Forward Deployed Engineer.,New York,,,https://jobs.lever.co/provectus/ff3fbf22-a485-4813-b9c3-27d712dc6260,lever
+0,2,Reddit,Machine Learning Engineer,"San Francisco, CA",,,https://job-boards.greenhouse.io/reddit/jobs/8433778,greenhouse
+0,2,Reolink,Machine Learning Engineer | Speech / Audio / Voice ,Tai Seng Exchange ,,,https://job-boards.greenhouse.io/reolink/jobs/4531762009,greenhouse
+0,2,Seekr,AI Engineer ,"Austin, Texas, United States; Menlo Park, California, United States; Reston, Virginia, United States",,,https://www.seekr.com/careers/?gh_jid=4759501005,greenhouse
+0,2,Septeo,AI Engineer H/F,"Lattes, Occitanie, FR",,,https://jobs.smartrecruiters.com/Septeo/744000164844949,smartrecruiters
+0,2,Sia,Machine learning Engineer,"Rotterdam, NL",,,https://jobs.smartrecruiters.com/Sia/744000165005155,smartrecruiters
+0,2,Sopra Steria,AI Agent Engineer,"Nieuwegein, UT, NL",,,https://jobs.smartrecruiters.com/SopraSteria1/744000164341549,smartrecruiters
+0,2,Sportradar,Machine Learning Engineer (m/f/d) ,"Ljubljana, SI",,,https://jobs.smartrecruiters.com/Sportradar/744000164814253,smartrecruiters
+0,2,Ströer SE & Co. KGaA (Ströer Gruppe),Fullstack Engineer AI (m/w/d),"Köln, NRW, DE",,,https://jobs.smartrecruiters.com/StrerSECoKGaAStrerGruppe/744000164540330,smartrecruiters
+0,2,Ströer SE & Co. KGaA (Ströer Gruppe),Product Engineer AI-Agents (m/w/d),"Köln, NRW, DE",,,https://jobs.smartrecruiters.com/StrerSECoKGaAStrerGruppe/744000164249237,smartrecruiters
+0,2,Syncreon Consulting,Gen AI Developer - W2 Position,"Plano, TX, US",,,https://jobs.smartrecruiters.com/syncreonconsulting/744000165102924,smartrecruiters
+0,2,Talkdesk,Applied AI Engineer,Remote - United States,,,https://job-boards.greenhouse.io/talkdesk2/jobs/8400416,greenhouse
 0,2,thumbtack,"Software Engineer, AI/ML Infrastructure ","Remote, Ontario",,,https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb,ashby
-0,2,Twilio,Machine Learning Engineer 4,Remote - US,,,https://job-boards.greenhouse.io/twilio/jobs/8405831,greenhouse
-0,2,Unlimited Technology,Solutions Engineer,Remote East Coast Based ,,,https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5496445008,greenhouse
-0,2,valinor,"Solutions Engineer, Manufacturing","Washington, D.C.",,,https://jobs.ashbyhq.com/valinor/68474c6f-decf-4726-8e4b-8eb2b410f4f4,ashby
+0,2,Tieto,Cloud Native Systems Engineer – Kubernetes & AI Workloads - Tieto Tech Consulting (m/f/d),"Brno, CZ",,,https://jobs.smartrecruiters.com/Tieto2/744000164801319,smartrecruiters
+0,2,Tieto,AI Engineer - Tieto Banktech (m/f/d),"Trondheim, NO",,,https://jobs.smartrecruiters.com/Tieto2/744000164299209,smartrecruiters
+0,2,town,"Security Engineer, AI Fraud and Abuse",San Francisco,,,https://jobs.ashbyhq.com/town/00fb7080-3d11-404e-aff2-5794eef64d52,ashby
+0,2,TRIGO,Stage PFE – AI Engineer ( Possibilité d'embauche),"Tangier, Tangier-Tétouan-Al Hoceima, MA",,,https://jobs.smartrecruiters.com/Trigo/744000164003059,smartrecruiters
+0,2,valdera,Founding Solutions Engineer,"Remote, New York, NY",,,https://jobs.lever.co/valdera/b5922d5f-244a-444a-80d6-e4b924c8e45a,lever
+0,2,Wavestone,Stage de fin d'études - Consultant·e Data et AI Engineer (H/F),"Puteaux, IDF, FR",,,https://jobs.smartrecruiters.com/Wavestone1/744000164354862,smartrecruiters
+0,2,Wavestone,Stage de fin d'études - Consultant·e Machine Learning & AI Engineer (H/F),"Puteaux, IDF, FR",,,https://jobs.smartrecruiters.com/Wavestone1/744000164354710,smartrecruiters
+0,2,Wavestone,AI & Agentic Engineer - Stage de fin d'études (H/F),"Puteaux, IDF, FR",,,https://jobs.smartrecruiters.com/Wavestone1/744000164349100,smartrecruiters
+0,2,Waymo,"Machine Learning Engineer, DRV, Scenes","Mountain View, California, United States, San Francisco, California, United States",,,https://careers.withwaymo.com/jobs?gh_jid=8435392,greenhouse
+0,2,WhiteTech,(FDE)/ AI Solutions Engineer,Remote,,,https://job-boards.eu.greenhouse.io/whitetech/jobs/5058438101,greenhouse
 0,2,WhiteWater Midstream,AI Developer,"Austin, TX",,,https://job-boards.greenhouse.io/whitewatermidstream/jobs/5316134007,greenhouse
+0,2,"Woongjin, Inc",GEN AI Software Engineer,"Plano, TX, US",,,https://jobs.smartrecruiters.com/WJCompany/744000164416449,smartrecruiters
 0,2,worldengine,"Forward Deployed Engineer, Robotics Data Delivery",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/89577db4-b07c-4ec6-9017-adfb45ca480e,ashby
-0,2,zoox,Machine Learning Engineer - Planning,"Foster City, CA",,,https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08,lever
+0,3,1mind,Cloud Infrastructure Platform Engineer,Remote - US,$175K – $225K • Offers Equity,,https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39,ashby
 0,3,1password,"Security Engineer, Threat Intelligence",Remote (United States | Canada),,,https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e,ashby
-0,3,1x,Quality Engineer Manufacturing ,"Hayward, CA",$90K – $150K • Offers Equity,,https://jobs.ashbyhq.com/1x/1fc6f14f-2ecc-4ceb-a988-5d5f7ca041d1,ashby
-0,3,1x,Robotics Deployment Engineer,"San Carlos, CA",$118K – $151K • Offers Equity,,https://jobs.ashbyhq.com/1x/93ffa012-5a89-4335-9231-77e96e18adfa,ashby
 0,3,1x,CNC Programmer,"Hayward, CA",$100K – $140K • Offers Equity,,https://jobs.ashbyhq.com/1x/b3ee4ff9-05e9-43f2-a525-592523d02bca,ashby
-0,3,Accenture Federal Services,Big Data Engineer,"Arlington, VA",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4732508006?gh_jid=4732508006,greenhouse
-0,3,Accenture Federal Services,Cloud Engineer,"Edwards AFB, CA",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4732870006?gh_jid=4732870006,greenhouse
-0,3,Accenture Federal Services,Cloud Engineer / Back End Java Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4721353006?gh_jid=4721353006,greenhouse
-0,3,Accenture Federal Services,Corporate Quality Engineer,"Arlington, VA",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4733440006?gh_jid=4733440006,greenhouse
-0,3,Accenture Federal Services,Network Engineer,"Reston, VA",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4733355006?gh_jid=4733355006,greenhouse
-0,3,Accenture Federal Services,Oracle Fusion Cloud - EPBCS Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4714045006?gh_jid=4714045006,greenhouse
+0,3,AbbVie,"Engineer, Quality","Tempe, AZ, US",,,https://jobs.smartrecruiters.com/AbbVie/3743990017193666,smartrecruiters
+0,3,AbbVie,Process Equipment Engineer,"Sligo, SO, IE",,,https://jobs.smartrecruiters.com/AbbVie/3743990017177701,smartrecruiters
+0,3,AbbVie,Warehouse Management Systems Engineer,"North Chicago, IL, US",,,https://jobs.smartrecruiters.com/AbbVie/3743990017169226,smartrecruiters
+0,3,AbbVie,"Packaging Equipment Engineer (all genders) - Vollzeit, unbefristet","Ludwigshafen am Rhein, RP, DE",,,https://jobs.smartrecruiters.com/AbbVie/3743990017124845,smartrecruiters
+0,3,ableserve,Building Engineer,"Waddell, AZ",,,https://jobs.lever.co/ableserve/ce421b24-e099-47a1-984b-41d1877a8d32,lever
+0,3,ABOUT YOU SE & Co. KG,Software Engineer - Supply Data Solutions (all genders),"Hamburg, HH, DE",,,https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000165077931,smartrecruiters
+0,3,ABOUT YOU SE & Co. KG,Quality Assurance Engineer - Panels (all genders),"Hamburg, HH, DE",,,https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000164043019,smartrecruiters
+0,3,ABOUT YOU SE & Co. KG,Quality Assurance Engineer - Panels (all genders),"Hamburg, HH, DE",,,https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000164042609,smartrecruiters
 0,3,Accenture Federal Services,Oracle Visual Builder PaaS Extensions Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4713822006?gh_jid=4713822006,greenhouse
+0,3,Accenture Federal Services,Oracle Fusion Cloud - EPBCS Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4714045006?gh_jid=4714045006,greenhouse
 0,3,Accenture Federal Services,Pega Application Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4732874006?gh_jid=4732874006,greenhouse
-0,3,Accenture Federal Services,PeopleSoft Developer,"Washington, DC",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4732858006?gh_jid=4732858006,greenhouse
-0,3,Accenture Federal Services,ServiceNow Developer,"Suitland, MD",,,https://boards.greenhouse.io/accenturefederalservices/jobs/4732674006?gh_jid=4732674006,greenhouse
-0,3,AEVEX,Aeromechanical Engineer I,"Tampa, Florida, United States",,,https://job-boards.greenhouse.io/aevexaerospace/jobs/5467382008,greenhouse
-0,3,AEVEX,Software Engineer 3,"Tampa, Florida, United States",,,https://job-boards.greenhouse.io/aevexaerospace/jobs/5491601008,greenhouse
-0,3,Affirm,"Software Engineer II, Fullstack (Zero to One Labs)",Remote US,,,https://job-boards.greenhouse.io/affirm/jobs/8207833003,greenhouse
-0,3,Air,Data Engineer,"Pittsburgh, Pennsylvania, United States",,,https://job-boards.greenhouse.io/air/jobs/4531343009,greenhouse
-0,3,Alarm.com,DevOps Engineer,"Tysons, Virginia",,,https://job-boards.greenhouse.io/alarmcom/jobs/8936184002,greenhouse
-0,3,Alarm.com,Networking Engineer,"Tysons, Virginia",,,https://job-boards.greenhouse.io/alarmcom/jobs/8916836002,greenhouse
-0,3,allen-control-systems,Systems Safety Engineer - All Levels,"Austin, TX",,,https://jobs.ashbyhq.com/allen-control-systems/3075ceee-6a85-4170-9ffc-3e2f11697db7,ashby
+0,3,AccorCorpo,Digital Workplace Security Engineer (F/M/X),"Issy-les-Moulineaux, IDF, FR",,,https://jobs.smartrecruiters.com/AccorCorpo/744000164063666,smartrecruiters
+0,3,AccorHotel,Chief Engineer,"Hamilton, Waikato Region, NZ",,,https://jobs.smartrecruiters.com/AccorHotel/744000164888024,smartrecruiters
+0,3,AccorHotel,Maintenance Engineer,"Bentonville, AR, US",,,https://jobs.smartrecruiters.com/AccorHotel/744000164393800,smartrecruiters
+0,3,AccorHotel,Engineer,"New Orleans, LA, US",,,https://jobs.smartrecruiters.com/AccorHotel/744000164052609,smartrecruiters
+0,3,Adler & Allan,Installation Engineer,"Sheffield, England, GB; Manchester, England, GB; Doncaster, England, GB; Leeds, England, GB; Birmingham, England, GB",,,https://jobs.smartrecruiters.com/AdlerAllan1/744000165059519,smartrecruiters
+0,3,Adler & Allan,Data Engineer,"Lee Mill Bridge, England, GB",,,https://jobs.smartrecruiters.com/AdlerAllan1/744000164993887,smartrecruiters
+0,3,Adler & Allan,Engineer,"Portsmouth, England, GB",,,https://jobs.smartrecruiters.com/AdlerAllan1/744000164785290,smartrecruiters
+0,3,AECOM,Electrical Engineer - HV Substation Design (UK & Ireland) ,"Leeds, GB; Newcastle-upon-Tyne, GB; Bristol, IE; Birmingham, GB; Manchester, GB; Glasgow, GB; Cork, IE",,,https://jobs.smartrecruiters.com/AECOM2/744000165105189,smartrecruiters
+0,3,AECOM,Entry Level Civil Engineer,"Grand Rapids, MI, US",,,https://jobs.smartrecruiters.com/AECOM2/744000165064557,smartrecruiters
+0,3,AECOM,Highways Drainage Engineer ,"Newcastle, GB; Birmingham, GB; Manchester, GB; St Albans, GB; Cardiff, GB; Bristol, GB",,,https://jobs.smartrecruiters.com/AECOM2/744000165021449,smartrecruiters
+0,3,AECOM,Graduate Water Consultant / Engineer  ,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/AECOM2/744000164993894,smartrecruiters
+0,3,AECOM,Engineer - Instrumentation (Water/Wastewater),"Mumbai, TIMES SQUARE, IN",,,https://jobs.smartrecruiters.com/AECOM2/744000164961680,smartrecruiters
+0,3,AECOM,Environmental Scientist  / Engineer / Hydrogeologist ,"Cairns, QLD, AU",,,https://jobs.smartrecruiters.com/AECOM2/744000164941489,smartrecruiters
+0,3,AECOM,Entry-Level Traffic Engineer,"Hunt Valley, MD, US",,,https://jobs.smartrecruiters.com/AECOM2/744000164823039,smartrecruiters
+0,3,AECOM,Apprentice Electrical Engineer (SCQF Level 10 )  (Transmission & Distribution) - Glasgow - start August 26 onwards,"Glasgow, Scotland, GB",,,https://jobs.smartrecruiters.com/AECOM2/744000164782214,smartrecruiters
+0,3,AECOM,Junior Engineer - Bridges & Structures (Asystent Projektanta Mostów i Konstrukcji),"Warszawa, PL",,,https://jobs.smartrecruiters.com/AECOM2/744000164730689,smartrecruiters
+0,3,AECOM,Project Engineer,"Denver, CO, US",,,https://jobs.smartrecruiters.com/AECOM2/744000164656608,smartrecruiters
+0,3,AFRY,Platform Developer (PaaS Developer),"Karlskrona, Blekinge County, SE",,,https://jobs.smartrecruiters.com/AFRY/744000164820986,smartrecruiters
+0,3,AFRY,Structural Engineer,"Varkaus, North Savo, FI",,,https://jobs.smartrecruiters.com/AFRY/744000164545149,smartrecruiters
+0,3,AFRY,Electrical Engineer,"Kouvola, Kymenlaakso, FI",,,https://jobs.smartrecruiters.com/AFRY/744000164261652,smartrecruiters
+0,3,agile-defense,Developer II,"Quantico, VA",,,https://jobs.lever.co/agile-defense/6ed1d475-032a-4d63-b6e2-75f5662f5c51,lever
+0,3,airspace-intelligence.com,Fullstack Engineer,"Boston, US","$170K – $300K • ASI is dedicated to maintaining fair and equitable compensation practices. The salary range provided for this role reflects the minimum and maximum cash compensation targets for candidates across all U.S. locations and levels of expertise/experience. Additionally, all employees receive generous equity packages and have access to a comprehensive benefits offering. Actual compensation packages are determined based on relevant skills, experience, education and training. For more information, connect with the recruiting team or Hiring Manager during the process as they can provide more detailed information about the salary range based on the applicant’s position level and location within the overall range.",,https://jobs.ashbyhq.com/airspace-intelligence.com/77960f3f-d131-40b7-93ba-e50fcc608262,ashby
+0,3,AJ Bell,Software Engineer (GenAI),"Manchester, England, GB",,,https://jobs.smartrecruiters.com/AJBell1/744000165010471,smartrecruiters
+0,3,ajax,Supplier Quality Engineer,Dongguan,,,https://jobs.lever.co/ajax/59a90757-818d-47e4-924b-f972f34f34e5,lever
+0,3,alan,Security Software Engineer (x/f/m) - Tech Foundations,"Anywhere in France, Belgium, Spain",,,https://jobs.ashbyhq.com/alan/3d583840-d762-45a7-ac7e-07b590c6cbd2,ashby
+0,3,aleph,RevOps Engineer,Americas,$71K – $195K • Offers Equity • Multiple Ranges,,https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2,ashby
+0,3,alice-bob,Junior Cleanroom Maintenance Engineer H/F,Aubervilliers,,,https://jobs.lever.co/alice-bob/ace2534c-21cb-4394-a130-21ea3e1b18f7,lever
 0,3,allen-control-systems,Aerospace Engineer-All Levels,"San Francisco, CA",$107K – $295K,,https://jobs.ashbyhq.com/allen-control-systems/fd575eb6-256d-4157-974d-fc1faae6e4ce,ashby
-0,3,ALTEN Technology USA,Lab Automation Engineer,"Wilmington, MA",,,https://job-boards.greenhouse.io/altentechnologyusa/jobs/5315052007,greenhouse
+0,3,allen-control-systems,Systems Safety Engineer - All Levels,"Austin, TX",,,https://jobs.ashbyhq.com/allen-control-systems/3075ceee-6a85-4170-9ffc-3e2f11697db7,ashby
+0,3,ALTEN,Backend Engineer,"Valbonne, Provence-Alpes-Côte d'Azur, FR",,,https://jobs.smartrecruiters.com/ALTEN/744000165052889,smartrecruiters
+0,3,ALTEN,Cloud / DevOps Engineer (all gender),"Munich, BY, DE",,,https://jobs.smartrecruiters.com/ALTEN/744000164965875,smartrecruiters
+0,3,ALTEN,Scrum Master / Release Train Engineer (RTE) H/F,"Boulogne-Billancourt, IDF, FR",,,https://jobs.smartrecruiters.com/ALTEN/744000164766129,smartrecruiters
+0,3,ALTEN,Data engineer (H/F),"Grenoble, Auvergne-Rhône-Alpes, FR",,,https://jobs.smartrecruiters.com/ALTEN/744000164519119,smartrecruiters
+0,3,ALTEN,System Verification & Validation Engineer – Medical Devices (all gender),"Schweinfurt, BY, DE",,,https://jobs.smartrecruiters.com/ALTEN/744000164512264,smartrecruiters
+0,3,ALTEN,HVAC Design Engineer - Nuclear ,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164504159,smartrecruiters
+0,3,ALTEN,Civil Engineer - Energy ,"Bridgwater, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164504049,smartrecruiters
+0,3,ALTEN,Electrical Engineer - Cable Sizing/Routing,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164499414,smartrecruiters
+0,3,ALTEN,Civil Structural Design Engineer - Nuclear,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164503628,smartrecruiters
+0,3,ALTEN,Junior Electrical Instrumentation & Control (I&C) Engineer,"Dunbar, Scotland, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164503409,smartrecruiters
+0,3,ALTEN,Civil Engineer ,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164501289,smartrecruiters
+0,3,ALTEN,Systems Integration Engineer ,"Derby, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164318575,smartrecruiters
+0,3,ALTEN,Thermal Design Engineer,"Derby, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164315697,smartrecruiters
+0,3,ALTEN,V.I.E System Engineer Aeronautics (all gender),"Manching, BY, DE",,,https://jobs.smartrecruiters.com/ALTEN/744000164252574,smartrecruiters
+0,3,ALTEN,AIT Engineer ,"Portsmouth, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164080099,smartrecruiters
+0,3,ALTEN,Spacecraft Electrical Test Operator Engineer ,"Stevenage, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164079889,smartrecruiters
+0,3,ALTEN,Junior Systems Engineer ,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164079859,smartrecruiters
+0,3,ALTEN,Design Engineer - NX CAD,"Gaydon, England, GB",,,https://jobs.smartrecruiters.com/ALTEN/744000164079779,smartrecruiters
 0,3,ALTEN Technology USA,Signaling Installation Design Engineer,"Pittsburgh, Pennsylvania, United States",,,https://job-boards.greenhouse.io/altentechnologyusa/jobs/5314950007,greenhouse
-0,3,ALTEN Technology USA,Systems Certification & Compliance Engineer,"Burlington, Vermont, United States",,,https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312184007,greenhouse
 0,3,ALTEN Technology USA,System Verification and Validation Engineer,"Burlington, Vermont, United States",,,https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312249007,greenhouse
-0,3,ALTEN Technology USA,Warehouse & Inventory Control Engineer,"Ironton, Ohio, United States",,,https://job-boards.greenhouse.io/altentechnologyusa/jobs/5316017007,greenhouse
-0,3,Anduril Industries,Battery Modeling and Simulation Engineer,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5293550007?gh_jid=5293550007,greenhouse
-0,3,Anduril Industries,"Battery Prototype Design Engineer, Missiles ","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5287793007?gh_jid=5287793007,greenhouse
-0,3,Anduril Industries,Battery Welding Engineer,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5293552007?gh_jid=5293552007,greenhouse
-0,3,Anduril Industries,"Chief Engineer, Radar Systems","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007,greenhouse
-0,3,Anduril Industries,"Electrical Design Engineer, Expeditionary Systems","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007,greenhouse
-0,3,Anduril Industries,Electrical Engineer,"Quincy, Massachusetts, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5285497007?gh_jid=5285497007,greenhouse
-0,3,Anduril Industries,"Electrical Engineer, Air Defense","Irvine, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5306978007?gh_jid=5306978007,greenhouse
-0,3,Anduril Industries,"Electromechanical Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308852007?gh_jid=5308852007,greenhouse
-0,3,Anduril Industries,"Electromechanical Engineer, Missiles","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308829007?gh_jid=5308829007,greenhouse
-0,3,Anduril Industries,"Embedded Software Engineer, Manufacturing ","Irvine, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007,greenhouse
-0,3,Anduril Industries,"Fluid Systems & Actuation Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007,greenhouse
-0,3,Anduril Industries,"Fuel Systems Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007,greenhouse
-0,3,Anduril Industries,"Fuel Systems Engineer, Missiles","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007,greenhouse
-0,3,Anduril Industries,"Mass Properties Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308936007?gh_jid=5308936007,greenhouse
-0,3,Anduril Industries,"Mass Properties Engineer, Missiles ","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308927007?gh_jid=5308927007,greenhouse
-0,3,Anduril Industries,"Mechanical Engineer, Air Defense","Irvine, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5306980007?gh_jid=5306980007,greenhouse
-0,3,Anduril Industries,"Mechanisms Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308840007?gh_jid=5308840007,greenhouse
-0,3,Anduril Industries,"Mechanisms Engineer, Missiles ","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007,greenhouse
-0,3,Anduril Industries,Mission Software Engineer,"Waltham, Massachusetts, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5316220007?gh_jid=5316220007,greenhouse
-0,3,Anduril Industries,"Mission Software Engineer, Intelligence Systems","Reston, Virginia, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007,greenhouse
-0,3,Anduril Industries,Mission Systems Electrical Engineer,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5313366007?gh_jid=5313366007,greenhouse
-0,3,Anduril Industries,"Mission Systems Radar Engineer, Clearance Eligible","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5315176007?gh_jid=5315176007,greenhouse
-0,3,Anduril Industries,Mission Systems Software Engineer,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007,greenhouse
-0,3,Anduril Industries,Payload Electrical Engineer,"Costa Mesa, California, United States; Santa Ana, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5313372007?gh_jid=5313372007,greenhouse
-0,3,Anduril Industries,Product Quality Engineer - Barracuda,"Santa Ana, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007,greenhouse
-0,3,Anduril Industries,Product Sourcing Engineer,"Fort Collins, Colorado, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5236061007?gh_jid=5236061007,greenhouse
-0,3,Anduril Industries,Realtime Software Engineer,"Waltham, Massachusetts, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007,greenhouse
-0,3,Anduril Industries,RF Engineer,"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007,greenhouse
-0,3,Anduril Industries,Site Reliability Engineer 2 - Production Engineering,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007,greenhouse
+0,3,amber,Technical Implementation Engineer (F/M/*),Köln,€50K – €75K,,https://jobs.ashbyhq.com/amber/f31433d3-05dd-407c-bfcd-691618b6f023,ashby
+0,3,Ambrosia-Energy,Mechanical Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/Ambrosia-Energy/8ddcc4c9-1708-43ac-89e1-11b072e187f4,ashby
+0,3,amtengineering,Entry Level Civil Engineer - Water / Wastewater Engineering,"Towson, Maryland; Rockville, Maryland; Herndon, Virginia",,,https://jobs.lever.co/amtengineering/540203be-cfd9-4d85-8b62-b8d5e5517c98,lever
 0,3,Anduril Industries,System Diagnostic Engineer,"Waltham, Massachusetts, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5300947007?gh_jid=5300947007,greenhouse
-0,3,Anduril Industries,"Systems Integration Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308871007?gh_jid=5308871007,greenhouse
+0,3,Anduril Industries,Mission Systems Electrical Engineer,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5313366007?gh_jid=5313366007,greenhouse
+0,3,Anduril Industries,"Mechanisms Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308840007?gh_jid=5308840007,greenhouse
 0,3,Anduril Industries,"Systems Integration Engineer, Missiles","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308863007?gh_jid=5308863007,greenhouse
-0,3,Anduril Industries,"Technical Operations Engineer, Andes","Irvine, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312725007?gh_jid=5312725007,greenhouse
-0,3,Anduril Industries,"Technical Operations Engineer, Hazard Zone Deployment","Irvine, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312735007?gh_jid=5312735007,greenhouse
-0,3,Anduril Industries,"Technical Operations Engineer, Middle East","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312712007?gh_jid=5312712007,greenhouse
-0,3,apex-technology-inc,Flight Software Engineer,Los Angeles,$140K – $200K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/4cabd6f4-8b6e-48cc-9554-5943c1df04bb,ashby
-0,3,apex-technology-inc,"Software Engineer, Operating Systems",Los Angeles,$140K – $200K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/4336aa85-3b5b-427c-a46e-611a9010bac3,ashby
+0,3,Anduril Industries,"Mechanisms Engineer, Missiles ","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007,greenhouse
+0,3,Anduril Industries,"Mass Properties Engineer, Missiles ","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308927007?gh_jid=5308927007,greenhouse
+0,3,Anduril Industries,"Mass Properties Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308936007?gh_jid=5308936007,greenhouse
+0,3,Anduril Industries,"Fuel Systems Engineer, Missiles","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007,greenhouse
+0,3,Anduril Industries,"Fuel Systems Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007,greenhouse
+0,3,Anduril Industries,"Fluid Systems & Actuation Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007,greenhouse
+0,3,Anduril Industries,"Electromechanical Engineer, Missiles","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308829007?gh_jid=5308829007,greenhouse
+0,3,Anduril Industries,"Electromechanical Engineer, Aircraft","Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5308852007?gh_jid=5308852007,greenhouse
+0,3,Anduril Industries,Site Reliability Engineer 2 - Production Engineering,"Costa Mesa, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007,greenhouse
+0,3,Anduril Industries,"Embedded Software Engineer, Manufacturing ","Irvine, California, United States",,,https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007,greenhouse
+0,3,Anglo American / De Beers Group,Geotechnical Engineer - Grosvenor Mine,"Moranbah, QLD, AU",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164695610,smartrecruiters
+0,3,Anglo American / De Beers Group,Mining Engineer - Grosvenor Mine,"Moranbah, QLD, AU",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164670809,smartrecruiters
+0,3,Anglo American / De Beers Group,Technical Services Engineer - Grosvenor Mine,"Moranbah, Queensland, AU",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164667169,smartrecruiters
+0,3,Anglo American / De Beers Group,Technical Services Engineer,"Spring, TX, US",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164595511,smartrecruiters
+0,3,Anglo American / De Beers Group,Reliability Engineer - Grosvenor Mine,"Moranbah, QLD, AU",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164226379,smartrecruiters
+0,3,Anglo American / De Beers Group,Mining Engineer | Capcoal,"Middlemount, QLD, AU",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164220079,smartrecruiters
+0,3,Anglo American / De Beers Group,Mining Engineer,"Middlemount, QLD, AU",,,https://jobs.smartrecruiters.com/AngloAmericanDeBeersGroup/744000164219469,smartrecruiters
+0,3,Anton Paar,Product Development Scientist/Engineer,"Ashland, VA, US",,,https://jobs.smartrecruiters.com/AntonPaar1/744000165109885,smartrecruiters
+0,3,Anton Paar,Development Engineer Product Competence (f/m/x) with a focus on battery materials and extrusion,"Duisburg, DE",,,https://jobs.smartrecruiters.com/AntonPaar1/744000164337094,smartrecruiters
+0,3,Anton Paar,CAM-Programmer (f/m/x),"Graz, Styria, AT",,,https://jobs.smartrecruiters.com/AntonPaar1/744000163973319,smartrecruiters
+0,3,anyone-ai,Python Developer (Peru),Peru - Fully Remote,$45 – $80 per hour,,https://jobs.ashbyhq.com/anyone-ai/c5bb73cb-8215-4213-8c25-99ad7b96b7de,ashby
+0,3,anyone-ai,Python Developer - Paraguay,Paraguay,$45 – $80 per hour,,https://jobs.ashbyhq.com/anyone-ai/16ea7c31-7c60-4bc9-8c10-e18108270d01,ashby
+0,3,anysignal,Licensing Engineer,"Los Angeles, CA",,,https://jobs.ashbyhq.com/anysignal/05d581ca-8a2a-4b05-8b39-00d0134ebb9d,ashby
+0,3,apex-technology-inc,Mission Integration Engineer - SV Design,Los Angeles,$120K – $150K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/5df05676-0644-4c76-845f-4cf803eb0cca,ashby
 0,3,apex-technology-inc,Mission Integration Engineer - Payload I&T,Los Angeles,$120K – $155K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/8041b533-096c-4dfb-9b25-bc4957f130ef,ashby
 0,3,apex-technology-inc,"Software Engineer, Embedded",Los Angeles,$140K – $200K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/3fcb723d-da79-4b36-847b-541d613b19d5,ashby
-0,3,apex-technology-inc,Mission Integration Engineer - SV Design,Los Angeles,$120K – $150K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/5df05676-0644-4c76-845f-4cf803eb0cca,ashby
-0,3,apex-technology-inc,Site Design Engineer - Ground Systems,Los Angeles,$130K – $170K • Offers Equity,,https://jobs.ashbyhq.com/apex-technology-inc/297684e5-c875-4ace-94f3-c6075575b675,ashby
-0,3,applied,Simulation Engineer - Vehiclesim ,Ann Arbor,$120K – $170K,,https://jobs.ashbyhq.com/applied/e9905141-0bfe-4e24-b83a-ebc9698ffe41,ashby
-0,3,applied,Systems Engineer - Robotics ,"Washington, D.C.",$140K – $180K,,https://jobs.ashbyhq.com/applied/a6756597-b30b-497b-ae1c-da66dc2912ae,ashby
-0,3,applied,Fleet Reliability Engineer,Sunnyvale,$110K – $160K,,https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b,ashby
-0,3,Arc Boat Company,Cloud Developer Security Operations Engineer,"Torrance, CA",,,https://job-boards.greenhouse.io/arcboatcompany/jobs/5497202008,greenhouse
+0,3,apex-technology-inc,"Software Engineer, Operating Systems",Los Angeles,$140K – $200K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/apex-technology-inc/4336aa85-3b5b-427c-a46e-611a9010bac3,ashby
+0,3,APM Group,Data Engineer,"Brisbane, QLD, AU; Melbourne, VIC, AU; Perth, WA, AU",,,https://jobs.smartrecruiters.com/APMGroup/6000000001611735,smartrecruiters
+0,3,Applaudo Studios,Data Integration Engineer (Microsoft Fabric),"Bogotá, Bogota, CO",,,https://jobs.smartrecruiters.com/ApplaudoStudios/744000164039269,smartrecruiters
+0,3,Applied Engineering,Electrical Design Engineer,"Brooklyn Park, MN",,,https://www.go-applied.com/careers/openings/?gh_jid=4531239009,greenhouse
+0,3,Applus IDIADA,Passive Safety Data Acquisition Engineer (temporary),"Tarragona, CT, ES",,,https://jobs.smartrecruiters.com/ApplusIDIADA1/744000165064759,smartrecruiters
+0,3,Applus IDIADA,Crash simulation engineer ,"Nagoya, Aichi, JP",,,https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164545209,smartrecruiters
+0,3,Applus IDIADA,Testing Engineer - Passive Safety,"Tarragona, CT, ES",,,https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164305469,smartrecruiters
+0,3,ARCO Companies,Electrical Engineer I,"Chicago, IL, US; Downers Grove, IL, US",,,https://job-boards.greenhouse.io/arco/jobs/4528984009,greenhouse
+0,3,arena,Cloud Infrastructure Security SWE,SF Bay Area,,,https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b,ashby
 0,3,arq,Information Security Engineer | GRC,Bogota,,,https://jobs.ashbyhq.com/ARQ/2d55ea53-40da-4614-af22-df756e649255,ashby
+0,3,Arqit,Applied GenAI Engineer / Scientist,Belfast,,,https://job-boards.eu.greenhouse.io/arqitlimited/jobs/5051344101,greenhouse
+0,3,ASM,"Engineer I, Surface Technology ",US > Arizona > Phoenix,,,https://www.asm.com/open-vacancies/?gh_jid=5056583101,greenhouse
+0,3,ASM,Field Service Engineers | Engineer What's Next,US > Arizona > Chandler; US > Arizona > Phoenix; US > Arizona > Scottsdale; US > California > San Jose; US > Idaho > Boise; US > Maine; US > Massachusetts; US > Minnesota > Bloomington; US > New York > Albany; US > New York > Fishkill; US > Oregon > Hillsboro; US > Texas > Austin; US > Texas > Richardson; US > Vermont > Burlington,,,https://www.asm.com/open-vacancies/?gh_jid=4964391101,greenhouse
+0,3,ASM,"Engineer I, Field Process",Education fields required; No education fields,,,https://www.asm.com/open-vacancies/?gh_jid=5016871101,greenhouse
+0,3,ASM,"Engineer I, Field Service",Education fields required; No education fields,,,https://www.asm.com/open-vacancies/?gh_jid=5020920101,greenhouse
 0,3,"ASSYST, Inc.",Microsoft centric - Full-Stack Developer ,Washington D.C. (Remote),,,https://job-boards.greenhouse.io/assystinc/jobs/4532421009,greenhouse
-0,3,"ASSYST, Inc.",Microsoft Security Engineer,Washington D.C. (Remote),,,https://job-boards.greenhouse.io/assystinc/jobs/4530353009,greenhouse
+0,3,ASSYSTEM,Instrumentation and Control Engineer - Commissioning,"Bridgwater, England, GB",,,https://jobs.smartrecruiters.com/ASSYSTEM/744000165002774,smartrecruiters
+0,3,ASSYSTEM,Quality Engineer,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/ASSYSTEM/744000164751449,smartrecruiters
+0,3,ASSYSTEM,Nuclear Waste Engineer,"Bridgwater, England, GB",,,https://jobs.smartrecruiters.com/ASSYSTEM/744000164334179,smartrecruiters
+0,3,ASSYSTEM,HVAC Engineer ,"Bridgwater, England, GB",,,https://jobs.smartrecruiters.com/ASSYSTEM/744000164270170,smartrecruiters
+0,3,ASSYSTEM,Mechanical Responsible Engineer  ,"Warrington, England, GB",,,https://jobs.smartrecruiters.com/ASSYSTEM/744000164046859,smartrecruiters
+0,3,astera,"Research Engineer, Evaluations, Ringtest",Emeryville HQ,$240K – $290K,,https://jobs.ashbyhq.com/astera/9d738ba6-a9bf-469a-993b-df33f56f0a73,ashby
 0,3,astro-mechanica,Test Design Engineer II,East Bay Area,$125K – $185K,,https://jobs.ashbyhq.com/Astro-Mechanica/3430b008-10bc-4adf-9681-c7f6cc470cc2,ashby
-0,3,astro-mechanica,Mechanical Design Engineer II,San Francisco,$140K – $170K,,https://jobs.ashbyhq.com/Astro-Mechanica/4c28e32c-90b7-4650-b1f4-2743d9ed8826,ashby
-0,3,astro-mechanica,Aerodynamics Engineer (Early Career),San Francisco,$130K – $145K,,https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d,ashby
 0,3,astro-mechanica,Airframe Build Engineer (Early Career),San Francisco,$120K – $130K,,https://jobs.ashbyhq.com/Astro-Mechanica/690589a3-436c-4f23-b91a-94cb0389e17b,ashby
-0,3,Astronics ,PCBA Manufacturing Engineer ,United States,,,https://job-boards.greenhouse.io/astronicscorporation/jobs/4510643009,greenhouse
+0,3,astro-mechanica,Aerodynamics Engineer (Early Career),San Francisco,$130K – $145K,,https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d,ashby
+0,3,ATEXIS,CAMO / MRO Engineer,"Albacete, CM, ES",,,https://jobs.smartrecruiters.com/atexis/744000164774956,smartrecruiters
 0,3,ATOMS Careers page,Analytics Engineer,"Seattle, WA",,,https://job-boards.greenhouse.io/cssmerge/jobs/8967076002,greenhouse
-0,3,ATOMS Careers page,Electrical Engineer,"San Francisco, CA",,,https://job-boards.greenhouse.io/cssmerge/jobs/8968951002,greenhouse
-0,3,augmodo,Computer Vision Engineer – Edge & Pipeline,United States,,,https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8,ashby
-0,3,augmodo,Computer Vision Engineer – Features & Products,United States,,,https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8,ashby
-0,3,aureliussystems,Electrical Engineer,San Francisco,$130K – $170K • Offers Equity,,https://jobs.ashbyhq.com/aureliussystems/8c8f823b-e603-4b01-8a95-30166bb21560,ashby
-0,3,aurora-operations-inc,Vehicle Integration: EDS Routing Design Engineer,"Pittsburgh, PA",,,https://jobs.ashbyhq.com/aurora-operations-inc/ef5251cf-6268-4d1c-9e7d-a914bbf316a6,ashby
+0,3,"Atwell, LLC","Civil Engineer, EIT - Land Development (Commercial)","Marietta, Georgia, United States",,,https://job-boards.greenhouse.io/atwellgroup/jobs/5314285007,greenhouse
+0,3,"Atwell, LLC",Civil Engineer - Land Development ,"Scottsdale, Arizona, United States; Miami, Florida, United States; Palm Beach Gardens, Florida, United States",,,https://job-boards.greenhouse.io/atwellgroup/jobs/5309854007,greenhouse
+0,3,"Atwell, LLC",Designer/ Engineer (Commercial Land Development),"Marietta, Georgia, United States",,,https://job-boards.greenhouse.io/atwellgroup/jobs/5314323007,greenhouse
+0,3,"Atwell, LLC",Renewable Energy Engineer - Solar/BESS,"Palm Beach Gardens, Florida, United States",,,https://job-boards.greenhouse.io/atwellgroup/jobs/5311606007,greenhouse
 0,3,Authentic,IT Systems Engineer,"Dayton, Ohio, United States",,,https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009,greenhouse
-0,3,Axon,Electrical Component Engineer I (Onsite),"Scottsdale, Arizona, United States",,,https://job-boards.greenhouse.io/axon/jobs/8220989003,greenhouse
-0,3,base-power,Compliance Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/2bd109c9-5043-4dd4-9e87-5b8f12172ff8,ashby
-0,3,base-power,Mechanical Design Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/90fceba7-4029-42e4-9e3c-cd8796f31087,ashby
+0,3,avalanchefusion,High Voltage Engineer,Tukwila,$110K – $175K • Offers Equity,,https://jobs.ashbyhq.com/avalanchefusion/2c657601-9748-4932-9f91-61ab9ba89e97,ashby
+0,3,avalanchestudios,QA Engineer [Fixed Term],Malmö,,,https://jobs.lever.co/avalanchestudios/157119f0-67b3-4704-a0bb-2a13b520890b,lever
+0,3,Averna,Electrical Engineer,"Kraków, Województwo małopolskie, PL; Wrocław, Województwo dolnośląskie, PL",,,https://jobs.smartrecruiters.com/Averna1/744000164612929,smartrecruiters
+0,3,Averna,Field Service Engineer ,"Yokohama, Naka-ku, JP",,,https://jobs.smartrecruiters.com/Averna1/744000164571570,smartrecruiters
+0,3,Avery Dennison,Operation Excellence Engineer,"Anyang, Gyeonggi-do, KR",,,https://jobs.smartrecruiters.com/AveryDennison/744000164733409,smartrecruiters
+0,3,Avery Dennison,"Brand Product Developer (Dallas, TX or Greensboro, NC)","Dallas, TX, US; Greensboro, NC, US",,,https://jobs.smartrecruiters.com/AveryDennison/744000164651799,smartrecruiters
+0,3,Avery Dennison,RFID Design Engineer ,"Great Baddow, England, GB",,,https://jobs.smartrecruiters.com/AveryDennison/744000164543139,smartrecruiters
+0,3,Avery Dennison,New Product Development (NPD) Engineer,"Chungju-si, Chungcheongbuk-do, KR",,,https://jobs.smartrecruiters.com/AveryDennison/744000164469625,smartrecruiters
+0,3,base-power,Product Compliance Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/a2249db8-1ea6-4c55-b125-b7c9a0ff6986,ashby
 0,3,base-power,Supply Chain Tooling Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/e2eb05ac-5d49-4ba8-8897-c874dd720640,ashby
-0,3,base-power,Field Reliability & Quality Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/01d90134-1fc2-4a24-89b9-e79fe5b001ad,ashby
 0,3,base-power,Supplier Industrialization Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/c8c9a0a4-6beb-446c-9add-ac4e99ec9110,ashby
+0,3,base-power,"Full Stack Software Engineer, Core Experience","Austin, TX",,,https://jobs.ashbyhq.com/base-power/f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a,ashby
+0,3,base-power,"Software Engineer, Core Experience","Austin, TX",,,https://jobs.ashbyhq.com/base-power/8526b173-27e7-4dac-a96f-c71214906758,ashby
+0,3,base-power,"Full Stack Software Engineer, Growth","Austin, TX",,,https://jobs.ashbyhq.com/base-power/ab473247-85f9-4be7-8cd8-da909e7cc9ef,ashby
+0,3,base-power,"Software Engineer, Growth","Austin, TX",,,https://jobs.ashbyhq.com/base-power/3bc0ab1f-fac8-4390-9c89-471c942725c3,ashby
+0,3,base-power,Mechanical Design Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/90fceba7-4029-42e4-9e3c-cd8796f31087,ashby
+0,3,base-power,Field Reliability & Quality Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/01d90134-1fc2-4a24-89b9-e79fe5b001ad,ashby
 0,3,base-power,"Electrical Engineer, Power Electronics","San Carlos, CA",,,https://jobs.ashbyhq.com/base-power/1f8c559e-cf28-44a0-83be-f7845a13cf94,ashby
 0,3,base-power,Electronics Design Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/617e05a6-a617-4223-9e50-1fc12a12c95d,ashby
-0,3,base-power,Environmental Health & Safety Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/747cdd22-7b07-4fa2-a00d-59b9afc6fe37,ashby
-0,3,base-power,"Software Engineer, Core Experience","Austin, TX",,,https://jobs.ashbyhq.com/base-power/8526b173-27e7-4dac-a96f-c71214906758,ashby
-0,3,base-power,"Full Stack Software Engineer, Core Experience","Austin, TX",,,https://jobs.ashbyhq.com/base-power/f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a,ashby
-0,3,base-power,"Software Engineer, Growth","Austin, TX",,,https://jobs.ashbyhq.com/base-power/3bc0ab1f-fac8-4390-9c89-471c942725c3,ashby
-0,3,base-power,"Full Stack Software Engineer, Growth","Austin, TX",,,https://jobs.ashbyhq.com/base-power/ab473247-85f9-4be7-8cd8-da909e7cc9ef,ashby
-0,3,base-power,Product Compliance Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/a2249db8-1ea6-4c55-b125-b7c9a0ff6986,ashby
 0,3,base-power,Regulatory Compliance Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/b91bcea4-5527-41fd-a437-be91d846c285,ashby
+0,3,base-power,Compliance Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/base-power/2bd109c9-5043-4dd4-9e87-5b8f12172ff8,ashby
 0,3,beaconai,"Software Engineer, iOS/Mobile",San Carlos  - Hybrid,"$135K – $168K • Offers Equity • The base salary range listed reflects the full scope of this position at L3. It is informed and defined through professional-grade salary surveys and compensation data sources. The actual offer will be determined based on the candidate's experience, background, and the level at which they are hired.",,https://jobs.ashbyhq.com/beaconai/7b0ab07f-3a5d-4ba1-9728-36cc3d69f44f,ashby
-0,3,BETA Technologies,"Qualification Engineer - Wiring Systems, Low Voltage","South Burlington, Vermont, United States",,,https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4516127009,greenhouse
-0,3,Blue Sky Innovators,Cybersecurity Systems Engineer,"Chantilly, VA",,,https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497979008,greenhouse
-0,3,Blue Sky Innovators,Data Systems Engineer,"Chantilly, VA",,,https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497984008,greenhouse
-0,3,Blue Sky Innovators,Ground Architecture Systems Engineer,"Chantilly, VA",,,https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497916008,greenhouse
-0,3,Blue Sky Innovators,Ground Enterprise Systems Engineer,"Chantilly, VA",,,https://job-boards.greenhouse.io/blueskyinnovators/jobs/5495903008,greenhouse
-0,3,Blue Sky Innovators,Systems Engineer - Cloud Messaging & Enterprise Integration,"Chantilly, VA",,,https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497648008,greenhouse
-0,3,Bot Auto,Network Engineer,"Houston, TX",,,https://job-boards.greenhouse.io/botauto/jobs/5497230008,greenhouse
-0,3,BTI360 Website,Front-End Software Engineer - (Clearance Required),"Herndon, Virginia",,,https://job-boards.greenhouse.io/bti36021/jobs/8442065,greenhouse
-0,3,BTI360 Website,Full Stack Software Engineer - Polygraph Required,"Herndon, VA",,,https://job-boards.greenhouse.io/bti36021/jobs/8431345,greenhouse
-0,3,BTI360 Website,Platform Engineer - Clearance Required,"Tysons Corner, VA",,,https://job-boards.greenhouse.io/bti36021/jobs/8353456,greenhouse
-0,3,Castelion Corporation,Multi-Axis CNC Programmer ,"Torrance, CA",,,https://job-boards.greenhouse.io/castelioncorporation/jobs/4531482009,greenhouse
-0,3,CHAOS Industries,"Chief Engineer, Electronic Warfare Payload","El Segundo, California, United States",,,https://job-boards.greenhouse.io/chaosindustries/jobs/5315221007,greenhouse
-0,3,CHAOS Industries,"Chief Engineer, Long-Range Missile Systems","El Segundo, California, United States",,,https://job-boards.greenhouse.io/chaosindustries/jobs/5315222007,greenhouse
-0,3,CHAOS Industries,Mid-Career Software Engineer,"Los Angeles, California, United States",,,https://job-boards.greenhouse.io/chaosindustries/jobs/5315958007,greenhouse
-0,3,CHAOS Industries,"Software Engineer, Numerical Computing","Washington, District of Columbia, United States",,,https://job-boards.greenhouse.io/chaosindustries/jobs/5311607007,greenhouse
-0,3,clera,Robotics and Teleoperation Engineer,San Francisco,$205K – $305K,,https://jobs.ashbyhq.com/Clera/9342486f-c5f7-4198-ba43-57881ed80183,ashby
-0,3,clera,Founding Design Engineer,Palo Alto,,,https://jobs.ashbyhq.com/Clera/69eb3154-b437-49a0-b803-63bdbb3e0b35,ashby
-0,3,clera,Founding Backend Engineer,São Paulo,$45K – $80K,,https://jobs.ashbyhq.com/Clera/d3be8453-d4fb-4955-8438-fc41693f0ec2,ashby
-0,3,clera,Product Engineer,San Francisco,$100K – $225K,,https://jobs.ashbyhq.com/Clera/c12b6aba-104c-4951-87ac-51e3cc035108,ashby
-0,3,clera,"Founding Engineer, Speech Model Training",remote,$200K – $350K,,https://jobs.ashbyhq.com/Clera/60c8b16f-e2ce-4ea7-b62f-2f3be1bc16bc,ashby
-0,3,clera,Robotics Systems Engineer,Munich,,,https://jobs.ashbyhq.com/Clera/518d02ee-ee35-49a5-9ca0-2e1e2ec6572f,ashby
-0,3,clera,QA Engineer,San Francisco,$180K – $200K,,https://jobs.ashbyhq.com/Clera/cb546c4a-cd41-4634-a645-e43704c5997e,ashby
-0,3,clera,"Founding Engineer, Infrastructure",San Francisco,$175K – $300K,,https://jobs.ashbyhq.com/Clera/f0b87974-07a5-4e48-9868-cc52e99183a7,ashby
-0,3,clera,Product Engineer (Software Engineer),San Francisco,$120K – $200K,,https://jobs.ashbyhq.com/Clera/17e6d532-8c3f-47b7-9504-67664a25efe0,ashby
-0,3,clera,Core Systems Engineer,Buenos Aires,$100K – $250K,,https://jobs.ashbyhq.com/Clera/0cc64d0f-0665-40cd-b6eb-818c582eb29f,ashby
-0,3,clera,Mid-Level Product Engineer,San Francisco,$150K – $300K,,https://jobs.ashbyhq.com/Clera/fcfac520-17fb-4939-aabe-e85a0041f6d4,ashby
-0,3,clera,Founding Engineer,Munich,€70K – €100K,,https://jobs.ashbyhq.com/Clera/577c1b60-9dd4-4abe-be95-53348ed3500a,ashby
-0,3,clera,"Product Engineer, Consumer Products",Palo Alto,$200K – $350K,,https://jobs.ashbyhq.com/Clera/b7708850-9f56-44c7-b127-3a60a1b277a9,ashby
-0,3,clera,"Software Engineer, Video Pipeline",San Francisco,$225K – $330K,,https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a,ashby
-0,3,clera,"Automation Engineer, Dealership Integrations (Software Engineer)",San Francisco,,,https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905,ashby
-0,3,clera,"Founding Engineer, Recommendation Systems",San Francisco,$130K – $170K,,https://jobs.ashbyhq.com/Clera/85046463-d44c-44fa-b95c-1d8c3f0b77cb,ashby
-0,3,clera,Front-end Engineer,Bucharest,$100K,,https://jobs.ashbyhq.com/Clera/d5dc9032-a19f-4f57-be39-36dd9732beeb,ashby
-0,3,clera,Platform Engineer (Kubernetes),San Francisco,$180K – $210K,,https://jobs.ashbyhq.com/Clera/6272ab62-dd07-4d2e-a92e-96d4659e1b9d,ashby
-0,3,clera,Founding Harness Engineer,San Francisco,$200K,,https://jobs.ashbyhq.com/Clera/4d878a3a-cd8d-4862-952b-a26f395aa756,ashby
-0,3,clera,"Data Infrastructure Engineer, Query Engine",San Mateo,,,https://jobs.ashbyhq.com/Clera/f9d50cfb-9bd5-4f48-94ba-9ffe95a0c9fe,ashby
-0,3,clera,Founding Data Engineer,San Francisco,$170K – $200K,,https://jobs.ashbyhq.com/Clera/58b861a4-8f04-4a6a-9fb5-e41a405c3dc7,ashby
-0,3,clera,Mid-Level Software Engineer (L2-L3),remote,,,https://jobs.ashbyhq.com/Clera/bc92529c-ca1b-4fbb-b6c4-4e6ca7a8f540,ashby
-0,3,clera,"Founding Engineer, Inference",remote,$200K – $350K,,https://jobs.ashbyhq.com/Clera/e184cb2e-8a13-4335-a948-e9bbe6e8d78f,ashby
-0,3,clera,Founding Product Engineer,Munich,€85K – €140K,,https://jobs.ashbyhq.com/Clera/05c7448f-a03d-4c6a-bc30-a87f38412b98,ashby
-0,3,clera,Robot Learning Engineer,Munich,,,https://jobs.ashbyhq.com/Clera/7df07d3d-1b49-4933-a765-93760873d206,ashby
+0,3,Benesch,Railroad Structural Review/Design Project Engineer- Public Projects ,"Bellevue, NE; Chicago, IL; Naperville, IL; Cincinnati, OH; Denver, CO; Jacksonville, FL; Omaha, NE",,,https://www.benesch.com/job-openings/5313262007?gh_jid=5313262007,greenhouse
+0,3,Bertelsmann-Jobs,System Engineer Parallels RAS / Application & Desktop Virtualization (m/w/d),"Gütersloh, Nordrhein-Westfalen, DE",,,https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164251008,smartrecruiters
+0,3,Bertelsmann-Jobs,R&D Automation Engineer,"Plewiska, PL",,,https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164036189,smartrecruiters
+0,3,Bertelsmann-Jobs,Robotics Engineer (R&D),"Plewiska, PL",,,https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164036019,smartrecruiters
+0,3,Bertelsmann-Jobs,System Engineer Parallels RAS / Desktop Virtualization (m/w/d),"Gütersloh, Nordrhein-Westfalen, DE",,,https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164010196,smartrecruiters
+0,3,BESIX,Project Engineer,"Brussels, Brussels, BE",,,https://jobs.smartrecruiters.com/BESIX/744000164759339,smartrecruiters
+0,3,bet365,Regulatory Data Developer (GCP),"Manchester, England, GB; Stoke-on-Trent, England, GB",,,https://jobs.smartrecruiters.com/Bet3651/744000164592139,smartrecruiters
+0,3,bet365,"Maintenance Engineer, HVAC","Stoke-on-Trent, England, GB",,,https://jobs.smartrecruiters.com/Bet3651/744000164582280,smartrecruiters
+0,3,bet365,"Software Engineer, SRE","Manchester, England, GB; Stoke-on-Trent, England, GB",,,https://jobs.smartrecruiters.com/Bet3651/744000164575484,smartrecruiters
+0,3,BETA Technologies,"Product Quality Engineer, CMM","South Burlington, Vermont, United States",,,https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4444306009,greenhouse
+0,3,Betsson Group,Player Management - Backend QA Engineer,Athens,,,https://job-boards.greenhouse.io/betsson/jobs/8385624,greenhouse
+0,3,Betsson Group,Backend QA Engineer,Budapest,,,https://job-boards.greenhouse.io/betsson/jobs/8385620,greenhouse
+0,3,BEUMER Group,Industrial Robotics & Automation Engineer,"Aarhus, DK",,,https://jobs.smartrecruiters.com/BEUMERGroup1/744000165074433,smartrecruiters
+0,3,BEUMER Group,Software Developer (DevOps),"Beckum, NRW, DE",,,https://jobs.smartrecruiters.com/BEUMERGroup1/744000164733808,smartrecruiters
+0,3,BEUMER Group,Electrical Design Engineer,"Aarhus, DK",,,https://jobs.smartrecruiters.com/BEUMERGroup1/744000164237209,smartrecruiters
+0,3,Bitdefender,Node.js Developer - B2B2C Cloud,Bucharest,,,https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5040307101,greenhouse
+0,3,bjakcareer,Android Developer,United States,,,https://jobs.ashbyhq.com/bjakcareer/52c6c44d-4964-4843-a775-dffcbb2fb0a6,ashby
+0,3,bjakcareer,iOS Developer,United States,,,https://jobs.ashbyhq.com/bjakcareer/ec9fd0e9-483a-480e-b325-b7bc6798ba3a,ashby
+0,3,bjakcareer,Mobile Application Developer,United States,,,https://jobs.ashbyhq.com/bjakcareer/463e7547-d743-4d1c-9486-1c70d6cc7afa,ashby
+0,3,bjakcareer,Full Stack Engineer,United States,,,https://jobs.ashbyhq.com/bjakcareer/950b1dda-8cd9-4138-b612-f4fd30894c61,ashby
+0,3,bjakcareer,Backend Developer,United States,,,https://jobs.ashbyhq.com/bjakcareer/4b9d0d38-830e-464f-810d-92f3f93807a7,ashby
+0,3,bjakcareer,Application Security Engineer AppSec,Global,,,https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f,ashby
+0,3,bjakcareer,Cloud Infrastructure Security Engineer,Global,,,https://jobs.ashbyhq.com/bjakcareer/10b34bc8-bdad-4650-a0eb-f3e2cb8a27cf,ashby
+0,3,bjakcareer,DevSecOps Engineer,Global,,,https://jobs.ashbyhq.com/bjakcareer/543e1620-c9d5-453b-8103-2ddc17e93bc7,ashby
+0,3,bjakcareer,Data Privacy Security Engineer,Global,,,https://jobs.ashbyhq.com/bjakcareer/4e7b3e1f-4f8a-49f5-b89a-5bc70ed7576b,ashby
+0,3,Bosch Group,Floor space engineer,"CELAYA PLANTA, MX",,,https://jobs.smartrecruiters.com/BoschGroup/744000165099784,smartrecruiters
+0,3,Bosch Group,Data Engineer gyakornok,"Budapest, HU",,,https://jobs.smartrecruiters.com/BoschGroup/744000165091479,smartrecruiters
+0,3,Bosch Group,Application Engineer Mobile Electronics (Dutch Speaking),"Eindhoven, NB, NL",,,https://jobs.smartrecruiters.com/BoschGroup/744000165025716,smartrecruiters
+0,3,Bosch Group,Data Engineer,"Timișoara, TM, RO",,,https://jobs.smartrecruiters.com/BoschGroup/744000165000670,smartrecruiters
+0,3,Bosch Group,[보쉬코리아] Electronic Control Unit Calibration Engineer,"Yongin, KR",,,https://jobs.smartrecruiters.com/BoschGroup/744000164952398,smartrecruiters
+0,3,Bosch Group,MS/EHS: Embedded Software Engineer [CCS]_2026,"bangalore, IN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164950539,smartrecruiters
+0,3,Bosch Group,[SX/EIT-MM] Embedded C++ Engineer (1-year contract),"Thành phố Hồ Chí Minh, Hồ Chí Minh, VN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164948979,smartrecruiters
+0,3,Bosch Group,IT Solution Developer – Full Stack Applications & Data Solutions,"Batu Kawan, Penang, MY",,,https://jobs.smartrecruiters.com/BoschGroup/744000164774968,smartrecruiters
+0,3,Bosch Group,[XC-CP] SW/システム設計エンジニア(製品ADAS)_SW/System Engineer (ADAS),"Yokohama, JP",,,https://jobs.smartrecruiters.com/BoschGroup/744000164735370,smartrecruiters
+0,3,Bosch Group,[XC-CP] IVIシステム設計エンジニア / IVI System Engineer,"Yokohama, JP",,,https://jobs.smartrecruiters.com/BoschGroup/744000164735209,smartrecruiters
+0,3,Bosch Group,ADAS System Integration & Calibration Engineer,"Clayton, VIC, AU",,,https://jobs.smartrecruiters.com/BoschGroup/744000164721229,smartrecruiters
+0,3,Bosch Group,IN_Bosch Rexroth India_Engineer / Executive_Project Planning,"Sanand, GJ, IN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164513385,smartrecruiters
+0,3,Bosch Group,"IN_RBAI_ Mechanical Process Engineer_Special Process(Press fit ,Dispensing and Mech assy)","Bengaluru, Karnataka, IN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164508834,smartrecruiters
+0,3,Bosch Group,Manufacturing Engineer – Molding (Thermoplastic Injection Process),"Pluak Daeng District, RAYONG, TH",,,https://jobs.smartrecruiters.com/BoschGroup/744000164490429,smartrecruiters
+0,3,Bosch Group,IN_Bosch Rexroth India_ Engineer / Executive - Procurement Planner (Mechanical),"Ahmedabad, IN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164467719,smartrecruiters
+0,3,Bosch Group,Electrical Engineer,"Mount Prospect, IL, US",,,https://jobs.smartrecruiters.com/BoschGroup/744000164378983,smartrecruiters
+0,3,Bosch Group,Transmission Design Engineer_EM,"Shanghai, CN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164248704,smartrecruiters
+0,3,Bosch Group,Inverter Software Engineer_HC,"Wuxi, Jiangsu, CN",,,https://jobs.smartrecruiters.com/BoschGroup/744000164220900,smartrecruiters
+0,3,Bosch Group,Electrical Engineer for Manufacturing Equipment,"Ciudad Juarez, CHIHUAHUA, MX",,,https://jobs.smartrecruiters.com/BoschGroup/744000164086064,smartrecruiters
+0,3,Bosch Group,Centre Based Training Engineer (Wakefield),"Worcester, England, GB",,,https://jobs.smartrecruiters.com/BoschGroup/744000164068894,smartrecruiters
+0,3,Bosch Group,Reliability Engineer for Heat Pumps development (f/m/div.),"Cacia, Aveiro, PT",,,https://jobs.smartrecruiters.com/BoschGroup/744000164016849,smartrecruiters
+0,3,Bosch Group,Maintenance Engineer Furnace (w/m/div.),"Dresden, SN, DE",,,https://jobs.smartrecruiters.com/BoschGroup/744000163985960,smartrecruiters
+0,3,Boyd Gaming,ENTRY LEVEL - Maintenance Engineer,"Mulvane, US",,,https://jobs.smartrecruiters.com/BoydGaming/3743990017216913,smartrecruiters
+0,3,Boyd Gaming,Casino Engineer,"Norfolk, US",,,https://jobs.smartrecruiters.com/BoydGaming/3743990017195261,smartrecruiters
+0,3,BTG Pactual,Java Software Engineer,São Paulo,,,https://carreiras.btgpactual.com/vagas?gh_jid=6275277004,greenhouse
+0,3,BTG Pactual Uruguay,Product Developer Hipotecario,Montevideo,,,https://job-boards.greenhouse.io/btgpactualuruguay/jobs/6265552004,greenhouse
+0,3,camstex,NERC CIP Compliance Engineer,"Houston, Texas",,,https://jobs.lever.co/camstex/315f5d63-ebe5-4ce2-8d06-0bd4552a3467,lever
+0,3,Canadian Bank Note Company,Platform Developer,"Ottawa, ON, CA",,,https://jobs.smartrecruiters.com/CanadianBankNoteCompany/744000164610761,smartrecruiters
+0,3,Career Page,Test Bench Engineer – eVTOL Ground Test Systems,Toyota Base,,,https://job-boards.eu.greenhouse.io/joblist/jobs/5056736101,greenhouse
+0,3,Carrot,Software Engineer,Remote,,,https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004,greenhouse
+0,3,Cato Networks,Product Support T3 Engineer ,USA,,,https://www.catonetworks.com/careers/careers-post/5055210101?gh_jid=5055210101,greenhouse
+0,3,CERN,Electrical Project Engineer (EN-EL-CS-2026-187-GRAP),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164960189,smartrecruiters
+0,3,CERN,Mechanical Engineer in Cooling (EP-DT-DC-2026-270-GRAE),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164769231,smartrecruiters
+0,3,CERN,CO2 Cooling Control System Engineer (EP-DT-DC-2026-268-GRAE),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164255789,smartrecruiters
+0,3,CERN,CO2 Cooling Engineer for CMS (EP-CMS-IC-2026-267-GRAE),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164232724,smartrecruiters
+0,3,CERN,Computing Engineer for DAQ (EP-NU-2026-185-GRAP),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164034475,smartrecruiters
+0,3,CERN,Software Engineer for Superconducting Magnets (TE-MSC-MQA-2026-266-GRAE),"Geneva, GENEVA, CH",,,https://jobs.smartrecruiters.com/CERN/744000164033129,smartrecruiters
+0,3,CesiumAstro,Electrical Engineer I,"Westminster, CO",,,https://jobs.lever.co/CesiumAstro/aa782df1-6dc3-405b-a32f-afe235f8f6c0,lever
+0,3,CFM,Application Engineer - Hydronic Equipment ,"Denver, CO",,,https://job-boards.greenhouse.io/cfm/jobs/5499097008,greenhouse
+0,3,ChargePoint,Metro Field Engineer,US-CA-Remote,,,https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970048002,greenhouse
+0,3,Cielo Projects,Release Engineer,"New York, NY, US",,,https://jobs.smartrecruiters.com/cieloprojects/744000165030399,smartrecruiters
+0,3,Cielo Projects,Security Operations Engineer,"New York, NY, US",,,https://jobs.smartrecruiters.com/cieloprojects/744000165024159,smartrecruiters
+0,3,CIMA+,Intermediate Industrial Mechanical Engineer,"Saskatoon, Saskatchewan, CA; Regina, Saskatchewan, CA; Edmonton, Alberta, CA; Calgary, Alberta, CA",,,https://jobs.smartrecruiters.com/CIMA2/744000164893259,smartrecruiters
+0,3,CIMA+,Intermediate Civil/Structural Engineer - Substations,"Edmonton, Alberta, CA; Calgary, Alberta, CA; Vancouver, British Columbia, CA",,,https://jobs.smartrecruiters.com/CIMA2/744000164816282,smartrecruiters
+0,3,CIMA+,Transmission Lines Engineer,"Winnipeg, Manitoba, CA; Saint John, New Brunswick, CA; St. John's, Newfoundland and Labrador, CA; Dartmouth, Nova Scotia, CA; Saskatoon, Saskatchewan, CA; Regina, Saskatchewan, CA; Vancouver, British Columbia, CA; Kelowna, British Columbia, CA; Calgary, Alberta, CA; Edmonton, Alberta, CA; Ottawa, Ontario, CA; Kitchener, Ontario, CA; Markham, Ontario, CA; Mississauga, Ontario, CA",,,https://jobs.smartrecruiters.com/CIMA2/744000164627829,smartrecruiters
+0,3,CIMA+,Project Engineer – Municipal / Land Development,"Toronto, Ontario, CA; Ottawa, Ontario, CA",,,https://jobs.smartrecruiters.com/CIMA2/744000164381829,smartrecruiters
+0,3,CIMA+,Geotechnical Engineer-in-training (EIT),"Vancouver, British Columbia, CA",,,https://jobs.smartrecruiters.com/CIMA2/744000164088669,smartrecruiters
+0,3,City and County of San Francisco,"Operating Engineer, Universal - Water Supply Treatment Division - SFPUC (7328)","Millbrae, CA, US",,,https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017132071,smartrecruiters
+0,3,City and County of San Francisco,"Stationary Engineer, Sewage Plant - Wastewater Enterprise - SFPUC (7372) (904222)","San Francisco, CA, US",,,https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017130895,smartrecruiters
+0,3,City of New York,Stationary Engineer,"New York City, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211391,smartrecruiters
+0,3,City of New York,Bureau of Bridges - PROJECT ENGINEER,"New York City, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211336,smartrecruiters
+0,3,City of New York,BOB - Civil Engineer 3,"New York City, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211226,smartrecruiters
+0,3,City of New York,BOB-Assistant Civil Engineer,"New York City, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211206,smartrecruiters
+0,3,City of New York,"Associate Engineer, Building Optimization","New York City, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179376,smartrecruiters
+0,3,City of New York,IT Automation and Monitoring Engineer,"New York City, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149016,smartrecruiters
+0,3,City of New York,College Aide (QA Test Automation Engineer),"Brooklyn, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119666,smartrecruiters
+0,3,City of New York,Deputy Engineer-In-Charge,"Corona, NY, US",,,https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119586,smartrecruiters
 0,3,clera,US Founding Engineer,New York,$200K – $400K,,https://jobs.ashbyhq.com/Clera/1de2b44c-af1c-49b6-9451-c1995bc28c0d,ashby
+0,3,clera,Founding Data Engineer,San Francisco,$170K – $200K,,https://jobs.ashbyhq.com/Clera/58b861a4-8f04-4a6a-9fb5-e41a405c3dc7,ashby
+0,3,clera,Founding Design Engineer,Palo Alto,,,https://jobs.ashbyhq.com/Clera/69eb3154-b437-49a0-b803-63bdbb3e0b35,ashby
+0,3,clera,Platform Engineer (Kubernetes),San Francisco,$180K – $210K,,https://jobs.ashbyhq.com/Clera/6272ab62-dd07-4d2e-a92e-96d4659e1b9d,ashby
+0,3,clera,"Data Infrastructure Engineer, Query Engine",San Mateo,,,https://jobs.ashbyhq.com/Clera/f9d50cfb-9bd5-4f48-94ba-9ffe95a0c9fe,ashby
+0,3,clera,Founding Engineer,Munich,€90K – €150K,,https://jobs.ashbyhq.com/Clera/e7db26d9-c2eb-4b5e-ae7a-d68608e36e08,ashby
+0,3,clera,Founding Engineer,Munich,€70K – €100K,,https://jobs.ashbyhq.com/Clera/577c1b60-9dd4-4abe-be95-53348ed3500a,ashby
+0,3,clera,Founding Product Engineer,Munich,€85K – €140K,,https://jobs.ashbyhq.com/Clera/05c7448f-a03d-4c6a-bc30-a87f38412b98,ashby
+0,3,clera,Product Engineer,San Francisco,$100K – $225K,,https://jobs.ashbyhq.com/Clera/c12b6aba-104c-4951-87ac-51e3cc035108,ashby
+0,3,clera,Robot Learning Engineer,Munich,,,https://jobs.ashbyhq.com/Clera/7df07d3d-1b49-4933-a765-93760873d206,ashby
+0,3,clera,Founding Harness Engineer,remote; San Francisco,,,https://jobs.ashbyhq.com/Clera/1b7befb9-e032-4ee0-9ef8-7440032666f0,ashby
+0,3,clera,"Founding Engineer, Recommendation Systems",San Francisco,$130K – $170K,,https://jobs.ashbyhq.com/Clera/85046463-d44c-44fa-b95c-1d8c3f0b77cb,ashby
+0,3,clera,"Automation Engineer, Dealership Integrations (Software Engineer)",San Francisco,,,https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905,ashby
+0,3,clera,"Software Engineer, Video Pipeline",San Francisco,$225K – $330K,,https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a,ashby
+0,3,clera,"Founding Engineer, Infrastructure",San Francisco,$175K – $300K,,https://jobs.ashbyhq.com/Clera/f0b87974-07a5-4e48-9868-cc52e99183a7,ashby
+0,3,clera,"Founding Engineer, Speech Model Training",remote,$200K – $350K,,https://jobs.ashbyhq.com/Clera/60c8b16f-e2ce-4ea7-b62f-2f3be1bc16bc,ashby
+0,3,clera,"Founding Engineer, Inference",remote,$200K – $350K,,https://jobs.ashbyhq.com/Clera/e184cb2e-8a13-4335-a948-e9bbe6e8d78f,ashby
+0,3,clera,Robotics Systems Engineer,Munich,,,https://jobs.ashbyhq.com/Clera/518d02ee-ee35-49a5-9ca0-2e1e2ec6572f,ashby
+0,3,clera,Robotics and Teleoperation Engineer,San Francisco,$205K – $305K,,https://jobs.ashbyhq.com/Clera/9342486f-c5f7-4198-ba43-57881ed80183,ashby
 0,3,clipboard,Technical Systems Developer,Remote (Central & South America),,,https://jobs.ashbyhq.com/clipboard/830141c0-a405-4942-80b3-21a240704dcb,ashby
-0,3,Cloudflare,Network Engineer,Hybrid,,,https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860,greenhouse
-0,3,Cloudflare,Systems Engineer - CI,Hybrid,,,https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051,greenhouse
 0,3,Cloudflare,Zero Day Engineer,Hybrid,,,https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199,greenhouse
-0,3,coderabbit,IT Operations Engineer,San Francisco,$110 – $160 • Offers Equity,,https://jobs.ashbyhq.com/coderabbit/75ce917d-dc5a-40ff-8f64-9108bf1b73ed,ashby
-0,3,Commvault,Infrastructure Reliability Engineer,"Tinton Falls, New Jersey, United States of America",,,https://job-boards.greenhouse.io/commvault/jobs/5496507008,greenhouse
+0,3,Cloudflare,Network Engineer,In-Office; Hybrid,,,https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607,greenhouse
+0,3,"Coalition, Inc.","Software Engineer, Underwriting","Any location, United States",,,https://www.coalitioninc.com/job-posting?gh_jid=4722659005,greenhouse
+0,3,Coface,Platform Engineer ,"Bois-Colombes, IDF, FR",,,https://jobs.smartrecruiters.com/Coface/744000165120759,smartrecruiters
+0,3,cogentanalytics,Mechanical Engineer,"Hartford, CT",,,https://jobs.lever.co/cogentanalytics/c06027ab-b466-48c9-8c65-147105086579,lever
+0,3,cognition,Talent Engineer,San Francisco,,,https://jobs.ashbyhq.com/cognition/0d4833fe-43b9-41db-9e4b-1e4b14c65d29,ashby
+0,3,Coinbase,Cyber Defense & Response Engineer,Remote - USA,,,https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388,greenhouse
+0,3,Coinbase,Software Engineer,Remote - USA,,,https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792,greenhouse
 0,3,confido,"Solution Engineer, Partners & Alliances ",NYC Office Optional,$165K – $220K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/confido/81ea38b0-6d3e-4213-bcec-d248323e2dff,ashby
-0,3,cowboyspace,Avionics Engineer,"Kent, Washington",,,https://jobs.ashbyhq.com/cowboyspace/cf22a4b9-3f18-4c7a-afb4-03e71b111c75,ashby
-0,3,cowboyspace,Optical Engineer,"San Carlos, California",,,https://jobs.ashbyhq.com/cowboyspace/3fb88f42-b125-4415-8354-e47d8ea4f2d3,ashby
-0,3,cowboyspace,Test & Launch Operations Engineer ,"Kent, Washington",,,https://jobs.ashbyhq.com/cowboyspace/e4c15553-d923-4b34-8f15-268ed349659d,ashby
-0,3,cowboyspace,Civil Engineer,"Kent, Washington",,,https://jobs.ashbyhq.com/cowboyspace/cdc84be9-9fc4-488f-ab99-f29cef33921c,ashby
+0,3,Continental Group Sector ContiTech,PPI (Product and Process) Chemical Engineer,"Lincoln, Nebraska, US",,,https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000165049379,smartrecruiters
+0,3,Continental Group Sector ContiTech,IT Engineer ,"Belgrade, Veliki Crljeni, RS",,,https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164033629,smartrecruiters
+0,3,Continental Group Sector ContiTech,Mechanical engineer,"Belgrade, Veliki Crljeni, RS",,,https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164031989,smartrecruiters
+0,3,Continental Group Sector ContiTech,Industrial electrical engineer,"Belgrade, Veliki Crljeni, RS",,,https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000164031120,smartrecruiters
+0,3,coralai,Product Engineer,New York City,$160K – $240K • Offers Equity,,https://jobs.ashbyhq.com/coralai/78b151c3-02bc-4da0-8356-4e0e5649330e,ashby
+0,3,CoreWeave,"Operations Engineer, Fleet Reliability","Livingston, NJ; Richmond, VA",,,https://coreweave.com/careers/job?4733487006&board=coreweave&gh_jid=4733487006,greenhouse
+0,3,Cornerstone Building Brands,Process Engineer,"Dallas, TX, US",,,https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017134536,smartrecruiters
 0,3,cowboyspace,Materials and Process Engineer ,"Kent, Washington",,,https://jobs.ashbyhq.com/cowboyspace/68053205-db85-48c7-82c8-bd08fe8ddb69,ashby
-0,3,Custom Computer Specialists,Associate Systems Engineer,"Willmington, Delaware",,,https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009,greenhouse
-0,3,DatologyAI,"Software Engineer, Infrastructure",New York,,,https://jobs.ashbyhq.com/DatologyAI/197d3889-8ef6-4cba-bb4e-42a58c3952fa,ashby
-0,3,DatologyAI,"Software Engineer, Data Infrastructure",New York,,,https://jobs.ashbyhq.com/DatologyAI/c02a6dd7-8825-4fb3-8493-d7d1b286ed69,ashby
-0,3,DatologyAI,"Software Engineer, Cloud Infrastructure ",New York,,,https://jobs.ashbyhq.com/DatologyAI/5147e721-49ce-489b-aea2-de442d3d28c2,ashby
-0,3,dyna-robotics,Electrical Engineer,"Redwood City, CA",,,https://jobs.ashbyhq.com/dyna-robotics/fbd13195-81fe-460e-8269-661ba6cf5f35,ashby
-0,3,dyna-robotics,"NPI Engineer, US Manufacturing","Redwood City, CA",$175K – $250K • Offers Equity,,https://jobs.ashbyhq.com/dyna-robotics/a4fef068-2845-41b2-ac3e-3db93d67ef9e,ashby
+0,3,cowboyspace,Avionics Engineer,"Kent, Washington",,,https://jobs.ashbyhq.com/cowboyspace/cf22a4b9-3f18-4c7a-afb4-03e71b111c75,ashby
+0,3,criticalloop,Operations Engineer,Torrance (On-Site),$130K – $180K • Offers Equity,,https://jobs.ashbyhq.com/criticalloop/2bb24081-190a-41e9-8992-be7f7fec9a0e,ashby
+0,3,CycloTech,Junior Mechanical Design Engineer (m/f/d),"Linz, Oberösterreich, AT",,,https://jobs.smartrecruiters.com/CycloTech/744000164819250,smartrecruiters
+0,3,Delart,Full-Stack Developer (Lab Infra Automation),"Menlo Park, CA, US",,,https://boards.greenhouse.io/delartech/jobs/4759946005?gh_jid=4759946005,greenhouse
+0,3,Delivery Hero,Software Engineer Android,"Montevideo, UY",,,https://jobs.smartrecruiters.com/DeliveryHero/744000165083214,smartrecruiters
+0,3,Delivery Hero,Security Engineer II - (Product Security) ,"Berlin, DE",,,https://jobs.smartrecruiters.com/DeliveryHero/744000164496314,smartrecruiters
+0,3,Delivery Hero,Software Engineer Backend II,"Montevideo, Montevideo Department, UY",,,https://jobs.smartrecruiters.com/DeliveryHero/744000164356549,smartrecruiters
+0,3,Delivery Hero,Software Engineer Backend,"Buenos Aires, AR",,,https://jobs.smartrecruiters.com/DeliveryHero/744000164356249,smartrecruiters
+0,3,DENSO,Material Engineer (m/f/d) – Aluminum,"Eching, DE",,,https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000165031169,smartrecruiters
+0,3,Deutsche Glasfaser,(Junior) Data & Analytics Engineer (w/m/d),"Düsseldorf, DE",,,https://jobs.smartrecruiters.com/DeutscheGlasfaser/744000164976604,smartrecruiters
+0,3,Deutsche Telekom IT Solutions Slovakia,DevOps Engineer for Digital Construction Support (m/f/d),"Košice, Košický kraj, SK",,,https://jobs.smartrecruiters.com/DeutscheTelekomITSolutionsSlovakia/744000164264752,smartrecruiters
+0,3,Devoteam,Analytics Engineer (Databricks / dbt) – H/F,"Levallois-Perret, IDF, FR",,,https://jobs.smartrecruiters.com/Devoteam/744000165094322,smartrecruiters
+0,3,Devoteam,AWS Infrastructure Engineer,"Barcelona, CT, ES",,,https://jobs.smartrecruiters.com/Devoteam/744000164494539,smartrecruiters
+0,3,Devoteam,Cloud DevOps Engineer Azure - H/F,"Levallois-Perret, IDF, FR",,,https://jobs.smartrecruiters.com/Devoteam/744000164337519,smartrecruiters
+0,3,dewarmte,Embedded Controls Software Engineer,The Hague,€4.5K – €6K per month,,https://jobs.ashbyhq.com/dewarmte/9de507a5-4e98-49b6-96a4-92e18903bd34,ashby
+0,3,disher,Mechanical Design Engineer,"Comstock Park, MI",,,https://jobs.lever.co/disher/45315403-81d6-4db2-9156-db0abba74739,lever
+0,3,Divergent,CNC Programmer & Operator (Mill/Lathe),"Torrance, California, United States",,,https://job-boards.greenhouse.io/divergent/jobs/5493239008,greenhouse
+0,3,Divergent,Project Controls Engineer,"Long Beach, California, United States",,,https://job-boards.greenhouse.io/divergent/jobs/5499760008,greenhouse
+0,3,DoorDash USA,Harness / Interconnect Design Engineer (Flex),"Oakland, CA",,,https://job-boards.greenhouse.io/doordashusa/jobs/8433824,greenhouse
+0,3,DoorDash USA,Digital & Embedded Electrical Engineer - Dot,"Oakland, CA",,,https://job-boards.greenhouse.io/doordashusa/jobs/8430699,greenhouse
+0,3,Drees & Sommer SE,Solution Engineer (w/m/d) Digital Solutions,"Stuttgart, BW, DE; Aachen, NRW, DE; Frankfurt am Main, HE, DE; Düsseldorf, NRW, DE; Köln, NRW, DE; Berlin, BE, DE",,,https://jobs.smartrecruiters.com/DreesSommerSE/744000164583320,smartrecruiters
 0,3,e2b,Backend SWE – Enterprise,San Francisco,$175K – $350K • Offers Equity,,https://jobs.ashbyhq.com/e2b/ad6febd3-7e17-403a-9449-fef78a8bb163,ashby
-0,3,e2b,Backend Product Software Engineer - San Francisco,San Francisco,$175K – $350K • Offers Equity,,https://jobs.ashbyhq.com/e2b/96b26fcc-daa1-4311-9ae2-a38426119dfa,ashby
-0,3,e2b,Security Engineer,"Prague, Czech Republic",$130K – $220K • Offers Equity,,https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac,ashby
-0,3,elveo,Systems Engineer,"Chantilly, VA",,,https://jobs.ashbyhq.com/Elveo/3eae100b-7b4a-4eda-a30d-1bf4ae39cd1b,ashby
-0,3,ether.fi,(Nonce) Blockchain Engineer,Cayman,,,https://jobs.ashbyhq.com/ether.fi/ea61396e-dd07-42a5-9173-8b58ba5bb9ec,ashby
+0,3,easystreetcap,IT Security & Infrastructure Engineer,"Irvine, California",,,https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8,lever
+0,3,Echo Neurotechnologies,Software Quality Engineer,"San Francisco, CA ",,,https://job-boards.greenhouse.io/echo/jobs/4523300009,greenhouse
+0,3,EDF UK,Instrumentation and Control (I&C) Engineer,"Bristol, England, GB",,,https://jobs.smartrecruiters.com/EDF-UK/744000164359266,smartrecruiters
+0,3,EDF UK,System Engineer (Nuclear Steam Supply Systems),"Bristol, England, GB",,,https://jobs.smartrecruiters.com/EDF-UK/744000164340210,smartrecruiters
+0,3,Egis Group,Civil Engineer Urban Transport,"Gold Coast, QLD, AU",,,https://jobs.smartrecruiters.com/EgisGroup/744000165025039,smartrecruiters
+0,3,Egis Group,Track Engineer,"Sacramento, CA, US",,,https://jobs.smartrecruiters.com/EgisGroup/744000164912839,smartrecruiters
+0,3,Egis Group,Pre Graduate Stakeholder Engineer (UAE National),"Abu Dhabi, Abu Dhabi, AE",,,https://jobs.smartrecruiters.com/EgisGroup/744000164482988,smartrecruiters
+0,3,Egis Group,Engineer Associate,"Jacksonville, FL, US",,,https://jobs.smartrecruiters.com/EgisGroup/744000164384539,smartrecruiters
+0,3,Egis Group,Material Engineer,"Lusail, Doha Municipality, QA",,,https://jobs.smartrecruiters.com/EgisGroup/744000164245489,smartrecruiters
+0,3,Egis Group,Public Health and Fire Protection Engineer,"Amman, Amman Governorate, JO",,,https://jobs.smartrecruiters.com/EgisGroup/744000164231239,smartrecruiters
+0,3,Egis Group,Mechanical Engineer ,"Amman, Amman Governorate, JO",,,https://jobs.smartrecruiters.com/EgisGroup/744000164231119,smartrecruiters
+0,3,Egis Group,Electrical Engineer ,"Amman, Amman Governorate, JO",,,https://jobs.smartrecruiters.com/EgisGroup/744000164230919,smartrecruiters
+0,3,Egis Group,Pre Graduate Mechanical Engineer - Site (UAE National),"Dubai, Dubai, AE",,,https://jobs.smartrecruiters.com/EgisGroup/744000163963129,smartrecruiters
+0,3,Elastic,Site Reliability Engineer - Platform Infrastructure,United States,,,https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096,greenhouse
+0,3,Endava,Junior Infrastructure Engineer,"Hanoi, Hanoi, VN",,,https://jobs.smartrecruiters.com/Endava/744000164237539,smartrecruiters
+0,3,Endava,Java Developer | Prime Brokerage,"Gdansk, Pomerania, PL",,,https://jobs.smartrecruiters.com/Endava/744000164032759,smartrecruiters
+0,3,endra,Software Engineer - Frontend,Malmö,,,https://jobs.ashbyhq.com/endra/355fb32b-6142-40d8-84d6-3f1a7c200201,ashby
+0,3,eneba,Application Secuirty Engineer,Remote,,,https://jobs.ashbyhq.com/eneba/5856b24b-e3a3-4ce5-831f-144c39646dd3,ashby
+0,3,Energy Impact Partners LP,Claude Application Developer,"New York City, NY",,,https://job-boards.greenhouse.io/energyimpactpartnerslp/jobs/4529567009,greenhouse
+0,3,Ensono,Mainframe Systems Programmer - IMS Physical,Remote - United States,,,https://ensono.com/company/careers/jobs-board/?gh_jid=4757037005,greenhouse
+0,3,Enviva,Full Stack Microsoft Developer,"Raleigh, NC",,,https://job-boards.greenhouse.io/enviva/jobs/8221446003,greenhouse
+0,3,Esri,Accessibility Web Developer II – ArcGIS Enterprise,"Vienna, Virginia, United States; Redlands, CA",,,https://www.esri.com/careers/5307673007?gh_jid=5307673007,greenhouse
+0,3,Esri,"C++ Software Developer II - ModelBuilder, ArcGIS Pro","Redlands, CA",,,https://www.esri.com/careers/5315104007?gh_jid=5315104007,greenhouse
+0,3,Esri,C++ Software Developer I - Raster Analysis ,"Redlands, CA",,,https://www.esri.com/careers/5312170007?gh_jid=5312170007,greenhouse
+0,3,Esri,"Product Engineer II – Observability, ArcGIS Enterprise","Redlands, CA",,,https://www.esri.com/careers/5304463007?gh_jid=5304463007,greenhouse
+0,3,esrtreit,Revenue Data & Analytics Engineer,"New York, New York, United States",,,https://jobs.lever.co/esrtreit/6f175dca-c53d-4b46-8886-372164e56aa1,lever
+0,3,Eurofiber,Customer Operations Engineer,"Maarssen, Utrecht, NL",,,https://jobs.smartrecruiters.com/Eurofiber1/744000165066392,smartrecruiters
+0,3,Eurofins,.Net Engineer,"Bengaluru, KA, IN",,,https://jobs.smartrecruiters.com/Eurofins/744000164741389,smartrecruiters
+0,3,Eurofins,Software Engineer,"Bengaluru, KA, IN",,,https://jobs.smartrecruiters.com/Eurofins/744000164739880,smartrecruiters
+0,3,Eurofins,Laboratory Asset Management Engineer,"Spring House, PA, US",,,https://jobs.smartrecruiters.com/Eurofins/744000164557594,smartrecruiters
+0,3,Eurofins,Cloud Engineer (Azure+ Terraform),"Bengaluru, KA, IN",,,https://jobs.smartrecruiters.com/Eurofins/744000164477719,smartrecruiters
+0,3,Experian,Software Engineer I (Contract),"Cyberjaya, Selangor, MY",,,https://jobs.smartrecruiters.com/Experian/744000164753619,smartrecruiters
+0,3,facilityos,Cloud Engineer,Maryland,,,https://jobs.ashbyhq.com/facilityos/42b439a4-e231-42bb-83c9-a68c0660f6f9,ashby
+0,3,fantom-corporation,Cyber Security Project Engineer,"Chantilly, VA",,,https://jobs.lever.co/fantom-corporation/0f0bc1dc-b55c-473a-9a49-d2305bc2545f,lever
+0,3,fantom-corporation,ServiceNow Application Developer,"Chantilly, VA",,,https://jobs.lever.co/fantom-corporation/0c9da47a-fa76-4432-b156-d1a75d9f92db,lever
+0,3,fantom-corporation,Splunk Engineer - SME,"Chantilly, VA",,,https://jobs.lever.co/fantom-corporation/8d62d52c-f71a-467f-a058-1bee3bee6512,lever
+0,3,fantom-corporation,"Systems Engineer, (Red Hat OpenShift and Kubernetes)","Chantilly, VA",,,https://jobs.lever.co/fantom-corporation/bbfbe069-6186-40f4-8723-359db71c4bf1,lever
+0,3,fantom-corporation,Full Stack Software / DevOps Engineer (Node.js and Kubernetes),Northern Virginia,,,https://jobs.lever.co/fantom-corporation/09297d87-299e-4b90-a855-b749b2a1d232,lever
+0,3,fantom-corporation,Full Stack Software Engineer,"Chantilly, VA",,,https://jobs.lever.co/fantom-corporation/3cb69581-2fd5-411d-936c-4b0fad80e1d8,lever
+0,3,farfetch,Cloud Engineer,Porto,,,https://jobs.lever.co/farfetch/d358101f-5db7-4fdf-b9ac-742c9ea51fef,lever
+0,3,fieldguide,"Software Engineer, Quality & Automation","San Francisco, CA or Remote (USA)",$130K – $240K • Offers Equity,,https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651,ashby
+0,3,finni-health,Full-Stack Software Developer 2,US Remote,$120K – $160K • Offers Equity,,https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523,ashby
+0,3,flaglerhealth,Data Engineer Backend,NYC Office,$150K – $190K • Offers Equity,,https://jobs.ashbyhq.com/flaglerhealth/5ff01047-f43d-48e3-8ef5-65020e096399,ashby
+0,3,flink,Software Engineer - Systems Integration,Zürich,,,https://jobs.ashbyhq.com/flink/002b14ac-5404-4dce-b4b8-5180101bfccd,ashby
+0,3,flink,Electrical Engineer,Zürich,,,https://jobs.ashbyhq.com/flink/77afb4f9-92b4-4e00-a003-276074931972,ashby
+0,3,flink,Software Engineer - Robot Platform & Fleet,Zürich,,,https://jobs.ashbyhq.com/flink/46cbf0c4-b2ad-4c22-a206-543764937731,ashby
+0,3,flink,Software Engineer - Robot Control,Zürich,,,https://jobs.ashbyhq.com/flink/4cc7f9eb-d49e-44a4-941f-e28da95d4a4f,ashby
+0,3,flink,Software Engineer - Robot Testing,Zürich,,,https://jobs.ashbyhq.com/flink/9bb125e0-b33a-43de-a3f1-8eab6612a7a3,ashby
+0,3,Fluency,IT & Security Engineer,Remote; United States,,,https://www.fluency.inc/careers?gh_jid=4528896009,greenhouse
+0,3,fluidstack,"Cx, QA, & Field Engineer, Mechanical","Austin, TX",$150K – $240K • Offers Equity,,https://jobs.ashbyhq.com/fluidstack/921caae6-e07f-4a0b-bfe5-ffc0088f3d11,ashby
+0,3,fluidstack,"Cx, QA, & Field Engineer, Electrical","Austin, TX",$150K – $247K • Offers Equity,,https://jobs.ashbyhq.com/fluidstack/985e25a6-5089-451a-ae68-3ebfcd0de52b,ashby
+0,3,fluidstack,"Acoustics Engineer, Capacity Delivery",U.S. Remote,$164K – $206K,,https://jobs.ashbyhq.com/fluidstack/70b13eb6-3aba-49da-9fe4-b1d13810e029,ashby
 0,3,fluidstack,BIM Engineer,"Austin, TX",$164K – $206K • Offers Equity,,https://jobs.ashbyhq.com/fluidstack/91552ed2-4a3d-4c46-9b38-d6ed1d349ab4,ashby
-0,3,fluidstack,Resident Controls Engineer (PHX),"Phoenix, AZ",$164K – $264K • Offers Equity,,https://jobs.ashbyhq.com/fluidstack/3e935c59-328a-47ea-8b4c-862b357c2c3a,ashby
+0,3,formenergy,"Software Engineer II, Test Platforms","Berkeley, CA","$111,826 – $139,777",,https://jobs.ashbyhq.com/formenergy/25722c63-9037-4883-af24-dc8a84919cfa,ashby
+0,3,foth,Civil Engineer – Transportation / Structural,"Des Moines, Iowa",,,https://jobs.lever.co/foth/d1d0647b-1160-4664-aeb0-49c057e6e0cb,lever
+0,3,furientis,Sourcing Engineer,"Los Angeles, CA",,,https://jobs.lever.co/furientis/03753f36-5ada-4229-b2a8-7aa9f8d21a02,lever
+0,3,General Dynamics Missions System International,"Systems Engineer, Land C5ISR - Tactical Communications ","Calgary, AB, CA",,,https://jobs.smartrecruiters.com/GDMSI/744000164654319,smartrecruiters
 0,3,generalintuition-medal,Software Engineer – Backend (Recommendations),New York City,$180K – $275K • Offers Equity,,https://jobs.ashbyhq.com/generalintuition-medal/43e68b1b-0b9a-4f3d-a21c-32bd462f2865,ashby
 0,3,genesis,"Software Engineer, Core Infrastructure and Operations Platform","San Carlos, CA",,,https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4,ashby
+0,3,GenZS Recruitment solutions,"CCTV Service engineer - 2 to 3 years - Western Suburbs, Mumbai","Mumbai, Maharashtra, Maharashtra, IN",,,https://jobs.smartrecruiters.com/GenZSRecruitmentSolutions/744000164123789,smartrecruiters
+0,3,geordieai,Software Engineer - US East (Remote) ,United States Remote,,,https://jobs.ashbyhq.com/geordieai/1793db39-7851-411a-b6d3-e414852e996d,ashby
+0,3,Geospatial Consulting Group International (geocgi),Data Scientist/Engineer - Integration (Hybrid),"Washington, District of Columbia, United States",,,https://job-boards.greenhouse.io/geocgi/jobs/4526808009,greenhouse
+0,3,GHX,Integration System Engineer II,Office Location or Remote - USA,,,https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4760168005,greenhouse
+0,3,GitLab,"Enterprise Applications Engineer, Zendesk","Remote, United States",,,https://job-boards.greenhouse.io/gitlab/jobs/8961167002,greenhouse
+0,3,glimpse,Founding Infrastructure Engineer,NYC HQ,$160K – $190K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc,ashby
+0,3,Grab,"Software Engineer, Mobile (Android)","Petaling Jaya, MY",,,https://jobs.smartrecruiters.com/Grab/744000163983559,smartrecruiters
+0,3,gradion,DevOps Engineer,Cairo,,,https://jobs.lever.co/gradion/7334d348-b7c8-4273-a4d4-6099f72dc6fe,lever
+0,3,griffin,"Software Engineer, Infrastructure",London or remote within the UK,£70K – £95K,,https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437,ashby
+0,3,griffin,Software Engineer,London or remote within the UK,,,https://jobs.ashbyhq.com/griffin/41f7a49a-cd20-47b0-98d7-f8218b927461,ashby
+0,3,Grupo QuintoAndar,Grupo QuintoAndar | Software Engineer - All Levels (Affirmative for PwD),Brasil,,,https://job-boards.greenhouse.io/quintoandar/jobs/4524095009,greenhouse
+0,3,GRVTY,Full Stack Software Engineer,"Herndon, Virginia, United States",,,https://job-boards.greenhouse.io/grvty/jobs/4529363009,greenhouse
+0,3,GRVTY,Software Developer (Systems Software),"Chantilly, Virginia, United States",,,https://job-boards.greenhouse.io/grvty/jobs/4529076009,greenhouse
+0,3,GRVTY,Full Stack Developer,"McLean, Virginia, United States",,,https://job-boards.greenhouse.io/grvty/jobs/4528994009,greenhouse
+0,3,Gyde,"Data Engineer, Ontologies","Austin, Texas, United States, New York, New York, United States",,,https://job-boards.greenhouse.io/gyde/jobs/4530935009,greenhouse
 0,3,h3x-technologies,Motor Design Engineer,"Louisville, Colorado",,,https://jobs.ashbyhq.com/h3x-technologies/fdd7243e-4f38-4fb0-bdcd-f42b3917984c,ashby
 0,3,hadrian-automation,Infrastructure Engineer,"Los Angeles, CA",$175K – $285K • Offers Equity,,https://jobs.ashbyhq.com/hadrian-automation/e8c6948b-7047-4aa2-95bd-268b08bf3626,ashby
-0,3,hadrian-automation,Build Engineer,"Los Angeles, CA",$135K – $250K • Offers Equity,,https://jobs.ashbyhq.com/hadrian-automation/32bc8210-18d8-4f8f-99a8-702dcf59326f,ashby
-0,3,hadrian-automation,Factory Simulation Engineer,"San Francisco Bay Area, CA",$150K – $220K,,https://jobs.ashbyhq.com/hadrian-automation/408c0f2a-f5a6-4640-86bd-8475cd5e6f8f,ashby
-0,3,hadrian-automation,"Software Engineer, Cell Orchestration","San Francisco Bay Area, CA",$268K – $321K • Offers Equity,,https://jobs.ashbyhq.com/hadrian-automation/38df792d-73c5-494e-8ad4-c51618614e1b,ashby
 0,3,hadrian-automation,"Process Controls Engineer, Sensing & DAQ","San Francisco Bay Area, CA",$268K – $321K • Offers Equity,,https://jobs.ashbyhq.com/hadrian-automation/45486086-82d6-471e-b28a-3bf8e09399bf,ashby
-0,3,hadrian-automation,"Software Engineer, Machine Interfaces","San Francisco Bay Area, CA",$268K – $321K • Offers Equity,,https://jobs.ashbyhq.com/hadrian-automation/cdb97066-9500-4a90-ba5e-e985c2f7dc91,ashby
+0,3,hadrian-automation,Factory Simulation Engineer,"San Francisco Bay Area, CA",$150K – $220K,,https://jobs.ashbyhq.com/hadrian-automation/408c0f2a-f5a6-4640-86bd-8475cd5e6f8f,ashby
+0,3,harmattan-ai,Mechanical Engineer,Rabat,,,https://jobs.ashbyhq.com/harmattan-ai/441ec812-5c8e-486a-ba97-632458eb362f,ashby
+0,3,harmattan-ai,GNC Engineer - Reinforcement Learning,Lausanne,,,https://jobs.ashbyhq.com/harmattan-ai/62daa321-d231-46ea-bf58-1b13c544d667,ashby
 0,3,harperinsure,Payments Engineer,San Francisco,$140K – $240K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/harperinsure/db293af9-681f-4a00-a28d-b3b5cfa79db1,ashby
-0,3,harvey,Legal Engineer,Milan,,,https://jobs.ashbyhq.com/harvey/f24fbeae-1e82-4f3b-9754-a1645c8973b0,ashby
-0,3,havocai,Drone Integration Engineer,San Diego,$130K – $170K • Offers Equity,,https://jobs.ashbyhq.com/havocai/dd4aad04-4a12-4faf-b149-bd84a7e4cdf6,ashby
-0,3,heron-power,Power Electronics Test & Validation Engineer,Scotts Valley,,,https://jobs.ashbyhq.com/heron-power/42b32493-fcae-4293-a826-6a2688aaf293,ashby
-0,3,heron-power,"Systems Integration Engineer, SST & BESS Applications",Scotts Valley,,,https://jobs.ashbyhq.com/heron-power/86413c3d-8ff7-4884-a6f2-407b74c4447e,ashby
-0,3,heron-power,Dielectric Materials Engineer,Scotts Valley,,,https://jobs.ashbyhq.com/heron-power/611b2d08-5098-4bc7-83b1-d11d089424a5,ashby
-0,3,heron-power,Power Electronics Systems Integration Engineer,Scotts Valley,,,https://jobs.ashbyhq.com/heron-power/29eedea4-827d-48c8-a3f8-fd18bf604830,ashby
+0,3,Hearst,QGenda Technical Engineer - New Grad,"Atlanta, GA, United States",,,https://job-boards.greenhouse.io/hearst/jobs/4517400009,greenhouse
+0,3,Heartflow,Process Engineer,"San Francisco, California, United States",,,https://job-boards.greenhouse.io/heartflowinc/jobs/6266840004,greenhouse
+0,3,Helsing,"Systems Engineer V&V, Software & System Integration (Air Domain)",Munich,,,https://helsing.ai/jobs/5035676101?gh_jid=5035676101,greenhouse
+0,3,Hermanson Company,Plumbing Engineer - Hybrid,"Kent, Washington, United States",,,https://job-boards.greenhouse.io/hermansoncompany/jobs/5498302008,greenhouse
+0,3,hims-and-hers,"Engineer, Technical Services","Mesa, Arizona; New Albany, Ohio",,,https://jobs.ashbyhq.com/hims-and-hers/0d2794dd-7926-430e-9ae3-f2a296df6a9d,ashby
 0,3,hirehangar,Data Space Engineer,"El Segundo, CA",,,https://jobs.ashbyhq.com/hirehangar/b80f0398-09c2-472e-a151-a5ee2f44a9ef,ashby
 0,3,horizon3ai,Cloud Security Engineer,"US, Remote",,,https://jobs.ashbyhq.com/horizon3ai/2ee80b22-b450-48fb-b401-cd9cd7f28422,ashby
+0,3,hostinger,Junior System Engineer | Network Team,Kaunas,,,https://jobs.ashbyhq.com/hostinger/b128e651-3c2a-419c-a7ef-9cf436ec668b,ashby
+0,3,hud,"Research Engineer, Simulation",San Francisco,,,https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f,ashby
+0,3,"i360technologies, Inc.",Oracle EBS Applications Developer,"Herndon, VA",,,https://job-boards.greenhouse.io/i360technologiesinc/jobs/4529089009,greenhouse
+0,3,iceye, Security Engineer - HW ,Espoo,,,https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2,ashby
+0,3,iceye,System Engineer,Espoo,,,https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6,ashby
+0,3,iceye,Electronics Engineer - Avionics,Espoo,,,https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf,ashby
+0,3,ICON,Mechanical Engineer I,"Austin, Texas, United States",,,https://job-boards.greenhouse.io/iconcareers/jobs/6275572004,greenhouse
+0,3,IEX Group,Data Center Engineer,"Secaucus, NJ",,,https://iex.io/careers/apply?gh_jid=8439434,greenhouse
+0,3,IFS,Forward Deployment Engineer,"Ottawa, Ontario, CA",,,https://jobs.smartrecruiters.com/IFS1/744000164829319,smartrecruiters
+0,3,Iliad - Free,Java Software Engineer – Montpellier – H/F,"Montpellier, Occitanie, FR",,,https://jobs.smartrecruiters.com/Iliad-Free/744000164078929,smartrecruiters
+0,3,Image Associates Inc.,Manufacturing Engineer,"Jackson, Tennessee, US",,,https://jobs.smartrecruiters.com/ImageAssociatesInc/744000164223889,smartrecruiters
+0,3,Image Associates Inc.,Welding Engineer,"Dyersburg, Tennessee, US",,,https://jobs.smartrecruiters.com/ImageAssociatesInc/744000164121519,smartrecruiters
+0,3,IMS Nanofabrication GmbH,Digital Design Engineer (all genders),"Wien, Wien, AT",,,https://jobs.smartrecruiters.com/IMSNanofabricationGmbH/744000165064356,smartrecruiters
+0,3,IMS Nanofabrication GmbH,Field Service Engineer,"Hwaseong-si, Gyeonggi-do, KR",,,https://jobs.smartrecruiters.com/IMSNanofabricationGmbH/744000164984000,smartrecruiters
+0,3,"Inca Digital, Inc.",Security Engineer,United States,,,https://job-boards.greenhouse.io/incadigitalinc/jobs/4530794009,greenhouse
 0,3,incident,Corporate Security Engineer,New York,$175K – $250K • Offers Equity,,https://jobs.ashbyhq.com/incident/0dca9d25-0747-477a-94a1-1fb9b7922172,ashby
+0,3,Inetum,Azure Cloud Engineer,"Mechelen, BE",,,https://jobs.smartrecruiters.com/Inetum2/744000164823014,smartrecruiters
+0,3,inngest,Systems Engineer - Distributed Systems (Golang),US/San Francisco,$170K – $245K • 0.05% – 0.2% • Multiple Ranges,,https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d,ashby
+0,3,Inter IKEA Group,Mechanical Design Engineer | RA Seating,"Älmhult, SE",,,https://jobs.smartrecruiters.com/InterIKEAGroup/744000164788039,smartrecruiters
+0,3,Inter IKEA Group,Product Engineer Textiles,"Karachi, Sindh, PK",,,https://jobs.smartrecruiters.com/InterIKEAGroup/744000164345699,smartrecruiters
+0,3,Inter IKEA Group,Product & Production Engineer,"Kaunas, LT",,,https://jobs.smartrecruiters.com/InterIKEAGroup/744000164295962,smartrecruiters
+0,3,Intuitive,"Mechanical Engineer, Product Engineering","San Francisco, CA, US",,,https://jobs.smartrecruiters.com/Intuitive/744000164634835,smartrecruiters
+0,3,IONOS EN,Junior Java Developer within Customer Processes Development team (hybrid),"Calea Floreasca 246c, 014476 Bucharest",,,https://job-boards.eu.greenhouse.io/ionos2/jobs/5052682101,greenhouse
+0,3,IOTA GROUP,Steel Structure Engineer ,"Belfort, Bourgogne-Franche-Comté, FR",,,https://jobs.smartrecruiters.com/IOTAGROUP/744000164556046,smartrecruiters
+0,3,Jack Morton Worldwide,CNC Programmer/CAD Detailer (Trade Shows & Events),"Addison, Illinois, United States; Dayton, New Jersey, United States; North Las Vegas, Nevada, United States",,,https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4529317009,greenhouse
+0,3,JACOBS DOUWE EGBERTS,Maintenance Engineer,"Joure, FR, NL",,,https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000163988025,smartrecruiters
+0,3,JACOBS DOUWE EGBERTS,Project Engineer,"Chachoengsao, None Selected, TH",,,https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000163961389,smartrecruiters
+0,3,jobgether,"Software Engineer I, Fullstack (Disputes Platform)",US,,,https://jobs.lever.co/jobgether/0e67e841-a3a2-4151-a4e5-bdaae058332e,lever
+0,3,jobgether,"Founding Engineer, Inference",US,,,https://jobs.lever.co/jobgether/6ac99496-fd3e-4f92-b245-e46d1b6458e9,lever
+0,3,jobgether,"Founding Engineer, Speech Model Training",US,,,https://jobs.lever.co/jobgether/9b57e590-7baf-4f4e-9ce9-9fa4dc4aa55f,lever
+0,3,jobgether,SoC RTL Engineer Remote (San Francisco Bay Area),San Francisco Bay Area,,,https://jobs.lever.co/jobgether/94f137ac-29ef-414d-acfc-2fb75578b800,lever
+0,3,jobgether,SoC RTL Engineer,US,,,https://jobs.lever.co/jobgether/fa8018c0-ec85-4715-ae55-84c4a78dfee6,lever
+0,3,jobgether,GIS Developer,US,,,https://jobs.lever.co/jobgether/32f62792-c7fd-412e-bb17-fefa9cdcaa93,lever
+0,3,jobgether,IDP Implementation Engineer,US,,,https://jobs.lever.co/jobgether/a61fbc9a-ce50-4e49-8ed9-9af8f74d21c3,lever
+0,3,jobgether,Databricks Implementation Engineer (Temporary Assignment),US,,,https://jobs.lever.co/jobgether/9c5159f9-371a-440f-bbe4-7ad1f99dffe6,lever
+0,3,jobgether,Compliance Engineer,US,,,https://jobs.lever.co/jobgether/d8404363-58d4-447c-98a7-778c4fc6994a,lever
+0,3,jobgether,SoC Engineer - Remote (San Francisco Bay Area),San Francisco Bay Area,,,https://jobs.lever.co/jobgether/56c17acb-be09-463a-911d-75d826e3e637,lever
+0,3,jobgether,SoC Engineer - Remote (Austin),"Austin, TX",,,https://jobs.lever.co/jobgether/ace584ea-eecd-40bd-a4d9-9d7fad62413c,lever
+0,3,jobgether,SoC Engineer - Remote (Chicago),Chicago,,,https://jobs.lever.co/jobgether/c81ef23d-8e99-4a49-8aaa-2b0a575289aa,lever
+0,3,jobgether,SoC Engineer,US,,,https://jobs.lever.co/jobgether/eb99cc84-470f-4733-83e6-40a83c20556b,lever
+0,3,jobgether,PHP Developer (WordPress),US,,,https://jobs.lever.co/jobgether/76ac5837-5bf0-4428-ba35-5c0ba824fc47,lever
+0,3,jobgether,Provisioning Engineer,US,,,https://jobs.lever.co/jobgether/57224849-b410-4be5-b397-444592d310bc,lever
+0,3,jobgether,Cloud Platform Engineer – Kubernetes / EKS & DevOps,US,,,https://jobs.lever.co/jobgether/ce8b1f9f-3c2e-443f-b0d3-ace933ca3f34,lever
+0,3,jobgether,Engineering Productivity Engineer Remote (San Francisco Bay Area),San Francisco Bay Area,,,https://jobs.lever.co/jobgether/08c007bf-618c-4c5a-ab5e-7891ea826f4a,lever
+0,3,Jump Trading,HPC Operations Engineer,Chicago,,,https://www.jumptrading.com/hr/job?gh_jid=8429873,greenhouse
+0,3,Kairos Power,Platform Automation and Infrastructure Engineer,"Alameda, CA or Remote",,,https://job-boards.greenhouse.io/kairospower/jobs/6240939004,greenhouse
+0,3,Kairos Power,"Software Engineer, Modeling and Simulation","Alameda, CA or Remote",,,https://job-boards.greenhouse.io/kairospower/jobs/6240950004,greenhouse
 0,3,KAYAK,Operations Engineer,Kaunas Office,,,https://jobs.ashbyhq.com/kayak/cef2edfb-3f21-43cb-b5aa-2796c3e4d5aa,ashby
+0,3,KEEN Footwear,SAP & Enterprise Applications Engineer,"Portland, OR",,,https://www.keenfootwear.com/careers-list.html?4760100005&gh_jid=4760100005,greenhouse
+0,3,Kodiak,DevOps Engineer - Infrastructure,"Mountain View, CA",,,https://job-boards.greenhouse.io/kodiak/jobs/4529841009,greenhouse
+0,3,Konecranes,"Design Engineer, RH Order Engineering (Mechanical)","Pune, IN",,,https://jobs.smartrecruiters.com/Konecranes/744000164469339,smartrecruiters
+0,3,Konecranes,Mechanical Design Engineer,"Markaryd, SE",,,https://jobs.smartrecruiters.com/Konecranes/744000163993840,smartrecruiters
+0,3,Konecranes,"Design Engineer, ICP Offer Engineering (Mechanical)","Pune, IN",,,https://jobs.smartrecruiters.com/Konecranes/744000163972049,smartrecruiters
+0,3,Konecranes,Mechanical Engineer ,"Klang, MY",,,https://jobs.smartrecruiters.com/Konecranes/744000163956449,smartrecruiters
+0,3,KPFF Consulting Engineers,Structural Engineer (6+ years experience),"St. Louis, MO, US",,,https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017229126,smartrecruiters
+0,3,KPFF Consulting Engineers,Structural Engineer-Diver,"Seattle, WA, US; Tacoma, WA, US",,,https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017174816,smartrecruiters
+0,3,KPFF Consulting Engineers,Structural Engineer (0-3 years experience),"Tacoma, WA, US; Seattle, WA, US",,,https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017174516,smartrecruiters
+0,3,KPFF Consulting Engineers,Structural Project Engineer,"Sacramento, CA, US",,,https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173176,smartrecruiters
+0,3,KPFF Consulting Engineers,Structural Engineer in Training (Future Opportunity),"Sacramento, CA, US",,,https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173076,smartrecruiters
+0,3,KPN,DevOps Engineer - Connectivity,"Amersfoort, UT, NL",,,https://jobs.smartrecruiters.com/KPN/744000164000379,smartrecruiters
+0,3,Langan Engineering & Environmental Services,Entry-Level Civil Engineer ,"Richmond, VA",,,https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4357285009,greenhouse
+0,3,lastminute.com,CRM Application Engineer,"Chiasso, TI, CH",,,https://jobs.smartrecruiters.com/lastminutecom/744000164618925,smartrecruiters
+0,3,lawhive,Legal Engineer (Family Law),Remote - US,$190K – $270K • Offers Equity,,https://jobs.ashbyhq.com/lawhive/62a82c7d-128a-4c93-801c-e8886a4479ab,ashby
+0,3,lawhive,Legal Engineer (Immigration),Remote - US,$190K – $270K • Offers Equity,,https://jobs.ashbyhq.com/lawhive/166564a7-c5d0-42fd-b050-660d79dc8f61,ashby
+0,3,leadbank,"IT Engineer, IAM","New York, NY (Hybrid)",,,https://jobs.ashbyhq.com/leadbank/b4a58e07-964b-4345-a2d6-adab50048287,ashby
+0,3,Lely,Cloud Edge Engineer,"Maassluis, ZH, NL",,,https://jobs.smartrecruiters.com/Lely1/744000164511289,smartrecruiters
+0,3,"LeoLabs, Inc.",Embedded Software Engineer-PIPELINE,"Menlo Park, California",,,https://job-boards.greenhouse.io/leolabsinc/jobs/4525481009,greenhouse
+0,3,"LeoLabs, Inc.","Project Engineer, Civil   - PIPELINE","Remote, Asia Pacific Region ",,,https://job-boards.greenhouse.io/leolabsinc/jobs/4524119009,greenhouse
+0,3,LEONI,Maintenance Engineer Trainee (Full-time annual contract),"Cairo, Cairo Governorate, EG",,,https://jobs.smartrecruiters.com/LEONI1/744000164303859,smartrecruiters
+0,3,LEONI,"Resident Engineer Harness Design | Eindhoven, Netherlands (m/w/d)","Eindhoven, NB, NL",,,https://jobs.smartrecruiters.com/LEONI1/744000164267361,smartrecruiters
+0,3,LG Electronics,Quality R&D Engineer Associate,"Clarksville, TN  ",,,https://job-boards.greenhouse.io/lgelectronics/jobs/5496776008,greenhouse
+0,3,LGC Group,Data Engineer* in der Bioinformatik (m/w/d),"Kulmbach, BY, DE",,,https://jobs.smartrecruiters.com/LGCGroup/744000164786759,smartrecruiters
+0,3,Lincoln Property Company,Mobile Building Engineer,"Virginia Beach, VA",,,https://job-boards.greenhouse.io/lpc/jobs/5314549007,greenhouse
+0,3,Lincoln Property Company,Mobile Building Engineer - 2nd Shift,"Winston-Salem, NC",,,https://job-boards.greenhouse.io/lpc/jobs/5313595007,greenhouse
+0,3,Lincoln Property Company,Building Engineer I,"Charlotte, NC",,,https://job-boards.greenhouse.io/lpc/jobs/5311576007,greenhouse
+0,3,Locinox,Manufacturing Engineer,"Waregem, Vlaanderen, BE",,,https://jobs.smartrecruiters.com/Locinox/744000164043219,smartrecruiters
+0,3,Locinox,Manufacturing Engineer,"Waregem, Vlaanderen, BE",,,https://jobs.smartrecruiters.com/Locinox/744000164042779,smartrecruiters
+0,3,Loenbro,Project Engineer (Electrical),"Red Oak, TX",,,https://job-boards.greenhouse.io/loenbro/jobs/4530788009,greenhouse
+0,3,Madison Energy Infrastructure,Origination Engineer,"Cherry Hill, NJ; New York, NY",,,https://job-boards.greenhouse.io/madisonenergyinfrastructure/jobs/4522996009,greenhouse
+0,3,"MAT Holdings, Inc",Manufacturing Engineer,"Springfield, MN, US",,,https://jobs.smartrecruiters.com/MATHoldings/744000164868479,smartrecruiters
+0,3,Maven,C# Risk Developer - Core Technology,Chicago,,,https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8401961,greenhouse
+0,3,"MAXISIQ, Inc.",Network Engineer,"Herndon, VA, US",,,https://jobs.smartrecruiters.com/IOMAXISLLC/3743990017187687,smartrecruiters
+0,3,megaport,Deployment Engineer,Sofia,,,https://jobs.lever.co/megaport/26ff63f3-c1a0-4820-bd2a-344f93cf0cf0,lever
+0,3,MEMX,Information Security Engineer,United States,,,https://job-boards.greenhouse.io/memx/jobs/5498769008,greenhouse
+0,3,MET Group,Junior Gas & Power Data Engineer,"Madrid, MD, ES",,,https://jobs.smartrecruiters.com/METGroup/744000163992789,smartrecruiters
+0,3,method,Software Engineer,"New York, NY",,,https://jobs.ashbyhq.com/method/9ea67f86-38b0-4761-ab28-62052b68eab8,ashby
+0,3,method,Design Engineer,"New York, NY",,,https://jobs.ashbyhq.com/method/0b5464a7-7b95-4adb-a9d1-bd7479224ae1,ashby
+0,3,Mid-South Equipment Sales,Project Engineer ,"Harahan, LA",,,https://job-boards.greenhouse.io/mse/jobs/5456746008,greenhouse
+0,3,midpage,"Legal Engineer, Applied Legal Research",New York City,$299K – $350K,,https://jobs.ashbyhq.com/midpage/45751ec7-42c7-4053-bb1a-edea3493bece,ashby
 0,3,mindrobotics,"Actuation Engineer, Motor Design",Palo Alto,,,https://jobs.ashbyhq.com/mindrobotics/c586e9c1-51bf-427c-be7b-756d6e2fc327,ashby
-0,3,mirage,"Software Engineer, Agents ","Union Square, New York City",$175K – $300K • Offers Equity,,https://jobs.ashbyhq.com/mirage/460a7848-c833-49a9-b8dc-5c0fb8243ad9,ashby
-0,3,mirage,"Software Engineer, Backend ","Union Square, New York City",$175K – $300K • Offers Equity,,https://jobs.ashbyhq.com/mirage/4c48d0d7-65be-40b9-a394-be0a8df955fa,ashby
+0,3,Minitab ,Software Quality Engineer,"State College, Pennsylvania, United States",,,https://job-boards.greenhouse.io/minitab/jobs/8031354003,greenhouse
 0,3,mirage,"Software Engineer, iOS","Union Square, New York City",$175K – $275K • Offers Equity,,https://jobs.ashbyhq.com/mirage/b808758a-c5c7-45fd-b3f6-d332a63cff8a,ashby
+0,3,Miratech,Full-Stack Engineer (React and Python),"All Cities, IN",,,https://jobs.smartrecruiters.com/Miratech1/744000164328050,smartrecruiters
+0,3,Miratech,"Full Stack Developer(React, Python & AWS)","Chennai, TN, IN; Bengaluru, KA, IN",,,https://jobs.smartrecruiters.com/Miratech1/744000164331232,smartrecruiters
+0,3,Mission Critical Group,Electrical Engineer 3,"Belle Chasse, Louisiana, US",,,https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017227536,smartrecruiters
+0,3,Mitsubishi Power EMEA,Supply Chain Engineer,"Leeds, England, GB",,,https://jobs.smartrecruiters.com/MitsubishiPowerEMEA/744000164979647,smartrecruiters
+0,3,Modulr,TechOps Engineer,Mumbai,,,https://boards.greenhouse.io/modulrfinance/jobs/8966737002?gh_jid=8966737002,greenhouse
+0,3,Moment Energy,Applications Engineer,"Surrey, BC",,,https://job-boards.greenhouse.io/momentenergy/jobs/4531801009,greenhouse
+0,3,Momentus Space LLC,Flight Computer Engineer,"San Jose, CA, United States",,,https://job-boards.greenhouse.io/momentus/jobs/6277106004,greenhouse
+0,3,NBCUniversal,Application Engineer,"Universal City, CALIFORNIA, US",,,https://jobs.smartrecruiters.com/NBCUniversal3/744000164917629,smartrecruiters
+0,3,Nemera,Process Engineer Technician,"Buffalo Grove, Illinois, US",,,https://jobs.smartrecruiters.com/Nemera/744000164836539,smartrecruiters
+0,3,Nemera,Human Factors Engineer F/H/X,"Lyon, Auvergne-Rhône-Alpes, FR",,,https://jobs.smartrecruiters.com/Nemera/744000164747380,smartrecruiters
+0,3,Netcompany,Junior Software Engineer/Consultant,"Athens, GR",,,https://jobs.smartrecruiters.com/Netcompany1/744000164013745,smartrecruiters
+0,3,netlight,Backend & Cloud Engineer,Oslo,,,https://jobs.lever.co/netlight/d198e2cf-c988-4c66-9a97-fa94f25d770f,lever
+0,3,Netskope,Site Reliability Engineer,"Santa Clara, California, United States",,,https://www.netskope.com/company/careers/open-positions/?gh_jid=8438470,greenhouse
+0,3,neura-robotics-gmbh,Cloud Service Engineer ,Metzingen / Riederich,,,https://jobs.ashbyhq.com/neura-robotics-gmbh/113fa47a-b3d0-41a9-8e0e-0471d6f89a8b,ashby
+0,3,neura-robotics-gmbh,System Integration Engineer (Mensch) ,Metzingen / Riederich,,,https://jobs.ashbyhq.com/neura-robotics-gmbh/d402f6ad-eaf3-48ef-82a6-fbdc4d8790a0,ashby
+0,3,neura-robotics-gmbh,System Integration Engineer (human) ,Metzingen / Riederich,,,https://jobs.ashbyhq.com/neura-robotics-gmbh/9b98be3b-bb62-49dd-822d-f01078006fc8,ashby
+0,3,"New Leaf Energy, Inc.","Associate Project Developer, Utility-Scale","Oakland, California, United States; Troy, New York, United States; Chicago, Illinois, United States; Lowell, Massachusetts, United States; Boston, Massachusetts, United States",,,https://job-boards.greenhouse.io/newleafenergy/jobs/5312071007,greenhouse
+0,3,New York ISO,Power Systems Application Engineer,"Rensselaer, New York, United States",,,https://job-boards.greenhouse.io/nyiso/jobs/5315877007,greenhouse
+0,3,Newtone,Finance Process Developer,Eindhoven / Waalre,,,https://job-boards.eu.greenhouse.io/newtone/jobs/5057568101,greenhouse
+0,3,NexGen Cloud,DevSecOps Engineer,Nottingham,,,https://job-boards.eu.greenhouse.io/nexgencloud/jobs/5049484101,greenhouse
+0,3,nextgenfed,Software Developer- Journeyman- Expert Level,"Springfield, Virginia",,,https://jobs.lever.co/nextgenfed/3f4737ee-38ef-48cf-93b3-4270c8fa6e10,lever
+0,3,nextgenfed,Data Engineer,"Springfield, Virginia",,,https://jobs.lever.co/nextgenfed/56b273eb-1adf-4fcc-a925-9e43ed55393c,lever
 0,3,nexus-cognitive,Security Engineer,Atlanta HQ,,,https://jobs.ashbyhq.com/nexus-cognitive/8191b847-98d0-43d3-aa25-f6c5d580d921,ashby
-0,3,NorthwoodSpace,Product Security Engineer ,"Torrance, CA",$115K – $175K,,https://jobs.ashbyhq.com/northwoodspace/37ca661e-e3ba-40af-875f-934c12bc82d6,ashby
+0,3,NielsenIQ,"Associate Software Engineer (Java, spring boot, devops, AKS, Cloud)","Pune, MH, IN",,,https://jobs.smartrecruiters.com/NielsenIQ/744000165021209,smartrecruiters
+0,3,NielsenIQ,"Software Engineer (Core Python, PLSQL)","Chennai, TN, IN",,,https://jobs.smartrecruiters.com/NielsenIQ/744000164863204,smartrecruiters
+0,3,Nimble Robotics,Robotics Field Engineer (Electrical Diagnostics),"Haslet, TX",,,https://job-boards.greenhouse.io/nimblerobotics/jobs/4531116009,greenhouse
+0,3,Nitricity,"Process Engineer I, Factory Engineering",San Francisco Bay Area,,,https://job-boards.greenhouse.io/nitricity/jobs/4759800005,greenhouse
+0,3,nord-security,Software Engineer | Mid | Python | General Engineering Team,Vilnius,€3.2K – €5.6K per month,,https://jobs.ashbyhq.com/nord-security/b19a28fa-378a-44c8-a4be-3ce58da27569,ashby
+0,3,Northwestern Memorial Healthcare,Power Plant Stationary Engineer Full Time Days,"Palos Heights, IL, US",,,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164907789,smartrecruiters
+0,3,Northwestern Memorial Healthcare,Facilities Engineer II-MOB Full Time Days,"Lake Forest, IL, US",,,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164906572,smartrecruiters
+0,3,Northwestern Memorial Healthcare,Facilities Engineer II-Full Time Nights,"Lake Forest, IL, US",,,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164905850,smartrecruiters
+0,3,Northwestern Memorial Healthcare,Facilities Engineer II-Full Time Evenings,"Lake Forest, IL, US",,,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164901911,smartrecruiters
+0,3,Northwestern Memorial Healthcare,Facilities Engineer II-Part Time Rotating Shift,"Grayslake, IL, US",,,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164902660,smartrecruiters
+0,3,Northwestern Memorial Healthcare,Power Plant Stationary Engineer Full Time Evenings,"Palos Heights, IL, US",,,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164899717,smartrecruiters
 0,3,NorthwoodSpace,DevSecOps Engineer,"Torrance, CA",$115K – $175K,,https://jobs.ashbyhq.com/northwoodspace/bf5f2418-3f14-4b89-8e2b-e286371f10f2,ashby
+0,3,NorthwoodSpace,Product Security Engineer ,"Torrance, CA",$115K – $175K,,https://jobs.ashbyhq.com/northwoodspace/37ca661e-e3ba-40af-875f-934c12bc82d6,ashby
+0,3,Nourish,Legal Operations Engineer,"New York, NY",,,https://job-boards.greenhouse.io/usenourish/jobs/5500910008,greenhouse
+0,3,Nuitée,IT Engineer,Casablanca,,,https://job-boards.eu.greenhouse.io/nuitee/jobs/5058422101,greenhouse
+0,3,O-I,Electrical Engineer,"Alloa, Scotland, GB",,,https://jobs.smartrecruiters.com/O-I/744000164351559,smartrecruiters
+0,3,oaknorth,Software Engineer (Application Security),Gurugram,,,https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958,ashby
+0,3,Ocado Group,Maintenance Engineer,"Romulus, Michigan, United States",,,https://careers.ocadogroup.com/jobs/details?gh_jid=5047813101&gh_jid=5047813101,greenhouse
+0,3,OceanaGold,Engineer-Mining,"Kershaw, SC, US",,,https://jobs.smartrecruiters.com/OceanaGold/744000165119837,smartrecruiters
+0,3,OceanaGold,Engineer - Mining ,"Macraes, Otago Region, NZ",,,https://jobs.smartrecruiters.com/OceanaGold/744000164911554,smartrecruiters
+0,3,OceanaGold,Engineer - Mining (Projects & Ventilation),"Macraes, Otago Region, NZ",,,https://jobs.smartrecruiters.com/OceanaGold/744000164909939,smartrecruiters
+0,3,Octopus Legacy,Front-end Software Engineer,Bristol,,,https://job-boards.eu.greenhouse.io/octopuslegacy/jobs/5057962101,greenhouse
+0,3,Oldcastle BuildingEnvelope,Programmer 1,"Rock Hill, SC",,,https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4526902009,greenhouse
+0,3,OLIPOP,Data Engineer,Remote,,,https://job-boards.greenhouse.io/olipop/jobs/8219929003,greenhouse
+0,3,openai,"Software Engineer, Inference Services - Multicloud",San Francisco,$266K – $400K • Offers Equity,,https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b,ashby
 0,3,openai,"Frontend Software Engineer, Dots",New York City,$347K – $385K • Offers Equity,,https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981,ashby
 0,3,openai,"Software Engineer, Workload Validation",San Francisco,$850K – $1.1M,,https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703,ashby
-0,3,openai,"Software Engineer, Businesses on ChatGPT",San Francisco,$347K – $445K • Offers Equity,,https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479,ashby
-0,3,openai,"Software Engineer, Inference Services - Multicloud",San Francisco,$266K – $400K • Offers Equity,,https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b,ashby
+0,3,openrouter,"Software Engineer, Provider Ecosystem",Remote (US),$215K – $285K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0,ashby
+0,3,Otter,Analytics Engineer,"Seattle, WA",,,https://job-boards.greenhouse.io/otter/jobs/8728737002,greenhouse
+0,3,outset,Quality Engineer,San Francisco,$125K – $140K • Offers Equity,,https://jobs.ashbyhq.com/outset/33e245ec-76d4-4b00-8265-9bf774db2d6d,ashby
+0,3,PA Consulting,Electronics Engineer,"Melbourn, GB",,,https://jobs.smartrecruiters.com/PAConsulting/744000164008079,smartrecruiters
+0,3,pandektes,Platform Engineer ,Copenhagen,DKK 60K – DKK 80K per month • Offers Equity,,https://jobs.ashbyhq.com/pandektes/c247579c-1259-4e6a-b0d8-5a3296841ab5,ashby
 0,3,pangramlabs,"Software Engineer, Growth",Brooklyn,$150K – $200K • Offers Equity • Offers Bonus,,https://jobs.ashbyhq.com/pangramlabs/eb1fd880-8c37-4485-875b-3d5a7ea4efff,ashby
+0,3,"Pantheon Systems, Inc",Security Engineer II,United States (Remote) Mountain or Pacific Timezone,,,https://pantheon.io/about/careers/detail?gh_jid=8430513,greenhouse
 0,3,parallel,Analytics Engineer,Palo Alto,$150K – $300K • Offers Equity,,https://jobs.ashbyhq.com/parallel/31b2eb9b-4213-45f5-8fc4-2b51148460dd,ashby
+0,3,pattern,Software Engineer,"Lehi, UT, US",,,https://jobs.lever.co/pattern/d279e13a-8afd-4a49-a865-62d729a85f78,lever
 0,3,pelico,"Fullstack Software Engineer, ADK",USA | Boston,,,https://jobs.ashbyhq.com/Pelico/cbf163e3-42c4-4ded-aa1a-f4559e78bbbc,ashby
+0,3,Pendar Technologies,Electrical Design Engineer,"Cambridge, MA",,,https://job-boards.greenhouse.io/pendartechnologies/jobs/5500789008,greenhouse
 0,3,periodic-labs,Controls Engineer,"Menlo Park, CA",,,https://jobs.ashbyhq.com/periodic-labs/746ee2bc-86e3-4686-9d38-d15be5d69de5,ashby
-0,3,persona.ai,Robotics Simulation Engineer,"Houston, TX",,,https://jobs.ashbyhq.com/persona.ai/ba3cda95-b108-4a88-96dd-097da662bd9a,ashby
+0,3,"Personalis, Inc",Software Quality & Compliance Engineer 2,"Fremont, CA",,,https://job-boards.greenhouse.io/personalisinc/jobs/8222622003,greenhouse
+0,3,Picnic Delivery ,Backend Engineer,"San Francisco, CA",,,https://job-boards.greenhouse.io/try-picnic/jobs/8853203002,greenhouse
+0,3,Pinwheel,"Engineer, Integrations","New York, NY",,,https://job-boards.greenhouse.io/pinwheelapi/jobs/8223512003,greenhouse
+0,3,Pipe Technologies,Data Engineer,"Remote, North America",,,https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009,greenhouse
+0,3,pivotal,Propulsion Engineer,"Palo Alto, CA",,,https://jobs.lever.co/pivotal/222de954-d1f9-402e-b497-cb4d5c406d67,lever
+0,3,Playtech,Software Engineer (Data Delivery),"Tallinn / Tartu, EE",,,https://jobs.smartrecruiters.com/Playtech/744000164810249,smartrecruiters
+0,3,Playtech,Cloud Security Engineer,"Nicosia, CY",,,https://jobs.smartrecruiters.com/Playtech/744000164540149,smartrecruiters
 0,3,podium-automation,Electrical Design Engineer,Midwest,$70K – $100K • Offers Equity,,https://jobs.ashbyhq.com/podium-automation/b29f23cc-b236-41ea-9de4-f81023f06c96,ashby
-0,3,pragmatike,Backend Engineer (Golang),Ukraine,,,https://jobs.ashbyhq.com/pragmatike/015b7604-3be2-405c-8196-237524c2dea8,ashby
-0,3,quanta,Software Engineer (Implementation),"San Francisco, CA",$160K – $200K • Offers Equity,,https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800,ashby
-0,3,radiant-industries,Reactor Operations Engineer,"El Segundo, CA","$119,000 – $146,475",,https://jobs.ashbyhq.com/radiant-industries/b8bd6c63-f809-4350-a980-6756bcd09d66,ashby
+0,3,poseidonaero,Flight Software Engineer,Alameda,,,https://jobs.ashbyhq.com/poseidonaero/25344a49-4993-4343-9e4c-3bc049d9fb06,ashby
+0,3,poseidonaero,Composites Engineer,Alameda,,,https://jobs.ashbyhq.com/poseidonaero/7a2af3e4-2b36-4539-9f08-8423b6ec26ad,ashby
+0,3,poseidonaero,Aerospace Engineer,Alameda,,,https://jobs.ashbyhq.com/poseidonaero/8688276d-709b-4502-b70e-7636c334979b,ashby
+0,3,poseidonaero,Avionics Engineer,Alameda,,,https://jobs.ashbyhq.com/poseidonaero/b32c26a9-c405-452b-a033-60c1a47a7cc2,ashby
+0,3,Profluent,"Associate Engineer, High Throughput Operations","Emeryville, California, United States; On-site",,,https://job-boards.greenhouse.io/profluent/jobs/5497188008,greenhouse
+0,3,Prometheus Real Estate Group,Building Engineer I,"San Mateo, California, United States",,,https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8222808003,greenhouse
+0,3,proxima-fusion,Computational Engineer,Munich,,,https://jobs.ashbyhq.com/proxima-fusion/c0617781-c139-47a2-b754-f95f9b955eb8,ashby
+0,3,PublicInput,Quality Assurance Engineer,"Raleigh-Durham-Chapel Hill, NC",,,https://job-boards.greenhouse.io/publicinput/jobs/4529126009,greenhouse
+0,3,PublicInput,Software Engineer II,"Raleigh-Durham-Chapel Hill, NC",,,https://job-boards.greenhouse.io/publicinput/jobs/4529073009,greenhouse
+0,3,Puffco,Data Engineer,"Los Angeles, CA",,,https://job-boards.greenhouse.io/puffco/jobs/4733119006,greenhouse
+0,3,pyka,Mechanical Engineer - Dropship (Multiple Levels),Alameda HQ,,,https://jobs.lever.co/pyka/d533da5e-cc71-41c6-bd88-73a09148bb50,lever
+0,3,Qantas Group,Data Platform Engineer ,"Melbourne, Victoria, AU",,,https://jobs.smartrecruiters.com/QantasGroup/6000000001616492,smartrecruiters
+0,3,quantware,Quantum Back-End Process Engineer,Delft,,,https://jobs.ashbyhq.com/quantware/7d319a3d-ea77-4664-aa0b-c7946a0a7572,ashby
+0,3,R+V Allgemeine Versicherung AG,System Platform Engineer (m/w/d) Linux,"Wiesbaden, HE, DE",,,https://jobs.smartrecruiters.com/RVAllgemeineVersicherungenAG/744000164580018,smartrecruiters
+0,3,R+V Allgemeine Versicherung AG,Information Security Engineer (m/w/d),"Wiesbaden, HE, DE",,,https://jobs.smartrecruiters.com/RVAllgemeineVersicherungenAG/744000164321655,smartrecruiters
+0,3,"RA Capital Management, LLC",Quality Assurance Engineer,"Boston, MA",,,https://job-boards.greenhouse.io/racapitalmanagementllc/jobs/5496886008,greenhouse
+0,3,rainmaker,"Software Engineer, Product","El Segundo, CA",,,https://jobs.ashbyhq.com/rainmaker/e620c6ff-0f88-43ee-8e83-f369ba66907d,ashby
+0,3,rainmaker,Electrical Engineer,"El Segundo, CA",,,https://jobs.ashbyhq.com/rainmaker/52f492fc-a011-4847-a1e4-b67a05316c41,ashby
+0,3,rainmaker,"Software Engineer, Infrastructure","El Segundo, CA",,,https://jobs.ashbyhq.com/rainmaker/c7372b90-e7b3-4620-a6c1-d4ffd24c14e1,ashby
+0,3,rainmaker,Manufacturing Engineer,"El Segundo, CA",,,https://jobs.ashbyhq.com/rainmaker/8e86186f-fef9-4be1-ae77-fea24e8b02ef,ashby
+0,3,Ramboll,"Assistant Engineer, Geotech","Gurugram, IN",,,https://jobs.smartrecruiters.com/Ramboll3/744000164959209,smartrecruiters
+0,3,Ramboll,"Façade Engineer- A&C, REC","Gurugram, IN",,,https://jobs.smartrecruiters.com/Ramboll3/744000164949579,smartrecruiters
+0,3,Ramboll,Infrastructure & Structures Engineer,"Kuala Lumpur, MY",,,https://jobs.smartrecruiters.com/Ramboll3/744000164527799,smartrecruiters
+0,3,Ramboll,Parametric and Structural engineer,"Kuala Lumpur, MY",,,https://jobs.smartrecruiters.com/Ramboll3/744000164527689,smartrecruiters
+0,3,Ramboll,Infra and Structural engineer,"Kuala Lumpur, MY",,,https://jobs.smartrecruiters.com/Ramboll3/744000164521310,smartrecruiters
+0,3,Ramboll,"Project Engineer, Waste to Energy and Bioenergy","Melbourne, AU",,,https://jobs.smartrecruiters.com/Ramboll3/744000163985829,smartrecruiters
+0,3,Ramboll,"Engineer - BIM, Electrical - Data Center","Mumbai, IN",,,https://jobs.smartrecruiters.com/Ramboll3/744000163961759,smartrecruiters
+0,3,RE/SPEC Inc.,Early Career Mechanical Engineer,"Morgantown, WV, US",,,https://jobs.smartrecruiters.com/RESPECInc/744000164868860,smartrecruiters
+0,3,RE:BUILD,Quality Engineer,"Rochester, NY",,,https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755883005,greenhouse
+0,3,recall,"Content Engineer [In Person, SF]",San Francisco,$180K – $190K • Offers Equity,,https://jobs.ashbyhq.com/Recall/2e6c93c0-fbbb-4a80-aa78-c349e26fc4e8,ashby
+0,3,Reddit,"Full-Stack Software Engineer, Signals",Remote - United States,,,https://job-boards.greenhouse.io/reddit/jobs/8415139,greenhouse
+0,3,Referral Board,Site Reliability Engineer - Platform Infrastructure,United States,,,https://job-boards.greenhouse.io/referralsuseonly/jobs/8429883,greenhouse
+0,3,Refeyn Ltd,Associate V&V Engineer – Product Engineering ,Oxford,,,https://job-boards.eu.greenhouse.io/refeyn/jobs/5048393101,greenhouse
+0,3,Relae,"Electrical Engineer, Project Power Delivery",United States - Remote,,,https://job-boards.greenhouse.io/relae/jobs/5309891007,greenhouse
+0,3,Relativity Space,"Manufacturing Engineer II, Primary Structures","Long Beach, California, United States",,,https://boards.greenhouse.io/relativity/jobs/8952101002?gh_jid=8952101002,greenhouse
+0,3,render,"Software Engineer, Build Performance",SF or Remote (US/Canada),$173K – $250K • Offers Equity,,https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d,ashby
+0,3,Renesas Electronics,Engineer,"Bayan Lepas, MY",,,https://jobs.smartrecruiters.com/RenesasElectronics/744000164951729,smartrecruiters
+0,3,Renesas Electronics,Failure Analysis Engineer,"Telok Panglima Garang, MY",,,https://jobs.smartrecruiters.com/RenesasElectronics/744000164631111,smartrecruiters
+0,3,replimune,Validation Engineer I,Framingham; Milton Park,,,https://jobs.ashbyhq.com/replimune/857986d3-79ed-4739-8488-56df68a8b018,ashby
+0,3,replimune,Validation Engineer II,Framingham,,,https://jobs.ashbyhq.com/replimune/9676267e-0236-44d1-ba2f-40fd17d37738,ashby
+0,3,Resultant,Security Engineer & Penetration Tester ,"Indianapolis, IN, US",,,https://jobs.smartrecruiters.com/Resultant/744000164651539,smartrecruiters
+0,3,Resultant,Security Engineer,"Fort Wayne, IN, US",,,https://jobs.smartrecruiters.com/Resultant/744000164650959,smartrecruiters
+0,3,Resultant,Junior Data Engineer - Databricks,"Indianapolis, IN, US",,,https://jobs.smartrecruiters.com/Resultant/744000164646320,smartrecruiters
+0,3,Revlon Manufacturing & Distribution,Process Engineer,"Oxford, North Carolina",,,https://job-boards.greenhouse.io/revlonmanufacturing/jobs/5474570008,greenhouse
+0,3,RF-SMART,Software Developer,"Jacksonville, Florida, United States",,,https://job-boards.greenhouse.io/rfsmart/jobs/5491496008,greenhouse
+0,3,rillet,Finance Engineer,San Francisco,$150K – $250K • Offers Equity,,https://jobs.ashbyhq.com/rillet/ec617346-238e-43d1-9d1c-7f682bb517c0,ashby
+0,3,rise,OSP Engineer,Makati City,,,https://jobs.lever.co/rise/0634227e-73af-49a6-b183-a18a308c790f,lever
 0,3,rivet,Optical Systems Engineer,"Bellevue, WA",$190K – $225K • Offers Equity,,https://jobs.ashbyhq.com/rivet/ec97c38b-3d45-4e81-93d4-bc8b37daa8b3,ashby
 0,3,rivet,"Software Engineer, XR Team (New Grads) ","Bellevue, WA",,,https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df,ashby
-0,3,rivet,Thermal Simulation Engineer,"San Jose, CA",$200K – $245K • Offers Equity,,https://jobs.ashbyhq.com/rivet/42800581-04d6-49de-bfef-2fc57695d5f0,ashby
-0,3,rivianvw.tech,Suspension Controls Engineer,"Irvine, California",$107K – $147K • Offers Bonus • This role has an annual bonus target of XX%,,https://jobs.ashbyhq.com/rivianvw.tech/8efde31f-9fab-4354-a7ab-8d69c3738e28,ashby
 0,3,rivianvw.tech,"ADAS Test Automation Engineer, Vehicle Validation",Remote: US,"$146,900 – $201,950 • Offers Equity • Offers Bonus • This role has an annual bonus target of 10%",,https://jobs.ashbyhq.com/rivianvw.tech/2574eb46-5f09-4622-afc4-a07840d3fff4,ashby
-0,3,saronic,Supplier Quality Systems Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/saronic/f818fdb4-7802-4bbd-9d0b-b3deb883cf4a,ashby
-0,3,saronic,Manufacturing Systems Engineer,"Austin, TX",,,https://jobs.ashbyhq.com/saronic/1543898a-e263-4057-87ca-c404f728aaa2,ashby
-0,3,scout-ai,System Safety Engineer,Remote,$150K – $210K • Offers Equity,,https://jobs.ashbyhq.com/scout-ai/762dce86-f01a-4ba2-9ea8-518a493a8763,ashby
+0,3,rivianvw.tech,Suspension Controls Engineer,"Irvine, California",$107K – $147K • Offers Bonus • This role has an annual bonus target of XX%,,https://jobs.ashbyhq.com/rivianvw.tech/8efde31f-9fab-4354-a7ab-8d69c3738e28,ashby
+0,3,Robinhood,"Software Engineer, Agentic Trading","Menlo Park, CA; New York, NY",,,https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591,greenhouse
+0,3,Rocket Lab Corporation,Composites Engineer II,"Albuquerque, NM",,,https://job-boards.greenhouse.io/rocketlab/jobs/8221666003,greenhouse
+0,3,Rocket Lab Corporation,Thermofluids Engineer,"Auckland, NZ",,,https://job-boards.greenhouse.io/rocketlab/jobs/8223047003,greenhouse
+0,3,Rocket Lab Corporation,HITL Engineer,"Auckland, NZ",,,https://job-boards.greenhouse.io/rocketlab/jobs/8218920003,greenhouse
+0,3,Rocket Lab Corporation,Software Engineer II - Data Engineering,"Auckland, NZ",,,https://job-boards.greenhouse.io/rocketlab/jobs/8218206003,greenhouse
+0,3,Rocket Lab Corporation, Quality Engineer II,"Pasadena, CA",,,https://job-boards.greenhouse.io/rocketlab/jobs/8221883003,greenhouse
+0,3,Rocket Lab Corporation,Business Systems Engineer II,"Long Beach, CA",,,https://job-boards.greenhouse.io/rocketlab/jobs/8220125003,greenhouse
+0,3,Rocket Lab Corporation,Mechanical Design Engineer,"Auckland, NZ",,,https://job-boards.greenhouse.io/rocketlab/jobs/8218948003,greenhouse
+0,3,rocketsciencegg,Simulation Engineer - 1099 Contract,"Schenectady, NY",,,https://jobs.ashbyhq.com/rocketsciencegg/22bc2181-4340-4cc0-88fc-1c4d42761a4a,ashby
+0,3,Rotork,Cost Engineer,"Bath, England, GB",,,https://jobs.smartrecruiters.com/Rotork1/744000164993371,smartrecruiters
+0,3,Rotork,Field Service Engineer (m/w/d),"Rotterdam, ZH, NL",,,https://jobs.smartrecruiters.com/Rotork1/744000164279679,smartrecruiters
+0,3,Rotork,Mechanical Engineer (Nuclear),"Bath, England, GB",,,https://jobs.smartrecruiters.com/Rotork1/744000164070849,smartrecruiters
+0,3,Rotork,Graduate Engineer - China,"Suzhou, Jiangsu, CN",,,https://jobs.smartrecruiters.com/Rotork1/744000164012609,smartrecruiters
+0,3,Rotork,Graduate Engineer - UK,"Bath, England, GB",,,https://jobs.smartrecruiters.com/Rotork1/744000164012137,smartrecruiters
+0,3,Sandstone,Legal Engineer,"New York, New York",$200K – $270K • Offers Equity,,https://jobs.ashbyhq.com/Sandstone/3438457a-f55a-48ac-a14d-bd010081a964,ashby
+0,3,Scalian,Embedded Software Engineer,"MI, IT",,,https://jobs.smartrecruiters.com/Scalian/744000164778589,smartrecruiters
+0,3,Scalian,Data Engineer H/F,"Vannes, FR",,,https://jobs.smartrecruiters.com/Scalian/744000164355599,smartrecruiters
+0,3,Schrödinger,Quality Assurance Engineer,Portland,,,https://job-boards.greenhouse.io/schrdinger/jobs/8209472003,greenhouse
 0,3,scout-ai,"Research Engineer, Simulation","Sunnyvale, CA",$200K – $400K • Offers Equity,,https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac,ashby
-0,3,sentilink,Founding Mobile Software Engineer,United States,,,https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c,ashby
+0,3,scout-ai,System Safety Engineer,Remote,$150K – $210K • Offers Equity,,https://jobs.ashbyhq.com/scout-ai/762dce86-f01a-4ba2-9ea8-518a493a8763,ashby
+0,3,se3,Drone Simulation Engineer,Munich,,,https://jobs.ashbyhq.com/se3/fe2b2ba5-0a10-4790-ba0c-d0a58cef5a84,ashby
+0,3,SEEK,Associate Security Engineer - Pentesting,"Cremorne, Victoria, AU",,,https://jobs.smartrecruiters.com/SEEK/744000164224389,smartrecruiters
+0,3,Seekr,Fullstack Engineer,"Austin, Texas, United States; Menlo Park, California, United States; Reston, Virginia, United States",,,https://www.seekr.com/careers/?gh_jid=4760233005,greenhouse
+0,3,SGS,Associate Maintenance & Reliability Engineer,"Brisbane City, QLD, AU",,,https://jobs.smartrecruiters.com/SGS/744000164942459,smartrecruiters
+0,3,SGS,Engineer Kabels & Leidingen,"Spijkenisse, ZH, NL",,,https://jobs.smartrecruiters.com/SGS/744000164782099,smartrecruiters
+0,3,SGS,Fresh Graduate Engineer - UAE National ,"Abudhabi, AE",,,https://jobs.smartrecruiters.com/SGS/744000164242449,smartrecruiters
+0,3,SGS,Assistant Engineer/Engineer (Fashion & Textile),"Fanling, New Territories, HK",,,https://jobs.smartrecruiters.com/SGS/744000164218649,smartrecruiters
 0,3,shield,Supplier Development Engineer (6637),"Seattle, WA, US","$213,216 – $319,824",,https://jobs.ashbyhq.com/shield/d302f4fb-478a-4570-a5bb-aa89b7446b9c,ashby
 0,3,shield,"Engineer II, Mission Systems (R6659)","Dallas, TX, US",$92K – $130K,,https://jobs.ashbyhq.com/shield/92f0a77b-663e-4934-a9f0-6069b10e2f2e,ashby
-0,3,shield,"Propulsion Engineer, Fleet Support (R5005)","Dallas, TX, US","$146,480 – $219,720",,https://jobs.ashbyhq.com/shield/e941e943-5f98-473a-847d-8dcbaa4b363e,ashby
+0,3,Sigma Software,Junior Data Engineer,"São Paulo, SP, BR",,,https://jobs.smartrecruiters.com/sigmasoftware2/744000164575110,smartrecruiters
+0,3,Sika AG,"Market Field Engineer, Technical Service - Roofing","Hiratsuka, Kanagawa, JP",,,https://jobs.smartrecruiters.com/SikaAG/744000164257280,smartrecruiters
+0,3,sitecore,Customer Engineer,Remote (USA),,,https://jobs.ashbyhq.com/sitecore/48dd49c7-62d7-4cc4-8935-4c7bd54a00e7,ashby
+0,3,Sitreps,Implementation Engineer - INDOPACOM,Hawaii,,,https://job-boards.greenhouse.io/sitrepsllc/jobs/4531210009,greenhouse
 0,3,skydio,Autonomy Software Engineer - Radar,"San Mateo, California, United States",,,https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f,ashby
 0,3,slash-financial,"Software Engineer, Product",San Francisco Office,$250K – $350K • Offers Equity,,https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52,ashby
-0,3,snowflake,"Software Engineer — Engineering Systems, Continuous Integration",US-WA-Bellevue,$236K – $339.2K,,https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594,ashby
+0,3,Smiths Group,Engineer I CAD Wet Seal,"Bengaluru, KA, IN",,,https://jobs.smartrecruiters.com/SmithsGroup2/744000165004197,smartrecruiters
+0,3,Smiths Group,CBM Engineer,"Sumbawa, ID",,,https://jobs.smartrecruiters.com/SmithsGroup2/744000164720269,smartrecruiters
+0,3,Smiths Group,Digital Integration Engineer,"Hemel Hempstead, England, GB",,,https://jobs.smartrecruiters.com/SmithsGroup2/744000163972869,smartrecruiters
+0,3,SMX,Software Engineer (5840),"Patuxent River, MD",,,https://www.smxtech.com/careers/?gh_jid=8201150003,greenhouse
 0,3,snowflake,Solution Engineer,AR-Argentina-Remote,ARS 147M – ARS 171M • Offers Commission,,https://jobs.ashbyhq.com/snowflake/e5e35ae2-ecbb-4e6d-bc62-2731381abaaf,ashby
+0,3,Solidigm,Customer Quality Engineer,"Shanghai, Shanghai, CN",,,https://jobs.smartrecruiters.com/Solidigm/744000164216709,smartrecruiters
+0,3,Solidigm,SSD Software Development Engineer,"Shanghai, CN",,,https://jobs.smartrecruiters.com/Solidigm/744000163955189,smartrecruiters
+0,3,SOMFY Group,Process Engineer - Technical Data,"Felgueiras, Porto District, PT",,,https://jobs.smartrecruiters.com/somfygroup/744000165112869,smartrecruiters
+0,3,Sopra Steria,Site Reliability Engineer - SRE - Lille,"Villeneuve-d'Ascq, Hauts-de-France, FR",,,https://jobs.smartrecruiters.com/SopraSteria1/744000164505807,smartrecruiters
+0,3,Sopra Steria,Data Engineer - Services Public - Rouen,"Rouen, Normandie, FR",,,https://jobs.smartrecruiters.com/SopraSteria1/744000164093359,smartrecruiters
+0,3,Sopra Steria,Data Engineer i Östersund,"Östersund, Jämtlands län, SE",,,https://jobs.smartrecruiters.com/SopraSteria1/744000163981670,smartrecruiters
+0,3,Sopra Steria,Analytics Engineer Östersund,"Östersund, Jämtlands län, SE",,,https://jobs.smartrecruiters.com/SopraSteria1/744000163979714,smartrecruiters
+0,3,Sopra Steria,Analytics Engineer Malmö,"Malmö, Skåne län, SE",,,https://jobs.smartrecruiters.com/SopraSteria1/744000163978520,smartrecruiters
+0,3,Sopra Steria,Analytics Engineer Göteborg,"Göteborg, Västra Götalands län, SE",,,https://jobs.smartrecruiters.com/SopraSteria1/744000163976969,smartrecruiters
+0,3,Sopra Steria,Data Engineer i Malmö,"Malmö, Skåne län, SE",,,https://jobs.smartrecruiters.com/SopraSteria1/744000163976759,smartrecruiters
+0,3,Sopra Steria,Data Engineer i Göteborg,"Göteborg, Västra Götalands län, SE",,,https://jobs.smartrecruiters.com/SopraSteria1/744000163976549,smartrecruiters
+0,3,SpaceX,Manufacturing Engineer (Raptor Valves Machining),"Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8970666002?gh_jid=8970666002,greenhouse
+0,3,SpaceX,Network Operations Engineer (Starlink Mobile),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8970732002?gh_jid=8970732002,greenhouse
+0,3,SpaceX,Build Engineer (Enterprise Products),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002,greenhouse
+0,3,SpaceX,RF Front-End Module Design Engineer (RFIC Engineering),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002,greenhouse
+0,3,SpaceX,Software Engineer (Starlink Transit),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002,greenhouse
+0,3,SpaceX,Software Engineer (Starlink High-Throughput Networking),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002,greenhouse
+0,3,SpaceX,Software Engineer (Starlink Enterprise Products),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002,greenhouse
+0,3,SpaceX,Software Engineer (Starlink Community),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8968047002?gh_jid=8968047002,greenhouse
+0,3,SpaceX,Software Engineer (Starlink Aviation),"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8968043002?gh_jid=8968043002,greenhouse
+0,3,SpaceX,"Site Reliability Engineer, Kubernetes ","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002,greenhouse
+0,3,SpaceX,"Software Engineer, Simulation","Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8966378002?gh_jid=8966378002,greenhouse
+0,3,SpaceX,"Software Security Engineer, Infrastructure (Starlink) ","Redmond, WA; Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002,greenhouse
+0,3,SpaceX,"Software Security Engineer, Identity and Access (Starlink) ","Redmond, WA; Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002,greenhouse
+0,3,SpaceX,"Operations Engineer (Space Planning - Production, Warehouse, & Support)","Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8967538002?gh_jid=8967538002,greenhouse
+0,3,SpaceX,"Mission Integration Engineer, Special Programs","Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8967622002?gh_jid=8967622002,greenhouse
+0,3,SpaceX,GNC Software Engineer (Starship),"Starbase, TX",,,https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002,greenhouse
+0,3,SpaceX,"Software Engineer, Ads Serving","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002,greenhouse
+0,3,SpaceX,Fire Protection Engineer,"Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8967819002?gh_jid=8967819002,greenhouse
+0,3,SpaceX,Flight Software Engineer (Starlink Mobile) ,"Redmond, WA",,,https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002,greenhouse
+0,3,SpaceX,Manufacturing Engineer (Starmind),"Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8967048002?gh_jid=8967048002,greenhouse
+0,3,SpaceX,"Mechanical Engineer, Mechanisms (Starmind)","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8966771002?gh_jid=8966771002,greenhouse
+0,3,SpaceX,"Mechanical Engineer, Harnessing & Avionics (Starmind)","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8966759002?gh_jid=8966759002,greenhouse
+0,3,SpaceX,"Mechanical Engineer, Dynamics & Satellite Structures (Starmind)","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8966394002?gh_jid=8966394002,greenhouse
+0,3,SpaceX,"Software Engineer, X Core Product","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002,greenhouse
+0,3,SpaceX,"Software Engineer, Safety","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002,greenhouse
+0,3,SpaceX,"Software Engineer, Infrastructure","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8966709002?gh_jid=8966709002,greenhouse
+0,3,SpaceX,Antenna Engineer (Starship),"Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8966489002?gh_jid=8966489002,greenhouse
+0,3,SpaceX,Data Visualization Engineer,"Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002,greenhouse
+0,3,SpaceX,"Mechanical Engineer, Compute & Packaging (Starmind)","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8966138002?gh_jid=8966138002,greenhouse
+0,3,SpaceX,Facilities Engineer ,"Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962595002?gh_jid=8962595002,greenhouse
+0,3,SpaceX,"Facilities Engineer, Mechanical (HVAC)","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962597002?gh_jid=8962597002,greenhouse
+0,3,SpaceX,"Facilities Engineer, Electrical","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962598002?gh_jid=8962598002,greenhouse
+0,3,SpaceX,"Fluids Engineer, Power Generation","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962618002?gh_jid=8962618002,greenhouse
+0,3,SpaceX,Human Data Engineer,"Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946162002?gh_jid=8946162002,greenhouse
+0,3,SpaceX,Wireless Software Engineer (Starlink),"Redmond, WA; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002,greenhouse
+0,3,SpaceX,"Reliability Engineer, Data Center Infrastructure","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962644002?gh_jid=8962644002,greenhouse
+0,3,SpaceX,"Mechanical Engineer, Data Center Infrastructure ","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962642002?gh_jid=8962642002,greenhouse
+0,3,SpaceX,Mobile Android Engineer,"New York City, NY; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002,greenhouse
+0,3,SpaceX,Mobile iOS Engineer,"New York City, NY; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002,greenhouse
+0,3,SpaceX,"Model Engineer, RL Training Framework","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946298002?gh_jid=8946298002,greenhouse
+0,3,SpaceX,"Model Engineer, RL Inference","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946296002?gh_jid=8946296002,greenhouse
+0,3,SpaceX,"Model Engineer, Voice","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946307002?gh_jid=8946307002,greenhouse
+0,3,SpaceX,Network Operations Engineer (SpaceXSI/Starlink),"Memphis, TN; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8959252002?gh_jid=8959252002,greenhouse
+0,3,SpaceX,"Operations Engineer, Construction & Site Efficiency ","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962649002?gh_jid=8962649002,greenhouse
+0,3,SpaceX,"Operations Engineer, Facilities & Physical Infrastructure","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962651002?gh_jid=8962651002,greenhouse
+0,3,SpaceX,"Operations Engineer, Supercompute","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962653002?gh_jid=8962653002,greenhouse
+0,3,SpaceX,Infrastructure Engineer (Starlink),"Redmond, WA; Palo Alto, CA; Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002,greenhouse
+0,3,SpaceX,Power Generation Engineer,"Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962660002?gh_jid=8962660002,greenhouse
+0,3,SpaceX,"Manufacturing Engineer, PCBA (Starlink) - 2nd Shift","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8963192002?gh_jid=8963192002,greenhouse
+0,3,SpaceX,"Materials Engineer, Applications Engineering","Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8961528002?gh_jid=8961528002,greenhouse
+0,3,SpaceX,"Model Engineer, Post-Training & RL","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946304002?gh_jid=8946304002,greenhouse
+0,3,SpaceX,"Mechanical Engineer, Battery (Starmind)","Bastrop, TX",,,https://boards.greenhouse.io/spacex/jobs/8966047002?gh_jid=8966047002,greenhouse
+0,3,SpaceX,"Security Engineer, Kubernetes","Washington, DC; Palo Alto, CA; New York City, NY; Austin, TX",,,https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002,greenhouse
+0,3,SpaceX,"Software Engineer, Ads Product ","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002,greenhouse
+0,3,SpaceX,"Software Engineer, Evaluation Infrastructure","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002,greenhouse
+0,3,SpaceX,"Software Engineer, Kernels/CUDA (C++)","Seattle, WA; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002,greenhouse
+0,3,SpaceX,"Software Engineer, Linux Kernel","Palo Alto, CA; Seattle, WA",,,https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002,greenhouse
+0,3,SpaceX,"Software Engineer, Network (C++)","Seattle, WA; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002,greenhouse
+0,3,SpaceX,"Automation & Controls Engineer, Data Center Facilities","Memphis, TN",,,https://boards.greenhouse.io/spacex/jobs/8962536002?gh_jid=8962536002,greenhouse
+0,3,SpaceX,"Software Engineer, Super Intelligence","Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002,greenhouse
+0,3,SpaceX,"Software Engineer, Training/Inference (C++)","Seattle, WA; Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002,greenhouse
+0,3,SpaceX,Analytics Engineer (X),"Palo Alto, CA",,,https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002,greenhouse
+0,3,SpaceX,"Site Reliability Engineer, Observability (Starlink)","Bastrop, TX; Redmond, WA; Palo Alto, CA; Hawthorne, CA",,,https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002,greenhouse
+0,3,span,"Cloud Software Engineer, XFRA",San Francisco,$175K – $230K • Offers Equity,,https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371,ashby
+0,3,span,Thermal Engineer,San Francisco,$145K – $180K • Offers Equity,,https://jobs.ashbyhq.com/span/bd6fe794-fef8-41a9-9785-e04ba742ead5,ashby
+0,3,Sparksoft Corporation,Junior Software Engineer,"Columbia, Maryland - Hybrid",,,https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007,greenhouse
+0,3,Spin - Job Board External ,IC2 - Data Engineer,"Ciudad de México, MX",,,https://job-boards.greenhouse.io/spin/jobs/4758404005,greenhouse
+0,3,spotify,Security Engineer - Incident Management,"New York, NY",,,https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86,lever
+0,3,sprymethods,DevSecOps Engineer,"Quantico, VA",,,https://jobs.lever.co/sprymethods/4eec01e9-d3b6-4515-ad1e-ca943b6f966b,lever
+0,3,stack-infrastructure-apac-pte-ltd,Manufacturing IT Engineer (Malaysia),Johor Baru,,,https://jobs.ashbyhq.com/stack-infrastructure-apac-pte-ltd/03e024df-32c6-4d27-8678-7500dd8825af,ashby
+0,3,Staffbase,Demo Engineer,"New York, New York, United States",,,https://job-boards.greenhouse.io/staffbase/jobs/8967899002,greenhouse
+0,3,Steelcase Inc.,Software Engineer – 3D Product Configuration,"Cluj-Napoca, Cluj County, RO",,,https://jobs.smartrecruiters.com/SteelcaseInc/3743990017208086,smartrecruiters
+0,3,STOW Group,Robotics Service Engineer Germany,"Frankfurt, Innenstadt, DE",,,https://jobs.smartrecruiters.com/StowGroup/744000164790026,smartrecruiters
+0,3,STOW Group,Un.e Product Engineer Mobile Racking,"Villeneuve-d'Ascq, Hauts-de-France, FR",,,https://jobs.smartrecruiters.com/StowGroup/744000164771555,smartrecruiters
+0,3,STOW Group,Un.e Application Engineer ,"Villeneuve-d'Ascq, Hauts-de-France, FR",,,https://jobs.smartrecruiters.com/StowGroup/744000164744709,smartrecruiters
+0,3,Stratas Foods,PLC Programmer- Decatur,"Decatur, IL, US",,,https://jobs.smartrecruiters.com/StratasFoods/744000164549993,smartrecruiters
+0,3,Stripe,Network Engineer,San Francisco,,,https://stripe.com/jobs/search?gh_jid=8407673,greenhouse
+0,3,Stripe,Analytics Engineer,New York or San Francisco,,,https://stripe.com/jobs/search?gh_jid=8430938,greenhouse
+0,3,Stripe,"Software Engineer, Backend ","South San Francisco, CA; Seattle, WA",,,https://stripe.com/jobs/search?gh_jid=8421387,greenhouse
+0,3,Stripe,"Software Engineer, Reporting Platform","New York, NY",,,https://stripe.com/jobs/search?gh_jid=8421367,greenhouse
+0,3,Stripe,"Software Engineer, Full Stack Atlas","South San Francisco, CA",,,https://stripe.com/jobs/search?gh_jid=8421000,greenhouse
+0,3,stuut-ai,Design Engineer,San Francisco,$190K – $240K • Offers Equity,,https://jobs.ashbyhq.com/stuut-ai/48480e10-4f5d-4d05-991d-e313d598029b,ashby
+0,3,stuut-ai,Product Engineer - Onboarding Automation ,New York City,$190K – $220K • Offers Equity,,https://jobs.ashbyhq.com/stuut-ai/e3aa0f61-713a-4d2f-86db-a5be16f25638,ashby
+0,3,supabase,Software Engineer - Pipelines,"Remote, Global",,,https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d,ashby
+0,3,superannotate,Recruiting Automation Engineer,San Francisco,,,https://jobs.lever.co/superannotate/80a72c9a-4757-43dc-97e5-56b3a1d3f0ec,lever
+0,3,Surgery Partners,Associate Security Engineer,"Brentwood, Tennessee, United States",,,https://job-boards.greenhouse.io/surgerypartners/jobs/4531617009,greenhouse
 0,3,swarmaero,Flight Software Engineer,Oxnard,$145K – $200K • Offers Equity,,https://jobs.ashbyhq.com/swarmaero/c0e00b2f-aa0e-4e49-84e7-ec3122c47d21,ashby
+0,3,Swissquote,Software Engineer Java Backend - Institutional Trading,"Gland, VD, CH",,,https://jobs.smartrecruiters.com/Swissquote/744000164037481,smartrecruiters
+0,3,switchboard,Structural Engineer,Denver,$70K – $80K • Offers Bonus,,https://jobs.ashbyhq.com/switchboard/9073d196-8c79-4adc-bd48-65ce49bb4263,ashby
+0,3,SYNTEGON,Junior R&D Engineer,"Weert, LI, NL",,,https://jobs.smartrecruiters.com/SYNTEGON/744000165044990,smartrecruiters
+0,3,SYNTEGON,Junior R&D Engineer,"Weert, LI, NL",,,https://jobs.smartrecruiters.com/SYNTEGON/744000165041782,smartrecruiters
+0,3,Sysco GB,Services Engineer,"Newcastle West, IE",,,https://jobs.smartrecruiters.com/SyscoGB/744000164283419,smartrecruiters
+0,3,T-Systems Iberia,DevOps Engineer (m/f/d),"Granada, AN, ES",,,https://jobs.smartrecruiters.com/T-SystemsIberia/744000164597804,smartrecruiters
+0,3,T-Systems Iberia,System Engineer (m/f/d),"Granada, AN, ES; Madrid, MD, ES",,,https://jobs.smartrecruiters.com/T-SystemsIberia/744000164590656,smartrecruiters
+0,3,Takealot Group,Analytics Engineer,Cape Town,,,https://job-boards.greenhouse.io/takealotgroup/jobs/8416521,greenhouse
+0,3,takealot.com,Analytics Engineer,Cape Town,,,https://job-boards.greenhouse.io/takealotcom/jobs/8416519,greenhouse
+0,3,Talan,Data Engineer Microsoft Fabric et Power BI (Toulouse - CDI),"Toulouse, Occitanie, FR",,,https://jobs.smartrecruiters.com/Talan/744000164997372,smartrecruiters
+0,3,Talan,Nantes / Stage de fin d'études - Consultant Data Engineer - H/F,"Nantes, Pays de la Loire, FR",,,https://jobs.smartrecruiters.com/Talan/744000164839900,smartrecruiters
+0,3,Talan,Analytics Engineer Confirmé / Sénior (H/F) ,"Nantes, Pays de la Loire, FR",,,https://jobs.smartrecruiters.com/Talan/744000164513889,smartrecruiters
+0,3,Teamwork Corporate,Data Engineer Databricks Confirmé (H/F),"Saint-Priest, Auvergne-Rhône-Alpes, FR",,,https://jobs.smartrecruiters.com/TeamworkCorporate/744000163990469,smartrecruiters
+0,3,Teamwork Corporate,Data Engineer Snowflake Confirmé (H/F) ,"Saint-Priest, FR",,,https://jobs.smartrecruiters.com/TeamworkCorporate/744000163990209,smartrecruiters
+0,3,TerraFirma-Inc,Field Engineer - Heavy Civil & Excavation,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/77dfa7f9-efda-4648-9987-ff616de8f00a,ashby
+0,3,TerraFirma-Inc,Civil Engineer,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/d54a0f4f-fc20-4eea-b811-07bc4d15dcab,ashby
+0,3,TerraFirma-Inc,Radar Systems Engineer - Signal Processing,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/02067f37-7d44-40af-8bc9-0ed2e5456510,ashby
+0,3,TerraFirma-Inc,"Robotics Software Engineer - Motion Planning, State Estimation, & Control","Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/6e59c41d-a9f5-4b47-97da-221674dd2e56,ashby
+0,3,TerraFirma-Inc,Robotics Engineer - Perception,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/fcce3880-0b51-43d9-814b-1076f23908ac,ashby
+0,3,TerraFirma-Inc,Robotics Engineer - Embedded Software,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/fab92185-55d7-44dc-9da9-ac126a42c153,ashby
+0,3,TerraFirma-Inc,Full-Stack Software Engineer,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/be226bb6-662e-4385-a210-4ee60f5c73d9,ashby
+0,3,TerraFirma-Inc,Mission Control Software Engineer,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/66372e1b-b8b4-433b-98ce-44bfb30e7c9a,ashby
+0,3,TerraFirma-Inc,Electromechanical Engineer,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/fb8095f1-4a3d-4801-9739-5dda4a85c1db,ashby
+0,3,TerraFirma-Inc,Electrical Engineer,"Robot Ranch (Austin, TX)",,,https://jobs.ashbyhq.com/TerraFirma-Inc/016b70be-b5fa-42df-a17c-00da6665c6c4,ashby
+0,3,teton,Software Engineer (Product) - Copenhagen,Copenhagen,,,https://jobs.ashbyhq.com/teton/f1570952-a236-4e15-9bf3-8145d3eba805,ashby
+0,3,The City of Fort Worth,Professional Engineer,Transportation Public Works,,,https://boards.greenhouse.io/cityoffortworth/jobs/8223350003?gh_jid=8223350003,greenhouse
+0,3,The PAC Group,Supplier Quality Engineer – Exterior and Closures,"Troy, MI",,,https://job-boards.greenhouse.io/thepacgroup/jobs/4526042009,greenhouse
+0,3,The PAC Group,Materials Engineer – Interiors,"Troy, MI",,,https://job-boards.greenhouse.io/thepacgroup/jobs/4525980009,greenhouse
+0,3,The Wonderful Company,Maintenance Engineer,"Shafter, CA, US; Los Angeles, CA, US",,,https://jobs.smartrecruiters.com/TheWonderfulCompany/744000164666399,smartrecruiters
+0,3,thea.energy,Quality Engineer,"Kearny, NJ",,,https://jobs.lever.co/thea.energy/1cdfbda3-630a-4375-b9c7-b2873960941b,lever
+0,3,thebotcompany,"Manufacturing Engineer, NPI",San Francisco,$200K – $350K,,https://jobs.ashbyhq.com/thebotcompany/0d77886e-8801-4b4d-a7d4-467f15208e65,ashby
+0,3,Tieto,Junior Telco Engineer – Tieto Tech Consulting (m/f/d),"Kyiv, Kyiv city, UA; Rio de Janeiro, RJ, BR; Vinnytsia, Vinnytsia Oblast, UA; Lviv, Lviv Oblast, UA; Plovdiv, Plovdiv Province, BG",,,https://jobs.smartrecruiters.com/Tieto2/744000165023886,smartrecruiters
+0,3,Tieto,DevOps Engineer (OpenShift) – Tieto Tech Consulting (m/f/d),"Espoo, Uusimaa, FI",,,https://jobs.smartrecruiters.com/Tieto2/744000164266736,smartrecruiters
+0,3,Timmons Group,Outside Plant Engineer,"Richmond, VA, US",,,https://jobs.smartrecruiters.com/TimmonsGroup1/744000164600097,smartrecruiters
+0,3,Tomra,DevOps Engineer*,"Wedel, SH, DE",,,https://jobs.smartrecruiters.com/Tomra/744000165001494,smartrecruiters
+0,3,Topsort,Software Engineer - Integrations,"San Francisco, California, United States; Somerville, Massachusetts, United States; Somerville, Massachusetts, United States",,,https://job-boards.greenhouse.io/topsort/jobs/5497946008,greenhouse
+0,3,town,"Security Engineer, Detection and Response",San Francisco,$250K – $300K,,https://jobs.ashbyhq.com/town/b93d4d6d-3d14-4793-aba6-3edda16151b1,ashby
+0,3,town,"Software Engineer, Payments",San Francisco,,,https://jobs.ashbyhq.com/town/cc6824f3-a8be-443e-9d78-15acb00e57f0,ashby
 0,3,trading212,Application Security Engineer,Sofia,,,https://jobs.ashbyhq.com/trading212/1dd00e5d-e9a3-41d8-a07d-f1b3ef1d49a6,ashby
 0,3,trajectory,Growth Engineer,San Francisco,,,https://jobs.ashbyhq.com/trajectory/d9577512-d066-48b7-9754-ff18f31b9842,ashby
+0,3,triumph-arcade,Founding Product Security Engineer,San Francisco HQ,$200K – $400K • Offers Equity,,https://jobs.ashbyhq.com/triumph-arcade/466c1956-8ff0-4637-bf38-8a3910bf3b0f,ashby
 0,3,trm-labs,Compliance Engineer,United States,,,https://jobs.ashbyhq.com/trm-labs/16fba123-ff74-4fd0-b01d-2db1aa451fb7,ashby
+0,3,Trustpilot ,Trust Tech - Software Engineer II,Copenhagen; Edinburgh,,,https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965,greenhouse
+0,3,TTP,Mechanical Engineer - Consultant ,"Cambridge, England, GB",,,https://jobs.smartrecruiters.com/TTP1/744000164578769,smartrecruiters
+0,3,TTP,Digital Signal Processing Engineer - Satellite & Space,"Melbourn, England, GB",,,https://jobs.smartrecruiters.com/TTP1/744000164391210,smartrecruiters
+0,3,Turner & Townsend,Validation Engineer (On-site in Indianapolis),"Indianapolis, Indiana, US",,,https://jobs.smartrecruiters.com/TurnerTownsend/744000164634209,smartrecruiters
+0,3,Turner & Townsend,Cost Engineer - Energy Infrastructure,"Thurso, Scotland, GB; Inverness, Scotland, GB",,,https://jobs.smartrecruiters.com/TurnerTownsend/744000164348779,smartrecruiters
+0,3,Turner & Townsend,CSA Engineer - Data Centre (Batam),"Batam, Asia, ID",,,https://jobs.smartrecruiters.com/TurnerTownsend/744000164120429,smartrecruiters
+0,3,tusker,Digital Forensics & Threat Intelligence Engineer,"Cleveland, OH",,,https://jobs.lever.co/tusker/8fe5f248-5927-4bda-9fd1-f5028280c670,lever
+0,3,Twilio,Software Development Engineer 3,Remote - US,,,https://job-boards.greenhouse.io/twilio/jobs/8405803,greenhouse
+0,3,Ubisoft,R&D Developer (Simulation) - La Forge,"Montreal, QC, CA",,,https://jobs.smartrecruiters.com/Ubisoft2/744000165130084,smartrecruiters
+0,3,Ubisoft,R&D Developer (Rendering) - La Forge,"Montreal, QC, CA",,,https://jobs.smartrecruiters.com/Ubisoft2/744000165130077,smartrecruiters
+0,3,UMB AG,Linux / Power System Engineer 70 – 100%,"Volketswil, Kanton Zürich, CH",,,https://jobs.smartrecruiters.com/UMBAG1/744000165072349,smartrecruiters
+0,3,UMB AG,Database Engineer 100%,"Volketswil, Kanton Zürich, CH",,,https://jobs.smartrecruiters.com/UMBAG1/744000164033450,smartrecruiters
+0,3,UMB AG,Linux System Engineer 70 – 100%,"Volketswil, Kanton Zürich, CH",,,https://jobs.smartrecruiters.com/UMBAG1/744000164035294,smartrecruiters
+0,3,Umdasch Group,Junior Project Engineer | Service Centre India,"Malappuram, Kerala, IN",,,https://jobs.smartrecruiters.com/UmdaschGroup/744000164825721,smartrecruiters
+0,3,Umdasch Group,Junior Project Engineer ECA,"Tlalnepantla, Méx., MX",,,https://jobs.smartrecruiters.com/UmdaschGroup/744000164316349,smartrecruiters
 0,3,uniswap,Application Security Engineer,New York,$138.4K – $198K • Addiontal,,https://jobs.ashbyhq.com/uniswap/1862042f-2773-4b07-a38a-5228e942ace8,ashby
+0,3,uvcyber,IAM Security Engineer,"Los Angeles, CA",,,https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa,lever
+0,3,Vailexa , DevOps Engineer,Remote,,,https://job-boards.greenhouse.io/vailexa/jobs/4531351009,greenhouse
+0,3,vailsys,Platform DevOps Engineer II,Greater Chicago Area,,,https://jobs.lever.co/vailsys/460773b4-37d4-45cd-98e5-8706c5fb9216,lever
+0,3,Valeo Foods,Site Services Engineer ,"York, England, GB",,,https://jobs.smartrecruiters.com/ValeoFoods/744000164007549,smartrecruiters
+0,3,Vannevar,Security Engineer,"Remote; Washington, District of Columbia, United States",,,https://job-boards.greenhouse.io/vannevarlabs/jobs/5316229007,greenhouse
+0,3,Vast,"Propulsion Engineer, GSE","Mojave, California, United States",,,https://boards.greenhouse.io/vast/jobs/4732943006?gh_jid=4732943006,greenhouse
+0,3,Vattenfall,Construction Engineer ,"Amsterdam, NH, NL; Hamburg, HH, DE; Kolding, DK",,,https://jobs.smartrecruiters.com/Vattenfall/744000164545599,smartrecruiters
+0,3,venusaero,Cybersecurity Engineer (Blue Team),"Houston, TX",,,https://jobs.lever.co/venusaero/36be0d88-1273-48dd-a941-db2fbe4673ea,lever
+0,3,Veolia Environnement SA,Aplication Engineer,"Capital, Neuquen, AR",,,https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164863798,smartrecruiters
+0,3,vertice,Information Security Engineer,Brno,,,https://jobs.ashbyhq.com/vertice/eca7b326-f414-48af-8eb6-419e41b1df96,ashby
+0,3,"Voyager Technologies, Inc.",Mechatronics Engineer,"Pueblo, CO",,,https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4512760009,greenhouse
+0,3,Vulcan Elements,Process Engineer,"Benson, NC",,,https://job-boards.greenhouse.io/vulcanelements/jobs/5498884008,greenhouse
+0,3,VusionGroup SA,System Verification Testing Engineer (m/w/d),"Fernitz bei Graz, Steiermark, AT",,,https://jobs.smartrecruiters.com/VusionGroupSA/744000164249394,smartrecruiters
+0,3,Wabtec,Rad Cab/Blower Cab/Controls Manufacturing Engineer,"Fort Worth, TX, US",,,https://jobs.smartrecruiters.com/Wabtec/3743990017214986,smartrecruiters
+0,3,Wabtec,Manufacturing Engineer,"Kansas City, MO, US",,,https://jobs.smartrecruiters.com/Wabtec/3743990017187096,smartrecruiters
+0,3,Wabtec,Mechanical Engineer,"West Melbourne, FL, US",,,https://jobs.smartrecruiters.com/Wabtec/3743990017127096,smartrecruiters
+0,3,Wavestone,Stage de fin d'études - Consultant·e Agentic & GenAI Engineer (H/F),"Puteaux, IDF, FR",,,https://jobs.smartrecruiters.com/Wavestone1/744000164354192,smartrecruiters
+0,3,Wavestone,Consultant.e Confirmé.e - Data Platform Engineer (H/F),"Puteaux, IDF, FR",,,https://jobs.smartrecruiters.com/Wavestone1/744000164041560,smartrecruiters
 0,3,wayve,"Software Engineer, Simulation","Sunnyvale, California USA",$209K – $310K • Offers Equity,,https://jobs.ashbyhq.com/wayve/f2877f86-31bd-49a7-bf36-52d6e1ff92f2,ashby
+0,3,weave-os,Software Factory Engineer,Weave HQ,,,https://jobs.ashbyhq.com/weave-os/4d841613-8571-4e4b-afd4-e3615b7dab83,ashby
+0,3,weekdayworks,Full-Stack Engineer & Qlik Sense Developer,Chennai,,Couldn't read the JD automatically. Check it yourself.,https://jobs.lever.co/weekdayworks/b3e08e78-148a-4606-bffa-7ccdc8f03edd,lever
+0,3,Western Digital,"Electrical Engineer 3, Facilities ","Pasir Gudang, Johor, MY",,,https://jobs.smartrecruiters.com/WesternDigital/744000164512784,smartrecruiters
+0,3,Western Digital, Customer Quality Engineer - HDD,"Shanghai, Shanghai, CN",,,https://jobs.smartrecruiters.com/WesternDigital/744000164485082,smartrecruiters
+0,3,Western Digital,Magnetic Recording Algorithm Engineer (RWI),"Shenzhen, Guangdong Province, CN",,,https://jobs.smartrecruiters.com/WesternDigital/744000164441679,smartrecruiters
+0,3,Western Digital,MRAM Materials Research Engineer,"San Jose, CA, US",,,https://jobs.smartrecruiters.com/WesternDigital/744000164396419,smartrecruiters
 0,3,worldengine,Cloud Infrastructure & Security Engineer,SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c,ashby
-0,3,worldengine,"Software Engineer, Robotics Data Platform",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066,ashby
-0,3,worldengine,"Research Engineer, Auto-Labeling & Annotation",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/36a46d2b-0329-4917-af3c-dd36dea8caaf,ashby
-0,3,worldengine,"Software Engineer, Robotics System and Fleet Reliability",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/e21a9397-606d-4800-94f9-56b983820a21,ashby
 0,3,worldengine,"Software Engineer, GPU Compute Platform",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089,ashby
+0,3,worldengine,"Software Engineer, Robotics System and Fleet Reliability",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/e21a9397-606d-4800-94f9-56b983820a21,ashby
+0,3,worldengine,"Research Engineer, Auto-Labeling & Annotation",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/36a46d2b-0329-4917-af3c-dd36dea8caaf,ashby
+0,3,worldengine,"Software Engineer, Robotics Data Platform",SF Bay Area,,,https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066,ashby
+0,3,WorldQuant,Software Engineer (Java/Python),Hanoi OR Ho Chi Minh City; Budapest,,,https://job-boards.greenhouse.io/worldquant/jobs/4732667006,greenhouse
+0,3,Worldwide TechServices,Customer Service Engineer,"Farmington, CT, US; Triangle Research Park, North Carolina, US; San Antonio, TX, US",,,https://jobs.smartrecruiters.com/WorldwideTechServices/744000165081309,smartrecruiters
+0,3,WPP,Front End Engineer,Gurgaon,,,https://job-boards.greenhouse.io/wpp/jobs/8890916002,greenhouse
 0,3,xero,Engineer - SRE,AU: Sydney (45 Clarence St),,,https://jobs.ashbyhq.com/xero/09fa178b-b997-4f48-ae19-b8a61919cef0,ashby
+0,3,XP Power,MRO Sourcing Engineer (Temp 1 year),"Ho Chi Minh, VN",,,https://jobs.smartrecruiters.com/XPPower2/744000164229849,smartrecruiters
 0,3,xyz-reality,"Site Engineer - Carterville, Georgia","Atlanta, Georgia",,,https://jobs.ashbyhq.com/xyz-reality/e337a907-dd0d-452e-a689-e89006dd9efe,ashby
+0,3,zeeco,Production Engineer,"Broken Arrow, Oklahoma",,,https://jobs.lever.co/zeeco/a667fbff-ab5f-462a-95b3-dcee8fe4f107,lever
+0,3,Zipline ,Electrical Engineer - New Products Team,"South San Francisco, California, USA",,,https://www.zipline.com/open-roles/8109964003?gh_jid=8109964003,greenhouse
+0,3,Zoo,"Software Engineer, Design for Manufacturing ","Los Angeles, California, United States; Remote- US",,,https://zoo.dev/jobs/4759555005?gh_jid=4759555005,greenhouse
+0,3,Zoro,Analytics Engineer I,"Chicago, Illinois, United States",,,https://www.zoro.com/careers/jobs?gh_jid=4733652006,greenhouse

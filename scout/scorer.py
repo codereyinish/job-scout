@@ -15,10 +15,11 @@ from pathlib import Path
 
 import anthropic
 
+from .jd_checks import requirements_section
 from .models import Job
 
 MODEL = "claude-haiku-5-5"
-MAX_JD_CHARS = 12000  # long JDs get cut; the important parts are near the top
+MAX_JD_CHARS = 4000  # requirements section only
 
 SCHEMA = {
     "type": "object",
@@ -48,7 +49,7 @@ INSTRUCTIONS = """You screen job postings for one candidate. Read the posting an
 
 Be literal about the hard facts:
 - min_years_required: the smallest number of years the posting asks for. "3+ years" is 3. "1-3 years" is 1. If it says new grads are welcome, use 0.
-- citizenship_or_clearance_required: true only if the posting requires US citizenship, a security clearance, or ITAR/export-control status. Sponsorship questions do not count; the candidate does not need sponsorship.
+- citizenship_or_clearance_required: true only if the posting requires US citizenship (citizens only) or an active security clearance. ITAR roles open to "citizens or permanent residents" are false. Sponsorship questions do not count; the candidate does not need sponsorship.
 - role_type: "engineering" if the main job is building software. Forward deployed, solutions and applied AI engineers count as engineering when they write code. "sales_or_presales" if the job is mainly demos, quotas or closing deals.
 - class_of_2027_only: true if the role is only for students graduating in 2027 or later. The candidate graduated May 2026.
 - jd_was_readable: false if the text is missing, a login page, or mostly page chrome.
@@ -69,7 +70,9 @@ class Scorer:
     def score(self, job: Job) -> dict:
         posting = (
             f"Company: {job.company}\nTitle: {job.title}\nLocation: {job.location}\n"
-            f"Pay: {job.pay or 'not listed'}\n\n{job.description[:MAX_JD_CHARS] or '(no description)'}"
+            f"Pay: {job.pay or 'not listed'}\n\n"
+            # Only the requirements part: less to read, and it's what decides fit.
+            f"{requirements_section(job.description, MAX_JD_CHARS) or '(no description)'}"
         )
         response = self.client.messages.create(
             model=MODEL,

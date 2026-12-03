@@ -1,9 +1,11 @@
-name: Daily job search
+name: Daily job search (part B)
 
+# Runs in your fork: downloads the shared feed, applies YOUR config.yaml,
+# scores the survivors with YOUR Anthropic key, and saves the sheet.
 on:
   schedule:
     - cron: "0 12 * * *"   # 12:00 UTC = 7 AM New York (8 AM in summer)
-  workflow_dispatch:        # lets you press "Run workflow" by hand
+  workflow_dispatch:
 
 permissions:
   contents: write           # so the run can commit the new sheet and seen.csv
@@ -11,7 +13,7 @@ permissions:
 jobs:
   search:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 

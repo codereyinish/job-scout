@@ -48,8 +48,8 @@ def test_prefilter():
     ai_round = {"title_include": ["ai", "forward deployed"]}
     assert prefilter(job(title="Forward Deployed Engineer"), ai_round, CFG) is None
     # AI word but not an engineering job: dropped for free
-    assert prefilter(job(title="Learning Specialist, Forward-Deployed Engineering"), ai_round, CFG) == "title"
-    assert prefilter(job(title="AI Product Manager"), ai_round, CFG) == "title"
+    assert prefilter(job(title="Learning Specialist, Forward-Deployed Engineering"), ai_round, CFG).startswith("title")
+    assert prefilter(job(title="AI Product Manager"), ai_round, CFG).startswith("title")
 
 
 VERDICT = dict(role_type="engineering", min_years_required=1, citizenship_or_clearance_required=False,
@@ -103,3 +103,22 @@ def test_lever_parsing(monkeypatch):
     monkeypatch.setattr(sources, "_get_json", lambda url: fake)
     (j,) = sources.fetch_lever("acme")
     assert "0-2 years" in j.description and j.posted_at.year == 2026
+
+
+def test_urls_with_job_id_in_query_stay_different():
+    from scout.store import normalize_url
+    assert normalize_url("https://x.com/careers?gh_jid=1") != normalize_url("https://x.com/careers?gh_jid=2")
+
+
+def test_jd_keyword_checks():
+    from scout.jd_checks import hard_rule_problem
+    eeo = "We are an equal opportunity employer and consider applicants without regard to citizenship status."
+    assert hard_rule_problem("Requirements\nPython.\n" + eeo, 2) is None  # EEO text is ignored
+    assert "citizenship" in hard_rule_problem("You must be a U.S. citizen.", 2)
+    assert "clearance" in hard_rule_problem("Must hold an active Top Secret clearance.", 2)
+    assert "30% travel" in hard_rule_problem("This role requires up to 30% travel.", 2)
+    assert "5+ years" in hard_rule_problem("5+ years of experience building backends.", 2)
+    assert hard_rule_problem("1-3 years of experience. 5+ years experience preferred.", 2) is None
+    assert hard_rule_problem("Ability to obtain a clearance is a plus.", 2) is None  # unsure: keep
+    assert hard_rule_problem("Applicants must be U.S. citizens or lawful permanent residents (ITAR).", 2) is None
+    assert hard_rule_problem("Active U.S. security clearance, or eligibility to obtain one.", 2) is None
