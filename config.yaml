@@ -161,5 +161,5 @@ rounds:
 
   - name: General new grad SWE
     all_boards: true
-    include_simplify: true
+    include_simplify: false   # off for now: company boards only
     title_include: *eng_titles
