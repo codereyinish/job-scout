@@ -124,3 +124,14 @@ def test_jd_keyword_checks():
     assert "defense" in hard_rule_problem("Must be a U.S. person as defined by export control rules.", 2)
     assert hard_rule_problem("We build tools for the hospital and dodgeball industries.", 2) is None
     assert hard_rule_problem("This role does not require a security clearance.", 2) is None
+
+
+def test_is_us_country_codes():
+    from scout.filters import is_us
+    us = ["Austin, TX", "Remote, New York, NY", "Indianapolis, IN, US", "Remote - US",
+          "United States or Ontario, Canada", "Golden, CO, Houston, TX, Oakland, CA", "Remote"]
+    not_us = ["Saskatoon, Saskatchewan, CA", "Aachen, NRW, DE", "Bengaluru, KA, IN",
+              "Montreal, QC, CA", "AU - Melbourne", "München, BY, DE", "London", "Rotterdam, NL",
+              "Hanoi, VN; Thành phố Hồ Chí Minh, Hồ Chí Minh, VN"]
+    assert all(is_us(x) for x in us)
+    assert not any(is_us(x) for x in not_us)

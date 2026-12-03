@@ -48,18 +48,73 @@ NON_US_WORDS += (
 ).split(", ")
 
 
+US_STATE_NAMES = (
+    "alabama alaska arizona arkansas california colorado connecticut delaware florida georgia "
+    "hawaii idaho illinois indiana iowa kansas kentucky louisiana maine maryland massachusetts "
+    "michigan minnesota mississippi missouri montana nebraska nevada ohio oklahoma oregon "
+    "pennsylvania tennessee texas utah vermont virginia wisconsin wyoming"
+).split() + ["new hampshire", "new jersey", "new mexico", "new york", "north carolina",
+             "north dakota", "rhode island", "south carolina", "south dakota", "west virginia"]
+
+# Big non-US cities and regions that show up without a country name.
+NON_US_WORDS += (
+    "england, scotland, wales, munich, münchen, munchen, zürich, hamburg, frankfurt, cologne, "
+    "köln, koln, geneva, lausanne, espoo, helsinki, copenhagen, prague, sofia, malmö, malmo, "
+    "göteborg, gothenburg, oslo, vienna, wien, budapest, bucharest, athens, milan, rome, "
+    "brussels, antwerp, rotterdam, eindhoven, utrecht, aarhus, belgrade, kraków, krakow, "
+    "wrocław, wroclaw, shanghai, beijing, shenzhen, dongguan, hanoi, ho chi minh, jakarta, "
+    "kuala lumpur, bangkok, mumbai, pune, gurugram, gurgaon, noida, chennai, delhi, new delhi, "
+    "kolkata, colombo, karachi, lahore, dhaka, cairo, lagos, nairobi, cape town, johannesburg, "
+    "buenos aires, bogota, bogotá, montevideo, ontario, quebec, british columbia, alberta, "
+    "ottawa, calgary, yokohama, osaka, nagoya, busan, taipei, istanbul, dubai, abu dhabi, "
+    "riyadh, doha, amman, auckland, wellington, brisbane, perth, adelaide, edinburgh, glasgow, "
+    "cardiff, belfast, leeds, bristol, cambridge uk, oxford uk, são paulo, brasil, porto, rabat, "
+    "casablanca, kaunas, vilnius, riga, tallinn, delft, the hague, makati, johor, a coruña, "
+    "ahmedabad, kerala, duisburg, düsseldorf, dusseldorf, stuttgart, aachen, eching"
+).split(", ")
+
+
+def _codes(part: str) -> list[str]:
+    """Two-letter codes that stand alone: 'Munich, BY, DE' -> ['BY', 'DE'], 'AU - Melbourne' -> ['AU']."""
+    pieces = [x.strip(" ()") for x in re.split(r"[,/>]", part)]
+    m = re.match(r"\s*([A-Z]{2})\s+-\s", part)
+    return [x for x in pieces if re.fullmatch(r"[A-Z]{2}", x)] + ([m.group(1)] if m else [])
+
+
+def _part_is_us(part: str) -> bool | None:
+    """True = US, False = clearly not US, None = can't tell."""
+    loc = f" {norm(part)} "
+    codes = _codes(part)
+    if "US" in codes or re.search(r"\bUSA?\b", part) or any(
+            f" {w} " in loc for w in ("united states", "usa", "u s")):
+        return True
+    if any(f" {norm(w)} " in loc for w in NON_US_WORDS):
+        return False
+    # "City, Region, CC" (SmartRecruiters, Workday): if the region isn't a US
+    # state, the last code is a country, e.g. "Bengaluru, KA, IN" or "Calgary, Alberta, CA".
+    pieces = [x.strip() for x in part.split(",")]
+    if len(pieces) == 3 and re.fullmatch(r"[A-Z]{2}", pieces[2]):
+        region = pieces[1]
+        if region not in US_STATES and norm(region) not in US_STATE_NAMES:
+            return False
+    if any(c not in US_STATES for c in codes):  # a country code like DE, IN, GB, NL
+        if not (len(codes) == 1 and codes[0] in ("AI", "ML", "HQ")):
+            return False
+    if (any(f" {w} " in loc for w in US_WORDS) or any(f" {w} " in loc for w in US_STATE_NAMES)
+            or any(c in US_STATES for c in codes) or re.search(r"\b(%s)\b" % "|".join(US_STATES), part)):
+        return True
+    return None
+
+
 def is_us(location: str) -> bool:
-    """True if the location is in the US, US-remote, or unclear (let the scorer decide)."""
-    loc = norm(location)
-    if not loc or loc in ("remote", "hybrid", "anywhere", "multiple locations"):
+    """True if the location is in the US, US-remote, or unclear (let the scorer decide).
+    A job listed in several places counts if any of them is in the US."""
+    if not norm(location):
         return True
-    words = set(loc.split())
-    if any(w in loc for w in US_WORDS) or any(s.lower() in words for s in US_STATES):
+    answers = [_part_is_us(p) for p in re.split(r";|\bor\b|\|", location) if norm(p)]
+    if any(a is True for a in answers):
         return True
-    raw_states = re.findall(r"\b([A-Z]{2})\b", location)
-    if any(s in US_STATES for s in raw_states):
-        return True
-    return not any(re.search(rf"\b{w}\b", loc) for w in NON_US_WORDS)
+    return not any(a is False for a in answers)
 
 
 def is_fresh(job: Job, hours: int) -> bool:
