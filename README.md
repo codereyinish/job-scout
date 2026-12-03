@@ -6,19 +6,39 @@ I built it for my own search as a new grad, and because I wanted to learn how to
 
 ## How it works
 
+```mermaid
+flowchart TD
+    S0["0. Find companies<br/>open-source board lists + Common Crawl + Simplify links + links we learn<br/>~14,000 boards. Workday and Workable blocked for now"]
+
+    subgraph A["Part A: shared daily feed (this repo, free)"]
+        A1["1. Fetch every board<br/>Greenhouse, Ashby, Lever, SmartRecruiters"]
+        A2["2. Remove repeats by job ID"]
+        A3["3. Keep the last 7 days"]
+        A4[("jobs.csv.gz<br/>published as a GitHub Release")]
+        A1 --> A2 --> A3 --> A4
+    end
+
+    subgraph B["Part B: your search (your fork)"]
+        B4["4. Free filters<br/>title, US only, blocked companies, already seen"]
+        B5["5. Read the JD, free keyword checks<br/>years, travel, citizens only, defense/ITAR/clearance<br/>EEO text ignored"]
+        B5b["Same role in many cities: one row, all cities listed"]
+        B6["6. Claude Haiku reads the requirements section<br/>fit score 1-10 + facts. The only paid step"]
+        B7["7. Ranked sheet + seen list + audit file<br/>every job and why it was kept or dropped"]
+        B4 --> B5 --> B5b --> B6 --> B7
+    end
+
+    S0 --> A1
+    A4 --> B4
+    B7 --> YOU["8. You read the sheet and apply"]
+```
+
 It has two parts.
 
-**Part A, the shared feed (this repo runs it, you don't have to).** Once a day it asks every company board on Greenhouse, Ashby, Lever and SmartRecruiters for its open jobs, removes duplicates, keeps the last 7 days, and publishes one small file: [`jobs.csv.gz`](https://github.com/codereyinish/job-scout/releases/tag/daily). It holds the company, title, location, date and link for each job. It includes every kind of job, with no filtering.
+**Part A, the shared feed (this repo runs it, you don't have to).** Once a day it asks every company board on Greenhouse, Ashby, Lever and SmartRecruiters for its open jobs, removes repeats by job ID, keeps the last 7 days, and publishes one small file: [`jobs.csv.gz`](https://github.com/codereyinish/job-scout/releases/tag/daily). It holds the company, title, location, date and link for each job. It includes every kind of job, with no filtering.
 
-**Part B, your search (runs in your fork).** It downloads that file and then:
+**Part B, your search (runs in your fork).** It downloads that file, applies your rules from `config.yaml` for free, reads the full job description only for the jobs that pass, and runs free keyword checks on it. Then Claude Haiku reads just the requirements section of what's left. On a typical day about 36,000 jobs go in and around 800 reach Claude, so scoring costs a few cents.
 
-```
-shared feed ──► your free filters ──► skip jobs you've seen ──► full JD for survivors ──► Claude Haiku scores ──► your hard rules ──► daily sheet
-(~20k jobs)     (title, location,     (data/seen.csv)           (only a few hundred)      (fit 1-10 + facts)     (plain code)       (output/latest.md)
-                 company, date)
-```
-
-Most jobs are dropped by the free filters, so Claude only reads the few hundred that could fit. A day of scoring costs a few cents.
+Nothing is hidden: `output/audit/` lists every job in the feed and what happened to it.
 
 ## Make your own in 5 minutes
 
