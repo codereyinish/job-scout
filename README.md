@@ -1,6 +1,6 @@
 # job-scout
 
-A free daily job search you can copy and make your own. Every morning it collects every job posted in the last week on about 13,000 company career boards, keeps the ones that fit you, has Claude read those job descriptions, and gives you a ranked list.
+A free daily job search for **international students looking for engineering jobs**. Every morning it collects every engineering job posted in the last week on about 14,000 company career boards, removes the ones you can't get without citizenship (citizens only, defense, export control, clearance), and publishes the rest as one shared file. Copy the repo and it also filters that file for you and has Claude rank the best matches.
 
 I built it for my own search as a new grad, and because I wanted to learn how to build real things with LLMs.
 
@@ -12,10 +12,11 @@ flowchart TD
 
     subgraph A["Part A: shared daily feed (this repo, free)"]
         A1["1. Fetch every board<br/>Greenhouse, Ashby, Lever, SmartRecruiters"]
-        A2["2. Remove repeats by job ID"]
-        A3["3. Keep the last 7 days"]
+        A2["2. Remove repeats by job ID, keep the last 7 days"]
+        A3["3. Engineering titles only, no leadership roles"]
+        A3b["Read each JD: drop citizens-only, defense,<br/>export control (ITAR), clearance"]
         A4[("jobs.csv.gz<br/>published as a GitHub Release")]
-        A1 --> A2 --> A3 --> A4
+        A1 --> A2 --> A3 --> A3b --> A4
     end
 
     subgraph B["Part B: your search (your copy)"]
@@ -34,7 +35,11 @@ flowchart TD
 
 It has two parts.
 
-**Part A, the shared feed (this repo runs it, you don't have to).** Once a day it asks every company board on Greenhouse, Ashby, Lever and SmartRecruiters for its open jobs, removes repeats by job ID, keeps the last 7 days, and publishes one small file: [`jobs.csv.gz`](https://github.com/codereyinish/job-scout/releases/tag/daily). It holds the company, title, location, date and link for each job. It includes every kind of job, with no filtering.
+**Part A, the shared feed (this repo runs it, you don't have to).** Once a day it asks every company board on Greenhouse, Ashby, Lever and SmartRecruiters for its open jobs, removes repeats by job ID, and keeps the last 7 days. Then, still for free:
+- keeps engineering titles only, and drops leadership roles (lead, principal, manager, director, architect) and non-engineering ones (sales, recruiting, marketing)
+- reads each remaining job description and drops jobs that need US citizenship or a green card, defense work, export control (ITAR, "U.S. person") or a security clearance
+
+Every level stays in, from new grad to staff, because that's personal: you pick yours in part B. The result is one small file, [`jobs.csv.gz`](https://github.com/codereyinish/job-scout/releases/tag/daily), with the company, title, location, date and link of each job.
 
 **Part B, your search (runs in your copy).** It downloads that file, applies your rules from `config.yaml` for free, reads the full job description only for the jobs that pass, and runs free keyword checks on it. Then Claude Haiku reads just the requirements section of what's left. On a typical day about 36,000 jobs go in and around 800 reach Claude, so scoring costs a few cents.
 

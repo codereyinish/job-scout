@@ -71,22 +71,31 @@ def required_years(text: str) -> int | None:
     return min(found) if found else None
 
 
-def hard_rule_problem(text: str, max_years: int) -> str | None:
-    """Return why the JD clearly breaks a hard rule, or None."""
-    body = "\n".join(paragraphs(text))
+def work_authorization_problem(text: str) -> str | None:
+    """Jobs an international student can't get: US citizens (or green card
+    holders) only, defense, export control (ITAR, "U.S. person"), clearance."""
     for m in DEFENSE.finditer(text):  # whole JD: ITAR notices often sit next to the EEO text
         before = text[max(0, m.start() - 40): m.start()].lower()
         if re.search(r"\bno\b|\bnot\b|n't|without", before):
             continue  # "no security clearance required"
         return f"defense or export-control job ('{m.group(0)}')"
+    body = "\n".join(paragraphs(text))
     for m in CITIZEN.finditer(body):
-        # ITAR jobs often say "U.S. citizen or permanent resident": not a clear no.
-        if not OR_RESIDENT.search(body[m.end(): m.end() + 120]):
-            return "JD says US citizenship required"
+        if OR_RESIDENT.search(body[m.end(): m.end() + 120]):
+            return "JD says US citizens or green card holders only"
+        return "JD says US citizenship required"
     for m in CLEARANCE.finditer(body):
-        # "active clearance, or the ability to obtain one": not a clear no.
-        if not OR_OBTAIN.search(body[m.end(): m.end() + 80]):
-            return "JD says security clearance required"
+        # "active clearance, or the ability to obtain one" is caught by DEFENSE above.
+        return "JD says security clearance required"
+    return None
+
+
+def hard_rule_problem(text: str, max_years: int) -> str | None:
+    """Return why the JD clearly breaks a hard rule, or None."""
+    problem = work_authorization_problem(text)
+    if problem:
+        return problem
+    body = "\n".join(paragraphs(text))
     for m in TRAVEL.finditer(body):
         pct = int(m.group(1) or m.group(3))
         if 25 <= pct <= 100:

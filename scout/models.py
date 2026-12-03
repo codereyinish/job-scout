@@ -18,6 +18,8 @@ class Job:
     round: int = 0          # which search round found it (1, 2, 3)
     board: str = ""         # "greenhouse:acme", used to fetch the full JD later
     job_id: str = ""        # the board's own id for this job
+    employment: str = ""    # "FullTime", "Intern", "Contract"... when the board says
+    first_seen: str = ""    # date the feed first saw this job ID
 
     # filled in later by the scorer
     score: int = 0

@@ -1,10 +1,42 @@
 # Part A settings: the shared daily jobs feed. Only the main repo runs this.
+# Audience: international students looking for engineering jobs. Every
+# level stays in (new grad to staff); each person filters level in part B.
 
 boards_file: data/boards.txt   # every company board; rebuild with scripts/discover_boards.py
 output: feed/jobs.csv.gz
+previous_feed: https://github.com/codereyinish/job-scout/releases/download/daily/jobs.csv.gz  # for first_seen dates
 days: 7                        # keep jobs posted in the last 7 days
 
 # Job board systems to fetch. Workable and Workday are built but off for now:
 # both start refusing requests (429) partway through a run from cloud servers.
 systems: [greenhouse, ashby, lever, smartrecruiters]
-parallel: {greenhouse: 24, ashby: 16, lever: 8, smartrecruiters: 6, workable: 2, workday: 2}
+parallel: {greenhouse: 12, ashby: 16, lever: 8, smartrecruiters: 6, workable: 2, workday: 2}
+
+filters:
+  # a title must contain one of these to count as an engineering job
+  title_must_have: [engineer, engineering, developer, swe, programmer, scientist]
+  # leadership and non-engineering roles
+  title_exclude:
+    - principal
+    - lead
+    - manager
+    - director
+    - head
+    - vp
+    - vice president
+    - architect
+    - chief
+    - cto
+    - sales
+    - account
+    - recruiter
+    - recruiting
+    - marketing
+    - customer support
+    - support specialist
+    - intern
+    - internship
+    - part time
+    - contract
+    - contractor
+    - temporary

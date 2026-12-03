@@ -21,13 +21,14 @@ HEADERS = {"User-Agent": "job-scout/0.1 (personal job search script)", "Accept":
 
 
 def _get_json(url: str):
-    """GET a JSON feed. If the site says "slow down" (429) for a short
-    time, wait and try again once; otherwise give up on this board."""
-    for attempt in range(2):
+    """GET a JSON feed. If the site says "slow down" (429), wait and try
+    again, a little longer each time (up to 4 tries); then give up on this
+    board for now. The feed retries those boards slowly at the end."""
+    for attempt in range(4):
         resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
-        wait = resp.headers.get("Retry-After", "")
-        if resp.status_code == 429 and attempt == 0 and wait.isdigit() and int(wait) <= 30:
-            time.sleep(int(wait) + 1)
+        if resp.status_code == 429 and attempt < 3:
+            wait = resp.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 60) + 1 if wait.isdigit() else 3 * 3 ** attempt)
             continue
         resp.raise_for_status()
         return resp.json()
@@ -113,6 +114,7 @@ def fetch_ashby(slug: str) -> list[Job]:
             pay=comp.get("compensationTierSummary") or "",
             remote=bool(j.get("isRemote")),
             board=f"ashby:{slug}",
+            employment=j.get("employmentType") or "",
             job_id=str(j.get("id", "")),
         ))
     return jobs
@@ -159,6 +161,7 @@ def fetch_lever(slug: str) -> list[Job]:
             description="\n".join(p for p in parts if p),
             remote=j.get("workplaceType") == "remote",
             board=f"lever:{slug}",
+            employment=cats.get("commitment") or "",
             job_id=str(j.get("id", "")),
         ))
     return jobs
@@ -277,6 +280,7 @@ def fetch_smartrecruiters(slug: str) -> list[Job]:
                 posted_at=_parse_time(p.get("releasedDate")),
                 remote=bool(loc.get("remote")),
                 board=f"smartrecruiters:{slug}",
+                employment=(p.get("typeOfEmployment") or {}).get("label", ""),
                 job_id=str(p.get("id", "")),
             ))
         if data.get("offset", 0) + data.get("limit", 100) >= data.get("totalFound", 0):

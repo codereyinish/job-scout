@@ -1,9 +1,11 @@
-"""Part A: the shared daily jobs feed.
+"""Part A: the shared daily jobs feed, for international students.
 
     python -m scout.feed
 
 Fetches every company board in data/boards.txt, removes duplicates,
-keeps the last 7 days, and writes feed/jobs.csv.gz: one row per job with
+keeps the last 7 days and engineering roles only (no leadership titles),
+reads each of those JDs and drops what an international student can't
+get (US citizens only, defense, export control, clearance). Writes feed/jobs.csv.gz: one row per job with
 company, title, location, date and link. No job descriptions, so the
 file stays small. Every job ID is kept, even when one role is posted in
 five cities; part B groups those. No personal filters either: data engineers, designers
@@ -16,6 +18,7 @@ Copies of the repo don't need to run this part; they download the file (see main
 import argparse
 import csv
 import gzip
+import time
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -24,14 +27,21 @@ from pathlib import Path
 import yaml
 
 from . import sources
+from .filters import title_matches
+from .jd_checks import work_authorization_problem
 from .models import Job
 
 ROOT = Path(__file__).resolve().parent.parent
-FEED_FIELDS = ["company", "title", "location", "posted_at", "url", "board", "job_id", "remote", "pay", "source"]
+FEED_FIELDS = ["first_seen", "company", "title", "location", "posted_at", "url", "board", "job_id",
+               "employment", "remote", "pay", "source"]
+NOT_FULL_TIME = ("part", "intern", "contract", "temp", "freelance", "seasonal", "volunteer")
 
 
 def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
+
+
+RATE_LIMITED: set[str] = set()  # boards that said "slow down"; retried at the end
 
 
 def fetch_board(spec: str) -> list[Job] | None:
@@ -40,7 +50,10 @@ def fetch_board(spec: str) -> list[Job] | None:
     try:
         return sources.FETCHERS[ats](slug)
     except Exception as e:  # one broken board should not stop the run
-        log(f"  skip {spec}: {str(e)[:80]}")
+        if "429" in str(e):
+            RATE_LIMITED.add(spec)
+        else:
+            log(f"  skip {spec}: {str(e)[:80]}")
         return None
 
 
@@ -59,6 +72,20 @@ def fetch_all(boards: list[str], parallel: dict) -> dict:
     with ThreadPoolExecutor(max_workers=len(by_system) or 1) as outer:
         for part in outer.map(run, by_system):
             results.update(part)
+
+    # Some systems rate-limit shared cloud IPs (GitHub Actions). Retry those
+    # boards slowly, a few rounds, so a busy server doesn't cost us jobs.
+    for round_no in range(1, 4):
+        retry = sorted(RATE_LIMITED)
+        if not retry:
+            break
+        RATE_LIMITED.clear()
+        log(f"Retry round {round_no}: {len(retry)} boards said 'slow down', waiting 60s, then 2 at a time")
+        time.sleep(60)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results.update(zip(retry, pool.map(fetch_board, retry)))
+    for spec in sorted(RATE_LIMITED):
+        log(f"  skip {spec}: still rate limited (429) after retries")
     return results
 
 
@@ -96,6 +123,32 @@ def build_feed(cfg: dict) -> list[Job]:
     old = [j for j in unique.values() if j.posted_at and j.posted_at < cutoff]
     fresh = [j for j in unique.values() if j.posted_at and j.posted_at >= cutoff]
 
+    # Step 2: engineering titles only, no leadership roles (free, title only).
+    f = cfg["filters"]
+    recent = fresh + no_date
+    engineering = [j for j in recent if title_matches(j.title, f["title_must_have"], f["title_exclude"])]
+    not_full_time = [j for j in engineering
+                     if any(w in j.employment.lower().replace("-", "") for w in NOT_FULL_TIME)]
+    engineering = [j for j in engineering if j not in not_full_time]
+
+    # Step 3: read the JD of those jobs only, and drop the ones an
+    # international student can't get (citizens only, defense, clearance).
+    log(f"Reading {len(engineering)} job descriptions...")
+    fetch_descriptions(engineering, cfg.get("parallel", {}))
+    blocked: dict[str, int] = {}
+    unreadable = 0
+    keep = []
+    for j in engineering:
+        if len(j.description) < 300:
+            unreadable += 1
+        problem = work_authorization_problem(j.description)
+        if problem:
+            kind = problem.split(" (")[0]
+            blocked[kind] = blocked.get(kind, 0) + 1
+        else:
+            keep.append(j)
+        j.description = ""  # the feed doesn't carry JDs; keeps the file small
+
     # Every fetched job lands in exactly one line below.
     ok = sum(1 for js in board_jobs.values() if js is not None)
     log(f"Boards: {len(boards_list)} tried, {ok} worked, {len(boards_list) - ok} failed")
@@ -103,9 +156,41 @@ def build_feed(cfg: dict) -> list[Job]:
     log(f"  same job ID fetched twice: {len(all_jobs) - len(unique)}")
     log(f"  unique jobs: {len(unique)}")
     log(f"    older than {cfg['days']} days: {len(old)}")
-    log(f"    no post date (kept, can't tell its age): {len(no_date)}")
-    log(f"    posted in the last {cfg['days']} days: {len(fresh)}")
-    return sorted(fresh, key=lambda j: j.posted_at, reverse=True) + no_date
+    log(f"    not an engineering title, or a leadership title: {len(recent) - len(engineering) - len(not_full_time)}")
+    log(f"    not full-time (intern, part-time, contract): {len(not_full_time)}")
+    for kind, n in sorted(blocked.items(), key=lambda x: -x[1]):
+        log(f"    {kind}: {n}")
+    log(f"    in the feed: {len(keep)} (JD unreadable, kept anyway: {unreadable})")
+    return sorted(keep, key=lambda j: j.posted_at or cutoff, reverse=True)
+
+
+def fetch_descriptions(jobs: list[Job], parallel: dict) -> None:
+    """Get JDs, gently: each system gets its own number of workers."""
+    by_system: dict[str, list[Job]] = {}
+    for j in jobs:
+        by_system.setdefault(j.source, []).append(j)
+
+    def run(system: str) -> None:
+        with ThreadPoolExecutor(max_workers=parallel.get(system, 16)) as pool:
+            list(pool.map(sources.fetch_details, by_system[system]))
+
+    with ThreadPoolExecutor(max_workers=len(by_system) or 1) as outer:
+        list(outer.map(run, by_system))
+
+
+def mark_first_seen(jobs: list[Job], previous: str) -> None:
+    """Carry over the date each job ID first appeared, from yesterday's feed.
+    A job that wasn't in yesterday's feed gets today's date: that's "new today"."""
+    today = datetime.now(timezone.utc).date().isoformat()
+    try:
+        before = {j.uid: j.first_seen for j in read_feed(previous)}
+    except Exception as e:  # first run, or the release isn't there yet
+        log(f"No previous feed ({str(e)[:60]}); every job counts as new today")
+        before = {}
+    for j in jobs:
+        j.first_seen = before.get(j.uid) or today
+    new = sum(1 for j in jobs if j.first_seen == today)
+    log(f"New today (job ID not in yesterday's feed): {new} of {len(jobs)}")
 
 
 def write_feed(jobs: list[Job], path: Path) -> None:
@@ -115,6 +200,7 @@ def write_feed(jobs: list[Job], path: Path) -> None:
         w.writeheader()
         for j in jobs:
             w.writerow({
+                "first_seen": j.first_seen, "employment": j.employment,
                 "company": j.company, "title": j.title, "location": j.location,
                 "posted_at": j.posted_at.isoformat(timespec="seconds") if j.posted_at else "",
                 "url": j.url,
@@ -138,6 +224,7 @@ def read_feed(where: str) -> list[Job]:
             url=r["url"], posted_at=datetime.fromisoformat(r["posted_at"]) if r["posted_at"] else None,
             pay=r["pay"],
             remote=r["remote"] == "1", board=r["board"], job_id=r["job_id"],
+            employment=r.get("employment", ""), first_seen=r.get("first_seen", ""),
         ))
     return jobs
 
@@ -148,6 +235,7 @@ def main() -> None:
     args = ap.parse_args()
     cfg = yaml.safe_load(args.config.read_text())
     jobs = build_feed(cfg)
+    mark_first_seen(jobs, cfg["previous_feed"])
     out = ROOT / cfg["output"]
     write_feed(jobs, out)
     log(f"Wrote {len(jobs)} jobs to {out} ({out.stat().st_size // 1024} KB)")
