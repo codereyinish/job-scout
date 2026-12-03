@@ -29,6 +29,12 @@ CLEARANCE = re.compile(
     r"(secret|top secret|ts\s*/\s*sci|security) clearance|"
     r"(security|secret|top secret|ts\s*/\s*sci) clearance (is )?required", re.I)
 
+# Defense and export-control work: off-limits even for green card holders here.
+DEFENSE = re.compile(
+    r"\bitar\b|international traffic in arms|export control|export administration regulations|"
+    r"\bu\.?s\.? persons?\b|department of defense|\bdod\b|defense contractor|"
+    r"(security|secret|ts\s*/\s*sci) clearance|public trust", re.I)
+
 OR_RESIDENT = re.compile(r"permanent resident|green card|protected individual|asylee|refugee", re.I)
 OR_OBTAIN = re.compile(r"\bor\b[^.\n]{0,30}(abilit|eligib|obtain|willing)|preferred", re.I)
 
@@ -68,6 +74,11 @@ def required_years(text: str) -> int | None:
 def hard_rule_problem(text: str, max_years: int) -> str | None:
     """Return why the JD clearly breaks a hard rule, or None."""
     body = "\n".join(paragraphs(text))
+    for m in DEFENSE.finditer(text):  # whole JD: ITAR notices often sit next to the EEO text
+        before = text[max(0, m.start() - 40): m.start()].lower()
+        if re.search(r"\bno\b|\bnot\b|n't|without", before):
+            continue  # "no security clearance required"
+        return f"defense or export-control job ('{m.group(0)}')"
     for m in CITIZEN.finditer(body):
         # ITAR jobs often say "U.S. citizen or permanent resident": not a clear no.
         if not OR_RESIDENT.search(body[m.end(): m.end() + 120]):

@@ -115,10 +115,12 @@ def test_jd_keyword_checks():
     eeo = "We are an equal opportunity employer and consider applicants without regard to citizenship status."
     assert hard_rule_problem("Requirements\nPython.\n" + eeo, 2) is None  # EEO text is ignored
     assert "citizenship" in hard_rule_problem("You must be a U.S. citizen.", 2)
-    assert "clearance" in hard_rule_problem("Must hold an active Top Secret clearance.", 2)
+    assert "defense" in hard_rule_problem("Must hold an active Top Secret clearance.", 2)
     assert "30% travel" in hard_rule_problem("This role requires up to 30% travel.", 2)
     assert "5+ years" in hard_rule_problem("5+ years of experience building backends.", 2)
     assert hard_rule_problem("1-3 years of experience. 5+ years experience preferred.", 2) is None
-    assert hard_rule_problem("Ability to obtain a clearance is a plus.", 2) is None  # unsure: keep
-    assert hard_rule_problem("Applicants must be U.S. citizens or lawful permanent residents (ITAR).", 2) is None
-    assert hard_rule_problem("Active U.S. security clearance, or eligibility to obtain one.", 2) is None
+    # defense work is dropped, even when green card holders may apply
+    assert "defense" in hard_rule_problem("Applicants must be U.S. citizens or lawful permanent residents (ITAR).", 2)
+    assert "defense" in hard_rule_problem("Must be a U.S. person as defined by export control rules.", 2)
+    assert hard_rule_problem("We build tools for the hospital and dodgeball industries.", 2) is None
+    assert hard_rule_problem("This role does not require a security clearance.", 2) is None
