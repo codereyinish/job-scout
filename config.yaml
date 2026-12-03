@@ -1,0 +1,142 @@
+# job-scout settings. Edit this file to change what the agent looks for.
+
+profile_file: profile.md
+seen_file: data/seen.csv
+
+target_matches: 100   # stop scoring once this many good jobs are found
+max_to_score: 300     # hard cap on AI calls per run (about 5 cents at this size)
+
+filters:
+  max_age_hours: 24   # only postings from the last day
+  max_years: 2        # drop jobs that ask for more experience than this
+  min_score: 6        # drop jobs the scorer rates below this
+  blocked_companies: [assemblyai, deepgram, notion, sentry]
+  title_exclude:
+    - senior
+    - sr
+    - staff
+    - principal
+    - lead
+    - manager
+    - director
+    - head
+    - vp
+    - architect
+    - intern
+    - internship
+    - co op
+    - "2027"
+    - phd
+    - devrel
+    - developer relations
+    - advocate
+    - evangelist
+    - sales
+    - account
+    - recruiter
+    - marketing
+    - support engineer
+    - customer support
+    - iii
+    - iv
+
+# Each round is a wider net than the one before.
+# Board format is ats:slug, from the company's careers URL:
+#   jobs.ashbyhq.com/<slug>          -> ashby:<slug>
+#   boards.greenhouse.io/<slug>      -> greenhouse:<slug>
+#   jobs.lever.co/<slug>             -> lever:<slug>
+rounds:
+  - name: Voice and speech AI
+    boards:
+      - ashby:retell-ai
+      - ashby:ElevenLabs
+      - ashby:Commure
+      - ashby:superdial
+      - ashby:cartesia
+      - ashby:livekit
+      - ashby:wispr-flow
+      - ashby:tavus
+      - ashby:synthesia
+      - ashby:suno
+      - ashby:sieve
+      - ashby:Sierra
+      - ashby:Plaud
+      - ashby:circleback
+      - ashby:ello
+      - ashby:vapi
+      - ashby:bland
+      - ashby:hume
+      - ashby:abridge
+      - ashby:speechmatics
+      - ashby:granola
+      - ashby:decagon
+      - greenhouse:rime
+      - greenhouse:soundhound
+      - lever:ambiencehealthcare
+    title_include: &eng_titles
+      - engineer
+      - developer
+      - swe
+      - programmer
+
+  - name: AI engineering (FDE, applied AI, LLM, ML)
+    all_boards: true
+    boards:
+      - ashby:modal
+      - ashby:baseten
+      - ashby:cohere
+      - ashby:langchain
+      - ashby:pinecone
+      - ashby:hightouch
+      - ashby:ramp
+      - ashby:handshake
+      - ashby:openai
+      - ashby:perplexity
+      - ashby:harvey
+      - ashby:hebbia
+      - ashby:writer
+      - ashby:replit
+      - ashby:cursor
+      - ashby:llamaindex
+      - ashby:together-ai
+      - ashby:fireworks-ai
+      - ashby:mistral
+      - ashby:clay
+      - ashby:hex
+      - ashby:vanta
+      - ashby:mercor
+      - ashby:anysphere
+      - ashby:browserbase
+      - ashby:e2b
+      - ashby:temporal
+      - greenhouse:anthropic
+      - greenhouse:scaleai
+      - greenhouse:databricks
+      - greenhouse:turing
+      - greenhouse:runwayml
+      - greenhouse:glean
+      - greenhouse:airtable
+      - greenhouse:figma
+      - greenhouse:stripe
+      - greenhouse:vercel
+      - greenhouse:datadog
+      - greenhouse:mongodb
+      - lever:palantir
+      - lever:mistral
+      - lever:spotify
+    title_include:
+      - forward deployed
+      - deployed engineer
+      - solutions engineer
+      - applied ai
+      - ai engineer
+      - ml engineer
+      - machine learning engineer
+      - llm
+      - ai
+      - ml
+
+  - name: General new grad SWE
+    all_boards: true
+    include_simplify: true
+    title_include: *eng_titles
