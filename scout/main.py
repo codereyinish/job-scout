@@ -151,7 +151,8 @@ def main() -> None:
     args = ap.parse_args()
 
     cfg = yaml.safe_load(args.config.read_text())
-    seen = SeenStore(ROOT / cfg["seen_file"])
+    base = args.config.resolve().parent  # paths in the config are relative to it
+    seen = SeenStore(base / cfg["seen_file"])
 
     jobs = read_feed(args.feed or cfg["feed"])
     log(f"Feed: {len(jobs)} jobs")
@@ -179,7 +180,7 @@ def main() -> None:
     log(f"JD keyword checks dropped {len(rows) - len(checked)} of {len(rows)} rows")
     rows = checked
 
-    out = ROOT / "output"
+    out = base / "output"
     if args.dry_run or not os.environ.get("ANTHROPIC_API_KEY"):
         if not args.dry_run:
             log("ANTHROPIC_API_KEY not set, so this is a dry run")
@@ -190,7 +191,7 @@ def main() -> None:
         log(f"Wrote {write_outputs(rows, out, scored=False)} ({len(rows)} rows)")
         return
 
-    scorer = Scorer(ROOT / cfg["profile_file"])
+    scorer = Scorer(base / cfg["profile_file"])
     kept: list[Job] = []
     unread: list[Job] = []  # passed the free filters, but no JD text to score
     for n, job in enumerate(rows, start=1):

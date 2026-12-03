@@ -1,19 +1,20 @@
-Manish Bista, New York City. B.S. Mathematics and Computer Science, Data Science minor, St. Joseph's University Brooklyn, graduated May 2026, GPA 3.6.
-No internships. About 1 year of real work, mostly freelance and founder work. Does not need visa sponsorship. Open to anywhere in the US: remote, hybrid or onsite.
+<!-- Replace everything below with your own details. Claude scores every job
+     against this file, so be specific: what you've built, what you want,
+     and what you don't want. Plain sentences work best. -->
 
-Looking for: new grad or junior software engineer, AI engineer, applied AI engineer, ML engineer, forward deployed engineer, solutions or deployed engineer roles that write real code. Voice and speech AI is a favorite.
+Name, city. Degree, school, graduation month and year.
+How much work experience you have (internships, full-time, freelance).
+Whether you need visa sponsorship. Where you can work (anywhere in the US, remote only, one city).
+
+Looking for: the roles you want, e.g. new grad software engineer, AI engineer, data engineer.
 
 Work:
-- Founder, ClassRec (Jan 2026 to now): records lectures, transcribes them in real time and turns them into notes with LLMs. FastAPI backend, audio pipeline.
-- AI Engineer, TalentSathi (freelance, remote, Feb 2024 to now): LLM features for a hiring platform.
-- Technical Solutions Engineer, NestNepal (2026): customer-facing technical work, setup and troubleshooting.
+- Role, company (dates): what you built, with which tools.
 
 Projects:
-- MBGPT: fine-tuned Mistral-7B with QLoRA on personal data.
-- ColdVPN / ColdSpot: WireGuard VPN service written in Go.
-- CloudBot: chatbot with Dialogflow and FastAPI.
+- Project name: what it does and what you used.
 
-Skills: Python, Go, FastAPI, LLM APIs, fine-tuning, speech-to-text, SQL, Linux, cloud deploys.
+Skills: languages, frameworks, tools.
 
-Good fit: 0-2 years asked, new grads welcome, builds with LLMs or speech, customer-facing engineering, startups.
-Bad fit: 3+ years required, heavy infra or embedded or hardware, research PhD roles, mostly sales.
+Good fit: what makes a job a great match for you.
+Bad fit: what you want to avoid.

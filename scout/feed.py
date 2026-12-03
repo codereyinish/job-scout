@@ -10,7 +10,7 @@ five cities; part B groups those. No personal filters either: data engineers, de
 and new grads all start from the same feed.
 
 The main repo publishes this file once a day as a GitHub Release.
-Forks don't need to run this part; they download the file (see main.py).
+Copies of the repo don't need to run this part; they download the file (see main.py).
 """
 
 import argparse

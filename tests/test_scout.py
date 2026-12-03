@@ -10,7 +10,7 @@ NOW = datetime.now(timezone.utc)
 CFG = {
     "filters": {
         "max_age_hours": 24,
-        "blocked_companies": ["deepgram", "notion"],
+        "blocked_companies": ["globex", "initech"],
         "title_must_have": ["engineer", "developer"],
         "title_exclude": ["senior", "staff", "sales", "2027", "intern", "specialist"],
     }
@@ -42,7 +42,7 @@ def test_title_rules():
 
 def test_prefilter():
     assert prefilter(job(), ROUND, CFG) is None
-    assert prefilter(job(company="Deepgram"), ROUND, CFG) == "blocked company"
+    assert prefilter(job(company="Globex"), ROUND, CFG) == "blocked company"
     assert prefilter(job(posted_at=NOW - timedelta(days=3)), ROUND, CFG) == "too old"
     assert prefilter(job(location="Berlin, Germany"), ROUND, CFG) == "not US"
     ai_round = {"title_include": ["ai", "forward deployed"]}
@@ -53,7 +53,7 @@ def test_prefilter():
 
 
 VERDICT = dict(role_type="engineering", min_years_required=1, citizenship_or_clearance_required=False,
-               travel_25_percent_or_more=False, us_location_ok=True, class_of_2027_only=False,
+               travel_25_percent_or_more=False, us_location_ok=True, wrong_graduation_year=False,
                jd_was_readable=True, score=8, reason="Good fit.")
 
 

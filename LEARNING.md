@@ -23,7 +23,7 @@ The last section below shows how to turn one part into a real agent.
 
 ## Why the model reports facts and code makes the decision
 
-The schema asks for facts ("how many years does it ask for?", "does it need clearance?") plus a score. It does not ask "should Manish apply?".
+The schema asks for facts ("how many years does it ask for?", "does it need clearance?") plus a score. It does not ask "should I apply?".
 
 Then `apply_verdict()` in plain Python says: more than 2 years, drop. Clearance, drop. That split matters:
 

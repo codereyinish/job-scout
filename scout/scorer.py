@@ -1,4 +1,4 @@
-"""Ask Claude Haiku to read one JD and judge it against Manish's profile.
+"""Ask Claude Haiku to read one JD and judge it against your profile.md.
 
 This is the only place the program uses AI. Everything else is plain code.
 
@@ -32,14 +32,14 @@ SCHEMA = {
         "citizenship_or_clearance_required": {"type": "boolean"},
         "travel_25_percent_or_more": {"type": "boolean"},
         "us_location_ok": {"type": "boolean"},
-        "class_of_2027_only": {"type": "boolean"},
+        "wrong_graduation_year": {"type": "boolean"},
         "jd_was_readable": {"type": "boolean"},
         "score": {"type": "integer", "description": "1-10 fit for this candidate"},
         "reason": {"type": "string", "description": "one or two plain sentences"},
     },
     "required": [
         "role_type", "min_years_required", "citizenship_or_clearance_required",
-        "travel_25_percent_or_more", "us_location_ok", "class_of_2027_only",
+        "travel_25_percent_or_more", "us_location_ok", "wrong_graduation_year",
         "jd_was_readable", "score", "reason",
     ],
     "additionalProperties": False,
@@ -49,12 +49,12 @@ INSTRUCTIONS = """You screen job postings for one candidate. Read the posting an
 
 Be literal about the hard facts:
 - min_years_required: the smallest number of years the posting asks for. "3+ years" is 3. "1-3 years" is 1. If it says new grads are welcome, use 0.
-- citizenship_or_clearance_required: true only if the posting requires US citizenship (citizens only) or an active security clearance. ITAR roles open to "citizens or permanent residents" are false. Sponsorship questions do not count; the candidate does not need sponsorship.
+- citizenship_or_clearance_required: true only if the posting requires US citizenship (citizens only) or an active security clearance. ITAR roles open to "citizens or permanent residents" are false. Visa sponsorship questions do not count here.
 - role_type: "engineering" if the main job is building software. Forward deployed, solutions and applied AI engineers count as engineering when they write code. "sales_or_presales" if the job is mainly demos, quotas or closing deals.
-- class_of_2027_only: true if the role is only for students graduating in 2027 or later. The candidate graduated May 2026.
+- wrong_graduation_year: true if the role is only for people graduating in a year that doesn't match the candidate's graduation date in the profile.
 - jd_was_readable: false if the text is missing, a login page, or mostly page chrome.
 
-Then score fit from 1 to 10 for this candidate, using the profile below. 8+ means "apply today". Keep the reason short and plain, like a friend texting, and name the project of his that matches if one does.
+Then score fit from 1 to 10 for this candidate, using the profile below. 8+ means "apply today". Keep the reason short and plain, like a friend texting, and name the candidate's project or experience that matches if one does.
 
 Candidate profile:
 {profile}"""
@@ -114,8 +114,8 @@ def apply_verdict(job: Job, verdict: dict, max_years: int, min_score: int) -> No
         job.drop_reason = "heavy travel"
     elif not verdict["us_location_ok"]:
         job.drop_reason = "not US"
-    elif verdict["class_of_2027_only"]:
-        job.drop_reason = "2027 grads only"
+    elif verdict["wrong_graduation_year"]:
+        job.drop_reason = "wrong graduation year"
     elif job.score < min_score:
         job.drop_reason = f"low score ({job.score})"
     job.keep = not job.drop_reason

@@ -1,6 +1,6 @@
 # job-scout
 
-A free daily job search you can fork and make your own. Every morning it collects every job posted in the last week on about 13,000 company career boards, keeps the ones that fit you, has Claude read those job descriptions, and gives you a ranked list.
+A free daily job search you can copy and make your own. Every morning it collects every job posted in the last week on about 13,000 company career boards, keeps the ones that fit you, has Claude read those job descriptions, and gives you a ranked list.
 
 I built it for my own search as a new grad, and because I wanted to learn how to build real things with LLMs.
 
@@ -18,7 +18,7 @@ flowchart TD
         A1 --> A2 --> A3 --> A4
     end
 
-    subgraph B["Part B: your search (your fork)"]
+    subgraph B["Part B: your search (your copy)"]
         B4["4. Free filters<br/>title, US only, blocked companies, already seen"]
         B5["5. Read the JD, free keyword checks<br/>years, travel, citizens only, defense/ITAR/clearance<br/>EEO text ignored"]
         B5b["Same role in many cities: one row, all cities listed"]
@@ -36,24 +36,22 @@ It has two parts.
 
 **Part A, the shared feed (this repo runs it, you don't have to).** Once a day it asks every company board on Greenhouse, Ashby, Lever and SmartRecruiters for its open jobs, removes repeats by job ID, keeps the last 7 days, and publishes one small file: [`jobs.csv.gz`](https://github.com/codereyinish/job-scout/releases/tag/daily). It holds the company, title, location, date and link for each job. It includes every kind of job, with no filtering.
 
-**Part B, your search (runs in your fork).** It downloads that file, applies your rules from `config.yaml` for free, reads the full job description only for the jobs that pass, and runs free keyword checks on it. Then Claude Haiku reads just the requirements section of what's left. On a typical day about 36,000 jobs go in and around 800 reach Claude, so scoring costs a few cents.
+**Part B, your search (runs in your copy).** It downloads that file, applies your rules from `config.yaml` for free, reads the full job description only for the jobs that pass, and runs free keyword checks on it. Then Claude Haiku reads just the requirements section of what's left. On a typical day about 36,000 jobs go in and around 800 reach Claude, so scoring costs a few cents.
 
 Nothing is hidden: `output/audit/` lists every job in the feed and what happened to it.
 
-## Make your own in 5 minutes
+## Use it for your own search
 
-1. **Fork** this repo.
-2. **Edit `profile.md`:** who you are, what you've built, what you want. Claude scores jobs against this.
-3. **Edit `config.yaml`:** the titles you want (`title_include`), the words that rule a job out (`title_exclude`), max years of experience, companies to skip. Examples:
-   - Data engineer: set `title_include` to `[data engineer, analytics engineer, etl]`
-   - Only yesterday's jobs: set `max_age_hours` to `24`
-   - Mid-level instead of new grad: raise `max_years` and remove `senior`/`ii`-style words from `title_exclude`
-4. **Add your key:** fork **Settings → Secrets and variables → Actions → New repository secret**, name `ANTHROPIC_API_KEY`, value from [console.anthropic.com](https://console.anthropic.com).
-5. **Turn on Actions** in your fork (the Actions tab, then "I understand, enable"). Then **Daily job search (part B) → Run workflow** to try it.
+1. Click **Use this template → Create a new repository** at the top of this page. Pick **Private** if you want your profile and seen list hidden.
+2. In your copy, edit **`profile.md`** (who you are, what you've built, what you want) and **`config.yaml`** (titles you want, words that rule a job out, max years, companies to skip). For example, a data engineer sets `title_include` to `[data engineer, analytics engineer, etl]`.
+3. Add your key: **Settings → Secrets and variables → Actions → New repository secret**, name `ANTHROPIC_API_KEY`, value from [console.anthropic.com](https://console.anthropic.com).
+4. **Actions → Daily job search (part B) → Run workflow** to try it.
 
-After that it runs every morning and commits your sheet to `output/latest.md`. Delete `data/seen.csv` in your fork first so you start fresh.
+That's it. Every morning your copy downloads the shared feed from this repo, applies your settings, and commits your ranked sheet to `output/latest.md` plus `data/seen.csv`, so you never see a job twice. You don't run Part A; this repo does it for everyone.
 
-No key? It still works as a free filter: without a key it skips scoring and lists the jobs that passed your filters.
+No key? It still works as a free filter: it skips scoring and lists the jobs that passed your filters.
+
+**Want code updates automatically?** A template copy keeps the code as it was on the day you copied it. If you'd rather always run the latest code, make a private repo with only your `config.yaml`, `profile.md` and [this workflow](docs/private-search.yml).
 
 ## Run it on your computer
 

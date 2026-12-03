@@ -1,6 +1,6 @@
 name: Daily job search (part B)
 
-# Runs in your fork: downloads the shared feed, applies YOUR config.yaml,
+# Runs in your copy: downloads the shared feed, applies YOUR config.yaml,
 # scores the survivors with YOUR Anthropic key, and saves the sheet.
 on:
   schedule:
@@ -12,6 +12,7 @@ permissions:
 
 jobs:
   search:
+    if: github.repository != 'codereyinish/job-scout'   # the main repo only publishes the feed
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -33,6 +34,7 @@ jobs:
         run: |
           git config user.name "job-scout bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p data && touch data/seen.csv
           git add output data/seen.csv
           git diff --cached --quiet || git commit -m "Jobs for $(date -u +%F)"
           git push

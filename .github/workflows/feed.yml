@@ -1,6 +1,6 @@
 name: Publish daily jobs feed (part A)
 
-# Only the main repo runs this. Forks just download the result.
+# Only the main repo runs this. Copies just download the result.
 on:
   schedule:
     - cron: "0 10 * * *"   # 10:00 UTC, two hours before the personal search

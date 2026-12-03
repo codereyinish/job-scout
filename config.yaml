@@ -1,4 +1,4 @@
-# Part B settings: YOUR search. Fork the repo and edit this file.
+# Part B settings: YOUR search. Edit this file in your copy of the repo.
 #
 # Every morning this downloads the shared jobs feed (all jobs posted on
 # ~13,000 company boards in the last 7 days), keeps only what matches
@@ -16,7 +16,7 @@ filters:
   max_age_hours: 168  # 24 = only yesterday's jobs; the feed holds up to 168 (7 days)
   max_years: 2        # drop jobs that ask for more experience than this
   min_score: 6        # drop jobs the scorer rates below this
-  blocked_companies: [assemblyai, deepgram, notion, sentry]
+  blocked_companies: []   # e.g. [acme, globex], matched exactly
   # every title must contain one of these
   title_must_have: [engineer, engineering, developer, swe, programmer]
   title_exclude:
@@ -33,7 +33,7 @@ filters:
     - intern
     - internship
     - co op
-    - "2027"
+    - "2027"          # programs for later grad years; change to fit you
     - phd
     - devrel
     - developer relations
@@ -64,56 +64,23 @@ filters:
     - test engineer
     - research scientist
 
-# Each round is a wider net than the one before. A round with a boards
-# list only looks at those companies; all_boards looks at everyone.
-# Board format is ats:slug, from the company's careers URL:
-#   jobs.ashbyhq.com/<slug>          -> ashby:<slug>
-#   boards.greenhouse.io/<slug>      -> greenhouse:<slug>
-#   jobs.lever.co/<slug>             -> lever:<slug>
+# Each round is a wider net than the one before; the narrowest rounds are
+# scored first. A round with a boards list only looks at those companies;
+# all_boards looks at every company in the feed.
+# Board format is system:name, from the company's careers URL:
+#   jobs.ashbyhq.com/<name>          -> ashby:<name>
+#   boards.greenhouse.io/<name>      -> greenhouse:<name>
+#   jobs.lever.co/<name>             -> lever:<name>
 rounds:
-  - name: Voice and speech AI
-    boards:
-      - ashby:retell-ai
-      - ashby:ElevenLabs
-      - ashby:Commure
-      - ashby:superdial
-      - ashby:cartesia
-      - ashby:livekit
-      - ashby:wispr-flow
-      - ashby:tavus
-      - ashby:synthesia
-      - ashby:suno
-      - ashby:sieve
-      - ashby:Sierra
-      - ashby:Plaud
-      - ashby:circleback
-      - ashby:ello
-      - ashby:vapi
-      - ashby:bland
-      - ashby:abridge
-      - ashby:speechmatics
-      - ashby:granola
-      - ashby:decagon
-    title_include: &eng_titles
-      - engineer
-      - developer
-      - swe
-      - programmer
+  # Example of a focused round: only companies you care most about.
+  # - name: Dream companies
+  #   boards: [ashby:openai, greenhouse:anthropic, greenhouse:stripe]
+  #   title_include: [engineer, developer]
 
-  - name: AI engineering (FDE, applied AI, LLM, ML)
-    all_boards: true   # every company in the feed
-    title_include:
-      - forward deployed
-      - deployed engineer
-      - solutions engineer
-      - applied ai
-      - ai engineer
-      - ml engineer
-      - machine learning engineer
-      - llm
-      - ai
-      - ml
-
-  - name: General new grad SWE
+  - name: AI engineering
     all_boards: true
-    title_include: *eng_titles
+    title_include: [forward deployed, applied ai, ai engineer, ml engineer, machine learning engineer, llm]
+
+  - name: Software engineering
+    all_boards: true
+    title_include: [engineer, developer, swe, programmer]
