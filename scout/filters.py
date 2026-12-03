@@ -70,6 +70,8 @@ def prefilter(job: Job, rnd: dict, cfg: dict) -> str | None:
     f = cfg["filters"]
     if company_blocked(job.company, f["blocked_companies"]):
         return "blocked company"
+    if job.posted_at is None:
+        return "no post date"
     if not is_fresh(job, f["max_age_hours"]):
         return "too old"
     if not title_matches(job.title, f["title_must_have"], f["title_exclude"]):

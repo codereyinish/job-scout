@@ -2,12 +2,13 @@
 
 profile_file: profile.md
 seen_file: data/seen.csv
+boards_file: data/boards.txt   # every company board; rebuild with scripts/discover_boards.py
 
 target_matches: 100   # stop scoring once this many good jobs are found
 max_to_score: 300     # hard cap on AI calls per run (about 5 cents at this size)
 
 filters:
-  max_age_hours: 24   # only postings from the last day
+  max_age_hours: 168  # only postings from the last 7 days
   max_years: 2        # drop jobs that ask for more experience than this
   min_score: 6        # drop jobs the scorer rates below this
   blocked_companies: [assemblyai, deepgram, notion, sentry]

@@ -46,15 +46,16 @@ def fetch_board(spec: str) -> list[Job]:
     try:
         return sources.FETCHERS[ats](slug)
     except Exception as e:  # one broken board should not stop the run
-        log(f"  skip {spec}: {e}")
-        return []
+        log(f"  skip {spec}: {str(e)[:80]}")
+        return None
 
 
 def collect(cfg: dict, seen: SeenStore) -> list[Job]:
     """Fetch every board once, then sort each job into the first round that wants it."""
-    boards = sorted({b for r in cfg["rounds"] for b in r.get("boards", [])})
+    all_list = (ROOT / cfg["boards_file"]).read_text().split()
+    boards = sorted({b for r in cfg["rounds"] for b in r.get("boards", [])} | set(all_list))
     log(f"Fetching {len(boards)} company boards...")
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=32) as pool:
         board_jobs = dict(zip(boards, pool.map(fetch_board, boards)))
 
     simplify = []
@@ -66,11 +67,11 @@ def collect(cfg: dict, seen: SeenStore) -> list[Job]:
 
     picked: dict[str, Job] = {}
     dropped: dict[str, str] = {}  # job key -> reason, so each job counts once
-    total = sum(len(js) for js in board_jobs.values()) + len(simplify)
+    total = sum(len(js) for js in board_jobs.values() if js) + len(simplify)
     for i, rnd in enumerate(cfg["rounds"], start=1):
-        pool_jobs = [j for b in rnd.get("boards", []) for j in board_jobs.get(b, [])]
-        if rnd.get("all_boards"):
-            pool_jobs = [j for js in board_jobs.values() for j in js]
+        pool_jobs = [j for b in rnd.get("boards", []) for j in board_jobs.get(b) or []]
+        if rnd.get("all_boards"):  # every company in data/boards.txt
+            pool_jobs = [j for js in board_jobs.values() if js for j in js]
         if rnd.get("include_simplify"):
             pool_jobs += simplify
         for job in pool_jobs:
@@ -89,6 +90,22 @@ def collect(cfg: dict, seen: SeenStore) -> list[Job]:
     for key, why in dropped.items():
         if key not in picked:
             drops[why] = drops.get(why, 0) + 1
+
+    # Full accounting, so every fetched job shows up in exactly one bucket.
+    ok = sum(1 for js in board_jobs.values() if js is not None)
+    failed = [b for b, js in board_jobs.items() if js is None]
+    all_jobs = [j for js in board_jobs.values() if js for j in js] + simplify
+    unique = {j.key for j in all_jobs}
+    in_no_round = len(unique) - len(picked) - sum(drops.values())
+    log(f"Boards: {len(boards)} tried, {ok} worked, {len(failed)} failed (wrong name or no board)")
+    log(f"Jobs fetched: {total}")
+    log(f"  same company + same title posted more than once (counted once): {total - len(unique)}")
+    log(f"  unique jobs: {len(unique)}")
+    for why, n in sorted(drops.items(), key=lambda x: -x[1]):
+        log(f"    dropped, {why}: {n}")
+    if in_no_round:
+        log(f"    not checked by any round: {in_no_round}")
+    log(f"    kept for the next step: {len(picked)}")
     log(f"{total} jobs fetched. Free filters kept {len(picked)}. Dropped: {drops}")
     return list(picked.values())
 
