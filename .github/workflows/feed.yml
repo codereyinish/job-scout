@@ -45,4 +45,12 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/boards.txt
           git diff --cached --quiet || git commit -m "Company list update $(date -u +%F)"
-          git push
+          git pull --rebase -q && git push
+
+      - name: Fail if more than 1% of boards were blocked
+        run: |
+          if [ -f feed/blocked.txt ]; then
+            echo "$(wc -l < feed/blocked.txt) boards stayed blocked after retries:"
+            cat feed/blocked.txt
+            exit 1
+          fi

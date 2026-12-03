@@ -26,7 +26,7 @@ from pathlib import Path
 
 import yaml
 
-from . import sources
+from . import coverage, sources
 from .filters import title_matches
 from .jd_checks import work_authorization_problem
 from .models import Job
@@ -42,6 +42,8 @@ def log(msg: str) -> None:
 
 
 RATE_LIMITED: set[str] = set()  # boards that said "slow down"; retried at the end
+DEAD: set[str] = set()          # boards that no longer exist (404): normal, not a block
+MAX_BLOCKED = 0.01              # fail the run if more than 1% of boards stay blocked
 
 
 def fetch_board(spec: str) -> list[Job] | None:
@@ -53,6 +55,8 @@ def fetch_board(spec: str) -> list[Job] | None:
         if "429" in str(e):
             RATE_LIMITED.add(spec)
         else:
+            if "404" in str(e):
+                DEAD.add(spec)
             log(f"  skip {spec}: {str(e)[:80]}")
         return None
 
@@ -102,7 +106,8 @@ def learn_new_boards(board_jobs: dict, boards: list[str], boards_file: Path) -> 
         log(f"Learned {len(new)} new company boards from job links")
 
 
-def build_feed(cfg: dict) -> list[Job]:
+def build_feed(cfg: dict) -> tuple[list[Job], dict]:
+    """Returns the feed jobs, plus what the health and coverage checks need."""
     boards_file = ROOT / cfg["boards_file"]
     on = set(cfg["systems"])
     boards: dict[str, str] = {}  # one entry per board, ignoring upper/lower case
@@ -161,7 +166,11 @@ def build_feed(cfg: dict) -> list[Job]:
     for kind, n in sorted(blocked.items(), key=lambda x: -x[1]):
         log(f"    {kind}: {n}")
     log(f"    in the feed: {len(keep)} (JD unreadable, kept anyway: {unreadable})")
-    return sorted(keep, key=lambda j: j.posted_at or cutoff, reverse=True)
+    info = {"board_jobs": board_jobs, "fetched_uids": set(unique),
+            "blocked": sorted(b for b, r in board_jobs.items() if r is None and b not in DEAD)}
+    log(f"    of the failed boards: {len(DEAD)} no longer exist (404), "
+        f"{len(info['blocked'])} blocked or erroring")
+    return sorted(keep, key=lambda j: j.posted_at or cutoff, reverse=True), info
 
 
 def fetch_descriptions(jobs: list[Job], parallel: dict) -> None:
@@ -234,11 +243,22 @@ def main() -> None:
     ap.add_argument("--config", default=ROOT / "feed.yaml", type=Path)
     args = ap.parse_args()
     cfg = yaml.safe_load(args.config.read_text())
-    jobs = build_feed(cfg)
+    jobs, info = build_feed(cfg)
+    coverage.check(info["fetched_uids"], info["board_jobs"], ROOT / cfg["boards_file"], cfg["days"], log)
     mark_first_seen(jobs, cfg["previous_feed"])
     out = ROOT / cfg["output"]
     write_feed(jobs, out)
     log(f"Wrote {len(jobs)} jobs to {out} ({out.stat().st_size // 1024} KB)")
+
+    # Health check: the feed is still published, but the workflow turns red
+    # if too many boards were blocked, so a partial feed never looks fine.
+    blocked, tried = info["blocked"], len(info["board_jobs"])
+    report = out.parent / "blocked.txt"
+    report.unlink(missing_ok=True)
+    if tried and len(blocked) > MAX_BLOCKED * tried:
+        report.write_text("\n".join(blocked) + "\n")
+        log(f"TOO MANY BLOCKED: {len(blocked)} of {tried} boards ({100 * len(blocked) / tried:.1f}%), "
+            f"limit {MAX_BLOCKED:.0%}. List in {report}")
 
 
 if __name__ == "__main__":

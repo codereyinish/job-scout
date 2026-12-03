@@ -78,6 +78,8 @@ There's no official directory of who uses these job boards, so `scripts/discover
 
 The list refreshes on the 1st of each month. On top of that, any job link that points to a board we don't know yet gets added on the next run.
 
+**How we know nothing is missing.** Every run checks itself two ways. If more than 1% of boards stay blocked after slow retries, the run turns red and lists them (the feed is still published). And it takes every job on Simplify's new grad and internship lists from the last 7 days that lives on Greenhouse, Ashby or Lever, checks that our fetch saw the same job ID, and logs the share found plus each missing job. Boards we didn't know yet are added for the next run.
+
 **Not included yet:** Workable and Workday. The code for both is here, but both start refusing requests partway through a run, so they're switched off in `feed.yaml`.
 
 ## Project layout
