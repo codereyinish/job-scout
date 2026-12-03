@@ -46,7 +46,13 @@ def _parse_time(value) -> datetime | None:
 
 
 def fetch_greenhouse(slug: str) -> list[Job]:
-    data = _get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
+    """Light list only: title, location, date. No JD text yet.
+
+    Without ?content=true Greenhouse skips the job descriptions, so the
+    response is a fraction of the size. We fetch the JD later, only for
+    jobs that pass the filters (see fetch_details).
+    """
+    data = _get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
     jobs = []
     for j in data.get("jobs", []):
         jobs.append(Job(
@@ -57,12 +63,31 @@ def fetch_greenhouse(slug: str) -> list[Job]:
             url=j.get("absolute_url", ""),
             # first_published is the real post date; updated_at changes on any edit
             posted_at=_parse_time(j.get("first_published") or j.get("updated_at")),
-            description=html_to_text(j.get("content", "")),
+            board=f"greenhouse:{slug}",
+            job_id=str(j.get("id", "")),
         ))
     return jobs
 
 
+def fetch_details(job: Job) -> None:
+    """Second pass: fill in the full JD for a job that survived the filters."""
+    if job.description:
+        return  # Ashby and Lever already sent it with the list
+    if job.source == "greenhouse" and job.job_id:
+        slug = job.board.split(":", 1)[1]
+        try:
+            data = _get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs/{job.job_id}")
+            job.description = html_to_text(data.get("content", ""))
+            return
+        except Exception:
+            pass
+    if job.url:
+        job.description = fetch_page_text(job.url)
+
+
 def fetch_ashby(slug: str) -> list[Job]:
+    """Ashby has no light mode: one call returns every job with its JD.
+    That's still one request per company, so we just keep the text."""
     data = _get_json(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true")
     jobs = []
     for j in data.get("jobs", []):
@@ -79,11 +104,14 @@ def fetch_ashby(slug: str) -> list[Job]:
             description=j.get("descriptionPlain", ""),
             pay=comp.get("compensationTierSummary") or "",
             remote=bool(j.get("isRemote")),
+            board=f"ashby:{slug}",
+            job_id=str(j.get("id", "")),
         ))
     return jobs
 
 
 def fetch_lever(slug: str) -> list[Job]:
+    """Same as Ashby: the list already includes the JD."""
     data = _get_json(f"https://api.lever.co/v0/postings/{slug}?mode=json")
     jobs = []
     for j in data:
@@ -102,6 +130,8 @@ def fetch_lever(slug: str) -> list[Job]:
             posted_at=_parse_time(j.get("createdAt")),
             description="\n".join(p for p in parts if p),
             remote=j.get("workplaceType") == "remote",
+            board=f"lever:{slug}",
+            job_id=str(j.get("id", "")),
         ))
     return jobs
 
@@ -125,6 +155,7 @@ def fetch_simplify_newgrad() -> list[Job]:
             location="; ".join(j.get("locations") or []),
             url=j.get("url", ""),
             posted_at=_parse_time(j.get("date_posted")),
+            job_id=str(j.get("id", "")),
             extra={"category": j.get("category", ""), "sponsorship": j.get("sponsorship", "")},
         ))
     return jobs

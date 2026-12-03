@@ -1,4 +1,12 @@
-"""Daily run: fetch -> filter -> dedupe -> score -> write the sheet.
+"""Daily run, in this order:
+
+    1. fetch light job lists from every company board
+    2. drop jobs we've already seen          (free)
+    3. drop by title, date, location, company (free)
+    4. fetch the full JD, only for survivors
+    5. Claude Haiku reads each JD             (the only paid step)
+    6. write the ranked sheet, save everything to the seen list
+
 
     python -m scout.main              # full run (needs ANTHROPIC_API_KEY)
     python -m scout.main --dry-run    # no AI calls; shows what would be scored
@@ -42,7 +50,7 @@ def fetch_board(spec: str) -> list[Job]:
         return []
 
 
-def collect(cfg: dict) -> list[Job]:
+def collect(cfg: dict, seen: SeenStore) -> list[Job]:
     """Fetch every board once, then sort each job into the first round that wants it."""
     boards = sorted({b for r in cfg["rounds"] for b in r.get("boards", [])})
     log(f"Fetching {len(boards)} company boards...")
@@ -57,7 +65,8 @@ def collect(cfg: dict) -> list[Job]:
             log(f"  skip simplify: {e}")
 
     picked: dict[str, Job] = {}
-    drops: dict[str, int] = {}
+    dropped: dict[str, str] = {}  # job key -> reason, so each job counts once
+    total = sum(len(js) for js in board_jobs.values()) + len(simplify)
     for i, rnd in enumerate(cfg["rounds"], start=1):
         pool_jobs = [j for b in rnd.get("boards", []) for j in board_jobs.get(b, [])]
         if rnd.get("all_boards"):
@@ -67,13 +76,20 @@ def collect(cfg: dict) -> list[Job]:
         for job in pool_jobs:
             if job.key in picked:
                 continue
+            if seen.has(job):
+                dropped[job.key] = "already seen"
+                continue
             why = prefilter(job, rnd, cfg)
             if why:
-                drops[why] = drops.get(why, 0) + 1
+                dropped[job.key] = why
                 continue
             job.round = i
             picked[job.key] = job
-    log(f"Prefilter kept {len(picked)}; dropped {drops}")
+    drops: dict[str, int] = {}
+    for key, why in dropped.items():
+        if key not in picked:
+            drops[why] = drops.get(why, 0) + 1
+    log(f"{total} jobs fetched. Free filters kept {len(picked)}. Dropped: {drops}")
     return list(picked.values())
 
 
@@ -111,9 +127,7 @@ def main() -> None:
     cfg = yaml.safe_load(args.config.read_text())
     seen = SeenStore(ROOT / cfg["seen_file"])
 
-    candidates = [j for j in collect(cfg) if not seen.has(j)]
-    candidates.sort(key=lambda j: j.round)
-    log(f"{len(candidates)} new after dedupe")
+    candidates = sorted(collect(cfg, seen), key=lambda j: j.round)
 
     if args.dry_run or not os.environ.get("ANTHROPIC_API_KEY"):
         if not args.dry_run:
@@ -125,11 +139,17 @@ def main() -> None:
     scorer = Scorer(ROOT / cfg["profile_file"])
     f = cfg["filters"]
     kept: list[Job] = []
+    unread: list[Job] = []  # passed the free filters, but no JD text to score
     for n, job in enumerate(candidates[: cfg["max_to_score"]], start=1):
         if len(kept) >= cfg["target_matches"]:
             break
-        if not job.description and job.url:
-            job.description = sources.fetch_page_text(job.url)
+        sources.fetch_details(job)  # second pass: full JD, survivors only
+        if len(job.description) < 300:
+            # Page built with JavaScript or blocked. Don't pay the model to guess from a title.
+            job.reason = "Couldn't read the JD automatically. Check it yourself."
+            unread.append(job)
+            seen.add(job, status="unread JD")
+            continue
         try:
             verdict = scorer.score(job)
         except Exception as e:
@@ -142,7 +162,7 @@ def main() -> None:
         log(f"  [{n}] {job.score:>2} {'KEEP' if job.keep else 'drop'} {job.company} / {job.title}"
             f"{'' if job.keep else ' (' + job.drop_reason + ')'}")
 
-    path = write_outputs(kept, ROOT / "output", scored=True)
+    path = write_outputs(kept + unread, ROOT / "output", scored=True)
     seen.save()
     log(f"Kept {len(kept)}. Wrote {path}. AI cost about ${scorer.cost_usd():.3f}")
 

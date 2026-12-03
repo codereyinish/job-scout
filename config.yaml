@@ -11,6 +11,8 @@ filters:
   max_years: 2        # drop jobs that ask for more experience than this
   min_score: 6        # drop jobs the scorer rates below this
   blocked_companies: [assemblyai, deepgram, notion, sentry]
+  # every title must contain one of these
+  title_must_have: [engineer, engineering, developer, swe, programmer]
   title_exclude:
     - senior
     - sr
@@ -39,6 +41,13 @@ filters:
     - customer support
     - iii
     - iv
+    - specialist
+    - gtm
+    - firmware
+    - hardware
+    - fpga
+    - test engineer
+    - research scientist
 
 # Each round is a wider net than the one before.
 # Board format is ats:slug, from the company's careers URL:
@@ -65,14 +74,10 @@ rounds:
       - ashby:ello
       - ashby:vapi
       - ashby:bland
-      - ashby:hume
       - ashby:abridge
       - ashby:speechmatics
       - ashby:granola
       - ashby:decagon
-      - greenhouse:rime
-      - greenhouse:soundhound
-      - lever:ambiencehealthcare
     title_include: &eng_titles
       - engineer
       - developer
@@ -93,28 +98,19 @@ rounds:
       - ashby:openai
       - ashby:perplexity
       - ashby:harvey
-      - ashby:hebbia
       - ashby:writer
       - ashby:replit
-      - ashby:cursor
       - ashby:llamaindex
-      - ashby:together-ai
-      - ashby:fireworks-ai
-      - ashby:mistral
-      - ashby:clay
       - ashby:hex
       - ashby:vanta
       - ashby:mercor
-      - ashby:anysphere
-      - ashby:browserbase
       - ashby:e2b
       - ashby:temporal
       - greenhouse:anthropic
       - greenhouse:scaleai
       - greenhouse:databricks
       - greenhouse:turing
-      - greenhouse:runwayml
-      - greenhouse:glean
+      - greenhouse:gleanwork
       - greenhouse:airtable
       - greenhouse:figma
       - greenhouse:stripe
@@ -122,8 +118,35 @@ rounds:
       - greenhouse:datadog
       - greenhouse:mongodb
       - lever:palantir
-      - lever:mistral
       - lever:spotify
+      # from earlier hand-picked rounds
+      - ashby:gigaml
+      - ashby:ande
+      - ashby:axleinsure
+      - ashby:brainco
+      - ashby:chalk
+      - ashby:chartahealth
+      - ashby:check-technologies
+      - ashby:clickhouse
+      - ashby:cocodelivery
+      - ashby:eloquentai
+      - ashby:fullstory
+      - ashby:horizon3ai
+      - ashby:mintive
+      - ashby:mistral.ai
+      - ashby:nox-metals
+      - ashby:plaid
+      - ashby:rescale
+      - ashby:skydio
+      - ashby:slash-financial
+      - ashby:tenexlabs
+      - ashby:trailhq
+      - greenhouse:affirm
+      - greenhouse:air
+      - greenhouse:newsbreak
+      - greenhouse:predictiveindex
+      - lever:mendix
+      - lever:slate
     title_include:
       - forward deployed
       - deployed engineer

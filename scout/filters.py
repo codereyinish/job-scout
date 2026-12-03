@@ -72,7 +72,9 @@ def prefilter(job: Job, rnd: dict, cfg: dict) -> str | None:
         return "blocked company"
     if not is_fresh(job, f["max_age_hours"]):
         return "too old"
-    if not title_matches(job.title, rnd["title_include"], f["title_exclude"]):
+    if not title_matches(job.title, f["title_must_have"], f["title_exclude"]):
+        return "title"
+    if not title_matches(job.title, rnd["title_include"], []):
         return "title"
     if not is_us(job.location):
         return "not US"

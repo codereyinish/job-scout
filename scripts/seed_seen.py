@@ -3,6 +3,7 @@
     python scripts/seed_seen.py path/to/round1.csv path/to/round2.csv ...
 
 It looks for company, title and link columns, whatever they're called.
+A .txt file is read as one "Company|Title" per line.
 """
 
 import csv
@@ -19,6 +20,12 @@ def main(paths: list[str]) -> None:
     store = SeenStore(Path(__file__).resolve().parent.parent / "data" / "seen.csv")
     before = len(store.rows)
     for p in paths:
+        if p.endswith(".txt"):  # "Company|Title" per line
+            for line in open(p):
+                if "|" in line and not line.startswith("#"):
+                    company, title = line.strip().split("|", 1)
+                    store.add_raw(company, title, "", status="seeded: applied")
+            continue
         with open(p, newline="") as f:
             for row in csv.DictReader(f):
                 company, title = row.get("company", ""), row.get("title", "")
