@@ -18978,3 +18978,4 @@ ashby:lotus
 ashby:prowork.ai
 ashby:puzzle-tech
 ashby:prom.test
+lever:chirprobotics
