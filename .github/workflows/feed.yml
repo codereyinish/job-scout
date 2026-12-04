@@ -56,4 +56,4 @@ jobs:
             echo "$(wc -l < feed/blocked.txt) boards stayed blocked after retries:"
             cat feed/blocked.txt
             exit 1
-          fi
+          fi 
