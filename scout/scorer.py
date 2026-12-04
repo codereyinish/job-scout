@@ -2,8 +2,9 @@
 
 This is the only place the program uses AI. Everything else is plain code.
 
-Why Haiku: it costs $0.10 per million input tokens. A JD is about 1,500
-tokens, so 300 JDs a day is roughly 5 cents.
+Why Haiku: it costs $0.10 per million input tokens and $0.50 per million
+output tokens. A job is about 1,500 tokens in, so one call is well under a
+tenth of a cent. scout/budget.py keeps a hard limit on total spend.
 
 Why a JSON schema: we need the answer as data we can sort and filter,
 not as a paragraph. `output_config.format` makes the API return JSON
@@ -15,11 +16,13 @@ from pathlib import Path
 
 import anthropic
 
+from .budget import usage_cost
 from .jd_checks import requirements_section
 from .models import Job
 
 MODEL = "claude-haiku-5-5"
 MAX_JD_CHARS = 4000  # requirements section only
+MAX_OUTPUT_TOKENS = 1024
 
 SCHEMA = {
     "type": "object",
@@ -64,34 +67,36 @@ class Scorer:
     def __init__(self, profile_path: Path):
         self.client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
         self.system = INSTRUCTIONS.format(profile=profile_path.read_text())
-        self.input_tokens = 0
-        self.output_tokens = 0
+        self.last_cost = 0.0
 
-    def score(self, job: Job) -> dict:
-        posting = (
+    def posting(self, job: Job) -> str:
+        return (
             f"Company: {job.company}\nTitle: {job.title}\nLocation: {job.location}\n"
             f"Pay: {job.pay or 'not listed'}\n\n"
             # Only the requirements part: less to read, and it's what decides fit.
             f"{requirements_section(job.description, MAX_JD_CHARS) or '(no description)'}"
         )
+
+    def prompt_chars(self, job: Job) -> int:
+        """Size of everything we'd send for this job, for the worst-case cost check."""
+        return len(self.system) + len(self.posting(job)) + 2000  # + schema and overhead
+
+    def score(self, job: Job) -> dict:
+        posting = self.posting(job)
         response = self.client.messages.create(
             model=MODEL,
-            max_tokens=1024,
+            max_tokens=MAX_OUTPUT_TOKENS,
             # The system prompt is the same for every job. Marking it for caching
             # makes repeat reads cheaper once the prompt is long enough to qualify.
             system=[{"type": "text", "text": self.system, "cache_control": {"type": "ephemeral"}}],
             messages=[{"role": "user", "content": posting}],
             output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
         )
-        self.input_tokens += response.usage.input_tokens
-        self.output_tokens += response.usage.output_tokens
+        self.last_cost = usage_cost(response.usage)  # paid even if the answer is unusable
         if response.stop_reason == "refusal":
             raise RuntimeError("model declined to score this posting")
         text = next(b.text for b in response.content if b.type == "text")
         return json.loads(text)
-
-    def cost_usd(self) -> float:
-        return self.input_tokens * 0.10 / 1e6 + self.output_tokens * 0.50 / 1e6
 
 
 def apply_verdict(job: Job, verdict: dict, max_years: int, min_score: int) -> None:

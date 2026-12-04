@@ -135,3 +135,27 @@ def test_is_us_country_codes():
               "Hanoi, VN; Thành phố Hồ Chí Minh, Hồ Chí Minh, VN"]
     assert all(is_us(x) for x in us)
     assert not any(is_us(x) for x in not_us)
+
+
+def test_budget_never_crosses_limits(tmp_path):
+    from types import SimpleNamespace
+    from scout.budget import Budget, usage_cost, worst_case_cost
+    path = tmp_path / "spend.json"
+    b = Budget(path, per_run_usd=0.01, total_usd=0.015)
+    worst = worst_case_cost(12000, 1024)
+    calls = 0
+    while not b.allows(worst):
+        b.record(worst)  # pretend every call hits the worst case
+        calls += 1
+    assert b.run_usd <= 0.01 and calls > 0
+    b.save()
+    b2 = Budget(path, per_run_usd=0.01, total_usd=0.015)  # next day
+    while not b2.allows(worst):
+        b2.record(worst)
+    assert b2.all_time <= 0.015
+    b2.save()
+    assert Budget(path, 1, 0.015).allows(worst)  # total limit holds across runs
+    # real cost from usage: 1M input + 1M output tokens = $0.60
+    u = SimpleNamespace(input_tokens=1_000_000, output_tokens=1_000_000,
+                        cache_creation_input_tokens=0, cache_read_input_tokens=0)
+    assert abs(usage_cost(u) - 0.60) < 1e-9

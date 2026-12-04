@@ -70,6 +70,7 @@ class SeenStore:
             self.legacy_urls.add(normalize_url(url))
 
     def save(self) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
         with self.path.open("w", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=FIELDS)
             writer.writeheader()

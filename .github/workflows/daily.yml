@@ -31,10 +31,12 @@ jobs:
         run: python -m scout.main
 
       - name: Save results
+        if: always()   # save the spend record even if the search step failed
         run: |
           git config user.name "job-scout bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          mkdir -p data && touch data/seen.csv
+          mkdir -p data output && touch data/seen.csv
           git add output data/seen.csv
+          [ -f data/spend.json ] && git add data/spend.json
           git diff --cached --quiet || git commit -m "Jobs for $(date -u +%F)"
           git push

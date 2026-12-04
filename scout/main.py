@@ -18,6 +18,7 @@ sheet focused and the AI bill small.
 """
 
 import argparse
+import atexit
 import csv
 import gzip
 import os
@@ -34,7 +35,8 @@ from .feed import read_feed
 from .filters import prefilter
 from .jd_checks import hard_rule_problem
 from .models import Job
-from .scorer import Scorer, apply_verdict
+from .budget import Budget, worst_case_cost
+from .scorer import MAX_OUTPUT_TOKENS, Scorer, apply_verdict
 from .store import SeenStore
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -118,7 +120,7 @@ def write_audit(audit: dict, out_dir: Path) -> Path:
     return path
 
 
-def write_outputs(jobs: list[Job], out_dir: Path, scored: bool) -> Path:
+def write_outputs(jobs: list[Job], out_dir: Path, scored: bool, note: str = "") -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     today = date.today().isoformat()
     jobs = sorted(jobs, key=lambda j: (-j.score, j.round, j.company.lower()))
@@ -133,6 +135,8 @@ def write_outputs(jobs: list[Job], out_dir: Path, scored: bool) -> Path:
     lines = [f"# Jobs for {today}", "", f"{len(jobs)} new matches, best first.", ""]
     if not scored:
         lines.insert(2, "_Dry run: not scored yet._\n")
+    if note:
+        lines.insert(2, f"_{note}_\n")
     lines += ["| Score | Company | Role | Location | Why |", "|---|---|---|---|---|"]
     for j in jobs:
         why = j.reason.replace("|", "/").replace("\n", " ")
@@ -192,10 +196,19 @@ def main() -> None:
         return
 
     scorer = Scorer(base / cfg["profile_file"])
+    b = cfg.get("budget", {})
+    budget = Budget(base / "data" / "spend.json", b.get("per_run_usd", 0.10), b.get("total_usd", 4.50))
+    log(budget.summary())
+    stopped = ""
+    atexit.register(budget.save)  # even if the run crashes, record what was spent
     kept: list[Job] = []
     unread: list[Job] = []  # passed the free filters, but no JD text to score
     for n, job in enumerate(rows, start=1):
-        if n > cfg["max_to_score"] or len(kept) >= cfg["target_matches"]:
+        too_costly = budget.allows(worst_case_cost(scorer.prompt_chars(job), MAX_OUTPUT_TOKENS))
+        if too_costly and len(job.description) >= 300 and not stopped:
+            stopped = too_costly
+            log(f"Stopping AI scoring: {too_costly}")
+        if stopped or n > cfg["max_to_score"] or len(kept) >= cfg["target_matches"]:
             for j in job.extra["group"]:
                 audit[j.uid] = (j, "not scored: hit today's limit, comes back tomorrow")
             continue
@@ -205,11 +218,14 @@ def main() -> None:
             unread.append(job)
             result = "shown: JD unreadable"
         else:
+            scorer.last_cost = 0.0
             try:
                 verdict = scorer.score(job)
             except Exception as e:
+                budget.record(scorer.last_cost)
                 log(f"  could not score {job.company} / {job.title}: {e}")
                 continue  # not added to seen, so it's tried again tomorrow
+            budget.record(scorer.last_cost)
             apply_verdict(job, verdict, f["max_years"], f["min_score"])
             result = f"shown: score {job.score}" if job.keep else f"dropped after reading JD: {job.drop_reason}"
             if job.keep:
@@ -222,9 +238,11 @@ def main() -> None:
                 audit[j.uid] = (j, result)
 
     log(f"Wrote {write_audit(audit, out)}")
-    path = write_outputs(kept + unread, out, scored=True)
+    spend = budget.summary() + (f". Stopped early: {stopped}" if stopped else "")
+    path = write_outputs(kept + unread, out, scored=True, note=spend)
     seen.save()
-    log(f"Kept {len(kept)}. Wrote {path}. AI cost about ${scorer.cost_usd():.3f}")
+    budget.save()
+    log(f"Kept {len(kept)}. Wrote {path}. {spend}")
 
 
 if __name__ == "__main__":

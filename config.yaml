@@ -10,7 +10,14 @@ profile_file: profile.md
 seen_file: data/seen.csv
 
 target_matches: 100   # stop scoring once this many good jobs are found
-max_to_score: 300     # hard cap on AI calls per run (about 5 cents at this size)
+max_to_score: 300     # hard cap on AI calls per run
+
+# Hard money limits for the AI step (your API key). Before every call the
+# program checks the worst case that call could cost; if it wouldn't fit,
+# scoring stops and the rest wait for tomorrow. Spend is logged in data/spend.json.
+budget:
+  per_run_usd: 0.10   # most one daily run may spend
+  total_usd: 4.50     # most this repo may ever spend, all runs together
 
 filters:
   max_age_hours: 168  # 24 = only yesterday's jobs; the feed holds up to 168 (7 days)
