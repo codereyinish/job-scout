@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: "0 10 * * *"   # 10:00 UTC, two hours before the personal search
   workflow_dispatch:
+  push:                     # a change to this file starts a run right away
+    branches: [main]
+    paths: [".github/run-feed"]
 
 permissions:
   contents: write           # to publish the release and save the company list

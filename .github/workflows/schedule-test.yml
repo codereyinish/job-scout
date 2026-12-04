@@ -1,0 +1,10 @@
+name: Schedule test (temporary)
+# Checks that GitHub fires scheduled runs in this repo. Delete after it fires.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "schedule fired at $(date -u)"
