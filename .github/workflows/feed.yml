@@ -3,18 +3,41 @@ name: Publish daily jobs feed (part A)
 # Only the main repo runs this. Copies just download the result.
 on:
   schedule:
-    - cron: "0 10 * * *"   # 10:00 UTC, two hours before the personal search
+    # GitHub delays or drops scheduled runs, most of all at the top of the hour.
+    # So: odd minutes, three times a day. The guard job skips a backup time if
+    # this workflow already succeeded today, so at most one real run per day.
+    - cron: "17 9 * * *"   # 9:17 UTC
+    - cron: "29 10 * * *"   # 10:29 UTC backup
+    - cron: "53 11 * * *"   # 11:53 UTC backup
   workflow_dispatch:
   push:                     # a change to this file starts a run right away
     branches: [main]
     paths: [".github/run-feed"]
 
 permissions:
+  actions: read            # so the guard can see today's runs
   contents: write           # to publish the release and save the company list
 
 jobs:
-  feed:
+  guard:                    # on a backup time, skip if today's run already succeeded
     if: github.repository == 'codereyinish/job-scout'
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          done=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=success&created=%3E%3D$(date -u +%F)&per_page=100" \
+            --jq "[.workflow_runs[] | select(.name == \"$GITHUB_WORKFLOW\")] | length")
+          echo "Successful runs of this workflow today: $done"
+          if [ "$done" -gt 0 ]; then echo "run=false" >> "$GITHUB_OUTPUT"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
+
+  feed:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

@@ -4,15 +4,38 @@ name: Daily job search (part B)
 # scores the survivors with YOUR Anthropic key, and saves the sheet.
 on:
   schedule:
-    - cron: "0 12 * * *"   # 12:00 UTC = 7 AM New York (8 AM in summer)
+    # GitHub delays or drops scheduled runs, most of all at the top of the hour.
+    # So: odd minutes, three times a day. The guard job skips a backup time if
+    # this workflow already succeeded today, so at most one real run per day.
+    - cron: "23 11 * * *"   # 11:23 UTC = 6:23 AM New York
+    - cron: "11 13 * * *"   # 13:11 UTC backup
+    - cron: "37 15 * * *"   # 15:37 UTC backup
   workflow_dispatch:
 
 permissions:
+  actions: read            # so the guard can see today's runs
   contents: write           # so the run can commit the new sheet and seen.csv
 
 jobs:
+  guard:                    # on a backup time, skip if today's run already succeeded
+    if: github.repository != 'codereyinish/job-scout'
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          done=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=success&created=%3E%3D$(date -u +%F)&per_page=100" \
+            --jq "[.workflow_runs[] | select(.name == \"$GITHUB_WORKFLOW\")] | length")
+          echo "Successful runs of this workflow today: $done"
+          if [ "$done" -gt 0 ]; then echo "run=false" >> "$GITHUB_OUTPUT"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
+
   search:
-    if: github.repository != 'codereyinish/job-scout'   # the main repo only publishes the feed
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
