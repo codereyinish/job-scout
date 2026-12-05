@@ -11,13 +11,18 @@ on:
     - cron: "11 13 * * *"   # 13:11 UTC backup
     - cron: "37 15 * * *"   # 15:37 UTC backup
   workflow_dispatch:
+    inputs:
+      daily:
+        description: "Daily start (from cron-job.org): skip if today's run already succeeded"
+        type: boolean
+        default: false
 
 permissions:
   actions: read            # so the guard can see today's runs
   contents: write           # so the run can commit the new sheet and seen.csv
 
 jobs:
-  guard:                    # on a backup time, skip if today's run already succeeded
+  guard:                    # on a scheduled or daily start, skip if today's run already succeeded
     if: github.repository != 'codereyinish/job-scout'
     runs-on: ubuntu-latest
     outputs:
@@ -27,9 +32,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "${{ github.event_name }}" != "schedule" ] && [ "${{ inputs.daily }}" != "true" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0   # a manual run always runs
+          fi
           done=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=success&created=%3E%3D$(date -u +%F)&per_page=100" \
-            --jq "[.workflow_runs[] | select(.name == \"$GITHUB_WORKFLOW\")] | length")
+            --jq "[.workflow_runs[] | select(.name == \"$GITHUB_WORKFLOW\" and .display_title != \"Wide search\" and .id != $GITHUB_RUN_ID)] | length")
           echo "Successful runs of this workflow today: $done"
           if [ "$done" -gt 0 ]; then echo "run=false" >> "$GITHUB_OUTPUT"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
 
