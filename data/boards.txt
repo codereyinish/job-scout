@@ -18979,3 +18979,5 @@ ashby:prowork.ai
 ashby:puzzle-tech
 ashby:prom.test
 lever:chirprobotics
+ashby:abaka.ai
+ashby:spade
