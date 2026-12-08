@@ -18981,3 +18981,8 @@ ashby:prom.test
 lever:chirprobotics
 ashby:abaka.ai
 ashby:spade
+ashby:austinsensing
+greenhouse:crypticvector
+greenhouse:dsa-coop
+greenhouse:smartsheetjobads
+greenhouse:smartsheetur
