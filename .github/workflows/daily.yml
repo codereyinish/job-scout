@@ -35,7 +35,12 @@ jobs:
           if [ "${{ github.event_name }}" != "schedule" ] && [ "${{ inputs.daily }}" != "true" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"; exit 0   # a manual run always runs
           fi
-          done=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=success&created=%3E%3D$(date -u +%F)&per_page=100" \
+          # "Today" = since the most recent 4:00 AM New York time, so a late-firing
+          # schedule from yesterday evening doesn't block this morning's run.
+          s=$(TZ=America/New_York date -d "$(TZ=America/New_York date +%F) 04:00" +%s)
+          [ "$s" -gt "$(date +%s)" ] && s=$((s - 86400))
+          since=$(date -u -d "@$s" +%FT%TZ)
+          done=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=success&created=%3E%3D$since&per_page=100" \
             --jq "[.workflow_runs[] | select(.name == \"$GITHUB_WORKFLOW\" and .display_title != \"Wide search\" and .id != $GITHUB_RUN_ID)] | length")
           echo "Successful runs of this workflow today: $done"
           if [ "$done" -gt 0 ]; then echo "run=false" >> "$GITHUB_OUTPUT"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
