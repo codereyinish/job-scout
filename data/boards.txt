@@ -18986,3 +18986,5 @@ greenhouse:crypticvector
 greenhouse:dsa-coop
 greenhouse:smartsheetjobads
 greenhouse:smartsheetur
+ashby:absci
+lever:virginiagreen
