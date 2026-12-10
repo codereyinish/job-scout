@@ -18988,3 +18988,6 @@ greenhouse:smartsheetjobads
 greenhouse:smartsheetur
 ashby:absci
 lever:virginiagreen
+ashby:longrun
+ashby:worldmechanics
+lever:emersoncollective
