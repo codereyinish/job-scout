@@ -18991,3 +18991,7 @@ lever:virginiagreen
 ashby:longrun
 ashby:worldmechanics
 lever:emersoncollective
+ashby:monyocorp
+ashby:agentdynamics
+ashby:redlygames
+ashby:winklevosscapital
