@@ -19003,3 +19003,8 @@ ashby:horizon-intelligence-labs
 ashby:redwoodresearch
 ashby:parambil
 ashby:tutor-intelligence
+ashby:actional
+ashby:montecarlo.ai
+ashby:palisade-research
+greenhouse:umrfventures
+lever:spineandsportsmed
