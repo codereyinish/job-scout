@@ -19008,3 +19008,5 @@ ashby:montecarlo.ai
 ashby:palisade-research
 greenhouse:umrfventures
 lever:spineandsportsmed
+ashby:alterra-labs
+greenhouse:cylndrstudios
