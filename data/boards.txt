@@ -19010,3 +19010,5 @@ greenhouse:umrfventures
 lever:spineandsportsmed
 ashby:alterra-labs
 greenhouse:cylndrstudios
+ashby:nowadays
+ashby:sophos
