@@ -19012,3 +19012,5 @@ ashby:alterra-labs
 greenhouse:cylndrstudios
 ashby:nowadays
 ashby:sophos
+ashby:primordiant
+greenhouse:novabiomedical
